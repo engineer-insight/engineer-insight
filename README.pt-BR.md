@@ -1,33 +1,37 @@
 ![Felipe Figueiró, engenheiro eletricista com atuação em mercado de energia e estratégia](./perfil-pt.svg)
 
-[English](./README.md) · [AXIONN](https://axionnenergia.com/sobre) · [Estudos e publicações](https://axionnenergia.com/intelligence)
+[English](./README.md) · [Pesquisa](#pesquisa) · [AXIONN](https://axionnenergia.com/sobre) · [Publicações](https://axionnenergia.com/intelligence)
 
-Passei quase onze anos na **ENGIE**, entre gestão de energia e inteligência de mercado. Hoje, na **AXIONN**, estudo como as mudanças nas regras do setor elétrico brasileiro afetam a margem das comercializadoras e o custo de energia de quem elas atendem.
+Sou engenheiro eletricista, com atuação na integração entre **gestão de energia, mercado elétrico, regulação e estratégia de negócios**. Passei quase onze anos na ENGIE e hoje desenvolvo pesquisas independentes, metodologias analíticas e soluções aplicadas na AXIONN.
 
-## Quando vale a pena mudar o horário de consumo?
+Investigo como a evolução do mercado, dos perfis de consumo e da operação dos sistemas elétricos afeta consumidores, empresas e o próprio setor.
 
-Comparei a Tarifa Branca com a Convencional em **499 perfis de consumo de 12 concessões**. Mantive o consumo total de cada perfil e simulei a transferência de diferentes parcelas da energia da ponta dos dias úteis para o horário fora de ponta.
+## Pesquisa
 
-![Perfis com custo anual de energia e uso da rede igual ou inferior ao da Convencional. Ao deslocar 0%, 5%, 10%, 15% e 20% da energia da ponta, foram 291, 321, 359, 387 e 419 perfis de 499, respectivamente.](./tarifa-pt.svg)
+| Linha de pesquisa | Trabalhos e questões investigadas |
+| :--- | :--- |
+| **Mercado de energia e inteligência competitiva** | IPC-Varejista, indicador de desempenho das comercializadoras varejistas; abertura de mercado, dinâmica das carteiras e digitalização da migração. [Mercado varejista](https://axionnenergia.com/modelos/mercado-livre-bt) · [A jornada do mercado livre](https://axionnenergia.com/leituras/mercado-livre/ler) |
+| **Modernização tarifária e participação do consumidor** | *Hora Certa*, Notas Técnicas I e II. Tarifas horárias, curvas de carga, impactos na fatura, deslocamento do consumo e efeitos sobre a rede. [Estudo detalhado](./research/tariff-design.pt-BR.md) |
+| **Sistemas elétricos e risco operacional** | Sistema Interligado Nacional (SIN): carga residual, rampas, preços horários, sazonalidade, regimes operacionais e necessidades de capacidade. |
+| **Recursos distribuídos e flexibilidade energética** | Resposta da demanda, geração distribuída, armazenamento atrás do medidor e viabilidade econômica da gestão flexível do consumo. [Armazenamento](https://axionnenergia.com/modelos/bess-ci) |
+| **Integração de renováveis e curtailment** | Restrições de geração, exposição econômica e relação entre produção renovável, operação do sistema e risco contratual. [Curtailment](https://axionnenergia.com/modelos/curtailment) |
+| **Inteligência regulatória e desenho de mercado** | Modernização tarifária, medição inteligente, interoperabilidade de dados e coordenação de recursos distribuídos, incluindo contribuições a consultas públicas da ANEEL. |
 
-Mesmo com o deslocamento de **15% da energia da ponta**, a Branca ainda ficou mais cara em 112 perfis. Antes de recomendar a troca de tarifa, procuro entender quais atividades a empresa consegue mudar de horário e quanto isso custa.
+Essas linhas reúnem estudos técnicos independentes, metodologias aplicadas e pesquisas em desenvolvimento; não representam uma lista de softwares de código aberto.
 
-<details>
-<summary>Premissas e fonte do estudo</summary>
+## Pesquisa em aplicação
 
-Atribuí o mesmo peso a cada perfil. As contagens descrevem os cenários simulados e não estimam a proporção de consumidores brasileiros. A comparação anual considera TE e TUSD, sem micro ou minigeração distribuída, tributos, bandeiras tarifárias ou iluminação pública.
+[![Comparação tarifária em 499 perfis típicos de consumo](./tarifa-pt.svg)](./research/tariff-design.pt-BR.md)
 
-Felipe Figueiró, *Nota Técnica II. Hora Certa e participação da baixa tensão*, revisão 3, 9 de dezembro de 2026, pp. 1, 4 e 14. Tarifas e curvas de carga da ANEEL.
+**Nota Técnica II — Hora Certa e participação da baixa tensão**  
+499 perfis típicos de consumo com pesos iguais, 12 concessões e 99 redes-tipo. A análise relaciona a fatura do consumidor, o horário de resposta da demanda e as condições do sistema elétrico.
 
-</details>
+O gráfico apresenta os perfis simulados com custo anual de TE e TUSD igual ou inferior ao da Convencional, sem MMGD, tributos, bandeiras e iluminação pública. Não estima a proporção de consumidores brasileiros.
 
-## Outros estudos na AXIONN
+[Explore o estudo, suas premissas e fontes](./research/tariff-design.pt-BR.md) · [Mais estudos e publicações](https://axionnenergia.com/intelligence)
 
-**[Varejo de energia](https://axionnenergia.com/modelos/mercado-livre-bt)**  
-Em quais segmentos a margem se sustenta depois de considerar o custo de aquisição e a perda de clientes?
+## Colaboração em pesquisa
 
-**[Armazenamento em baterias](https://axionnenergia.com/modelos/bess-ci)**  
-Com que frequência a bateria precisa reduzir a demanda máxima para justificar o investimento?
+Tenho interesse em colaborar em projetos de desenho de mercado, modelagem de sistemas elétricos, economia da energia, análise regulatória e validação de metodologias com dados públicos do setor.
 
-**[Geração renovável](https://axionnenergia.com/modelos/curtailment)**  
-Quanto da receita fica em risco quando o operador limita a geração e como as condições do contrato afetam essa exposição?
+Este GitHub reúne e passará a incorporar materiais selecionados de pesquisa, experimentos documentados e exemplos reproduzíveis, quando aplicável. Modelos proprietários da AXIONN e materiais confidenciais permanecem separados.

@@ -1,33 +1,37 @@
 ![Felipe Figueiró, electrical engineer working in electricity markets and strategy](./perfil-en.svg)
 
-[Português](./README.pt-BR.md) · [AXIONN](https://axionnenergia.com/sobre) · [Research](https://axionnenergia.com/intelligence)
+[Português](./README.pt-BR.md) · [Research](#research) · [AXIONN](https://axionnenergia.com/sobre) · [Publications](https://axionnenergia.com/intelligence)
 
-I spent nearly eleven years at **ENGIE** working in energy management and market intelligence. Today, at **AXIONN**, I study how changes in Brazil’s electricity market affect the margins of retailers and the energy costs of their customers.
+I am an electrical engineer working at the intersection of **energy management, electricity markets, regulation and business strategy**. I spent nearly eleven years at ENGIE and now develop independent research, analytical methodologies and practical solutions at AXIONN.
 
-## When does shifting demand pay off?
+My work examines how changes in market design, consumption patterns and power system operation affect consumers, businesses and the electricity sector.
 
-I compared Brazil’s time-of-use tariff (*Tarifa Branca*) with the conventional flat rate across **499 load profiles in 12 distribution areas**. I kept total consumption constant and varied how much electricity use moved out of weekday peak hours.
+## Research
 
-![Profiles with annual energy and network charges at or below the flat-rate cost. Shifting 0%, 5%, 10%, 15% and 20% of weekday peak consumption yielded 291, 321, 359, 387 and 419 profiles out of 499, respectively.](./tarifa-en.svg)
+| Research area | Selected work and questions |
+| :--- | :--- |
+| **Electricity markets & competitive intelligence** | IPC-Varejista, an indicator of retail electricity supplier performance; market opening, portfolio dynamics and digital migration. [Retail market](https://axionnenergia.com/modelos/mercado-livre-bt) · [Market evolution (PT)](https://axionnenergia.com/leituras/mercado-livre/ler) |
+| **Tariff design & consumer participation** | *Hora Certa*, Technical Notes I and II. Time-of-use tariffs, individual load profiles, affordability, demand shifting and network effects. [Research case](./research/tariff-design.md) |
+| **Power systems & operational risk** | Brazil's interconnected power system (SIN): residual load, ramps, hourly prices, seasonal patterns, operational regimes and capacity requirements. |
+| **Distributed energy & flexibility** | Demand response, distributed generation, behind-the-meter storage and the economics of flexible consumption. [Battery storage](https://axionnenergia.com/modelos/bess-ci) |
+| **Renewable integration & curtailment** | Generation restrictions, market exposure and the interaction between renewable output, system operation and contractual risk. [Curtailment](https://axionnenergia.com/modelos/curtailment) |
+| **Regulatory intelligence & market design** | Tariff modernization, smart metering, data interoperability and coordination of distributed energy resources, including contributions to ANEEL public consultations. |
 
-Even after shifting **15% of peak consumption**, the time-of-use tariff was still more expensive for 112 profiles. Before recommending a switch, I look at which operations a business can reschedule and what that change would cost.
+These areas include independent technical studies, applied methodologies and ongoing research; they are not a list of open-source software releases.
 
-<details>
-<summary>Study assumptions and source</summary>
+## Selected research in practice
 
-I weighted each profile equally. The counts describe simulated profiles and cannot be extrapolated to Brazilian consumers. The comparison covers annual energy and network charges (TE + TUSD) without distributed generation, taxes, tariff flags or public lighting charges.
+[![Time-of-use tariff comparison across 499 representative load profiles](./tarifa-en.svg)](./research/tariff-design.md)
 
-Felipe Figueiró, *Nota Técnica II. Hora Certa e participação da baixa tensão*, revision 3, 9 December 2026, pp. 1, 4 and 14. Based on ANEEL tariffs and load curves.
+**Technical Note II — Time-of-use tariffs and low-voltage consumer participation**  
+499 equally weighted representative load profiles, 12 distribution concessions and 99 representative network curves. The analysis connects consumer bills, the timing of demand response and the conditions of the wider electricity system.
 
-</details>
+The chart shows simulated annual energy and network charges at or below the conventional tariff, without distributed generation, taxes, tariff flags or public lighting. It is not an estimate of national consumer outcomes.
 
-## Other work at AXIONN
+[Explore the case, assumptions and source](./research/tariff-design.md) · [More studies and publications](https://axionnenergia.com/intelligence)
 
-**[Retail electricity markets](https://axionnenergia.com/modelos/mercado-livre-bt)**  
-Which customer segments remain profitable once acquisition costs and churn are factored in?
+## Research collaboration
 
-**[Battery storage](https://axionnenergia.com/modelos/bess-ci)**  
-How often must a battery reduce peak demand to justify the investment?
+I welcome collaboration on electricity market design, power system modeling, energy economics, regulatory analysis and the validation of methodologies using public energy data.
 
-**[Renewable generation](https://axionnenergia.com/modelos/curtailment)**  
-How much revenue is at risk when the grid operator curtails generation, and how do contract terms affect that exposure?
+This GitHub profile will bring together selected research materials, documented experiments and reproducible examples where appropriate. Proprietary AXIONN models and confidential project materials are kept separate.
