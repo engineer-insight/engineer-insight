@@ -1,26 +1,35 @@
 # Time-of-use tariffs and low-voltage consumer participation
 
+Felipe Figueiró · Independent technical research · 2026
+
 [Profile](../README.md) · [Português](./tariff-design.pt-BR.md) · [AXIONN publications](https://axionnenergia.com/intelligence)
 
-**Research series:** Technical Note I (25 November 2026), *Tarifa Hora Certa na baixa tensão: consumidor, GD e rede*, and Technical Note II (9 December 2026), *Hora Certa e participação da baixa tensão*.
+## Technical Note I
 
-The first study explores tariff choice, distributed generation, load shifting and storage across 12 commercial load profiles. The second expands the scope to 12 distribution concessions, 499 representative consumer profiles and 99 representative network curves, examining the timing and concentration of demand response.
+*Tarifa Hora Certa na baixa tensão: consumidor, GD e rede*  
+25 November 2026
 
-I compared Brazil’s time-of-use tariff (*Tarifa Branca*) with the conventional flat rate across **499 load profiles in 12 distribution areas**. I kept total consumption constant and varied how much electricity use moved out of weekday peak hours.
+Analysis of tariff choice, distributed generation, load shifting and battery storage across 12 commercial load profiles in the Energisa Minas Rio concession.
 
-![Profiles with annual energy and network charges at or below the flat-rate cost. Shifting 0%, 5%, 10%, 15% and 20% of weekday peak consumption yielded 291, 321, 359, 387 and 419 profiles out of 499, respectively.](../tarifa-en.svg)
+## Technical Note II
 
-Even after shifting **15% of peak consumption**, the time-of-use tariff was still more expensive for 112 profiles. Before recommending a switch, I look at which operations a business can reschedule and what that change would cost.
+*Hora Certa e participação da baixa tensão*  
+9 December 2026 · Revision 3
 
-<details>
-<summary>Study assumptions and source</summary>
+The second study covers 12 distribution concessions, 499 representative consumer profiles and 99 representative network curves. It examines the impact of time-of-use tariffs on consumer bills and the timing and concentration of demand response.
 
-I weighted each profile equally. The counts describe simulated profiles and cannot be extrapolated to Brazilian consumers. The comparison covers annual energy and network charges (TE + TUSD) without distributed generation, taxes, tariff flags or public lighting charges.
+![Profiles with annual energy and network charges at or below the conventional tariff: 291, 321, 359, 387 and 419 out of 499 for peak energy shifts of 0%, 5%, 10%, 15% and 20%, respectively.](../tarifa-en.svg)
 
-Felipe Figueiró, *Nota Técnica II. Hora Certa e participação da baixa tensão*, revision 3, 9 December 2026, pp. 1, 4 and 14. Based on ANEEL tariffs and load curves.
+In the baseline scenario, 291 of the 499 profiles had annual energy and network charges at or below the conventional tariff. With 15% of weekday peak energy shifted to off-peak hours, this number increased to 387; the remaining 112 profiles still faced higher charges.
 
-</details>
+### Methodology
 
-## Further research
+Equal weights were assigned to the 499 profiles. Total consumption was held constant across scenarios. The annual comparison includes energy and network charges (TE + TUSD), excluding distributed generation, taxes, tariff flags and public lighting charges. The sample is not probabilistic, and the simulated response does not represent observed consumer behavior.
 
-The timing and concentration of shifted energy matter for network loading, even when the same tariff savings are achieved. Individual billing, local network conditions and system-wide effects should be evaluated separately.
+### Network impacts
+
+The timing and concentration of shifted demand also affect the simulated network peaks. Tariff savings alone are insufficient to characterize the effects on local networks and the wider power system.
+
+### Reference
+
+Figueiró, F. (2026). *Nota Técnica II. Hora Certa e participação da baixa tensão*. Revision 3, pp. 1, 4 and 14. ANEEL tariffs and representative load curves.
