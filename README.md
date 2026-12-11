@@ -1,8 +1,8 @@
 ![Felipe Figueiró | Electrical engineer | Electricity markets and strategy](./perfil-en.svg)
 
-[Português](./README.pt-BR.md) · [AXIONN](https://axionnenergia.com/sobre) · [Publications](https://axionnenergia.com/intelligence)
+[Português](./README.pt-BR.md) · [AXIONN](https://axionnenergia.com/sobre) · [Research and publications](https://axionnenergia.com/intelligence)
 
-Electrical engineer with nearly eleven years of experience at ENGIE in energy management and commercial intelligence. At AXIONN, I develop independent research, market indicators and decision-support tools for the electricity sector.
+Electrical engineer with nearly eleven years of experience at ENGIE in energy management and commercial intelligence. At AXIONN, I develop independent applied research, market indicators and decision-support tools for the electricity sector, drawing on power system analysis, energy economics and market intelligence.
 
 My background includes a degree in Electrical Engineering from PUCRS and two MBAs in management, innovation and competitive intelligence.
 
@@ -28,4 +28,4 @@ My background includes a degree in Electrical Engineering from PUCRS and two MBA
 
 ## Collaboration
 
-Interested in joint research on electricity markets, power system modeling, energy economics and regulatory analysis, including methodological validation using public energy data.
+Interested in joint research on electricity markets, power system modeling, energy economics, operations research and energy regulation, including methodological validation using public energy data.

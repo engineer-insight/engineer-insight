@@ -1,8 +1,8 @@
 ![Felipe Figueiró | Engenheiro eletricista | Mercado de energia e estratégia](./perfil-pt.svg)
 
-[English](./README.md) · [AXIONN](https://axionnenergia.com/sobre) · [Publicações](https://axionnenergia.com/intelligence)
+[English](./README.md) · [AXIONN](https://axionnenergia.com/sobre) · [Pesquisa e publicações](https://axionnenergia.com/intelligence)
 
-Engenheiro eletricista com quase onze anos de experiência na ENGIE em gestão de energia e inteligência comercial. Na AXIONN, desenvolvo pesquisas independentes, indicadores de mercado e ferramentas de apoio à decisão no setor elétrico.
+Engenheiro eletricista com quase onze anos de experiência na ENGIE em gestão de energia e inteligência comercial. Na AXIONN, desenvolvo pesquisas aplicadas independentes, indicadores de mercado e ferramentas de apoio à decisão no setor elétrico, integrando análise de sistemas elétricos, economia da energia e inteligência de mercado.
 
 Sou formado em Engenharia Elétrica pela PUCRS, com dois MBAs nas áreas de gestão, inovação e inteligência competitiva.
 
@@ -28,4 +28,4 @@ Sou formado em Engenharia Elétrica pela PUCRS, com dois MBAs nas áreas de gest
 
 ## Colaboração
 
-Tenho interesse em pesquisas conjuntas sobre mercado de energia, modelagem de sistemas elétricos, economia da energia e regulação, incluindo a validação de metodologias com dados públicos do setor.
+Tenho interesse em pesquisas conjuntas sobre mercado de energia, modelagem de sistemas elétricos, economia da energia, pesquisa operacional e regulação do setor elétrico, incluindo a validação de metodologias com dados públicos do setor.
