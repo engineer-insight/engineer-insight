@@ -14,10 +14,12 @@ Investigo esse tema sistematicamente desde 2018. A pesquisa começou com aplica�
 | --- | --- | --- |
 | **2018** | Início dos estudos sistemáticos | Curvas de carga e otimização tarifária de consumidores de baixa tensão. |
 | **2020** | [TCC de Engenharia Elétrica, PUCRS](https://hdl.handle.net/10923/27902) | 12 unidades comerciais de seis ramos, atendidas por pelo menos seis distribuidoras. Quatro unidades apresentaram resultado favorável à Tarifa Branca. |
+| **Mar. 2026** | [Contribuição à CP 46/2025 da ANEEL](./consultation-cp46-2025.pt-BR.md) | Propostas sobre aderência tarifária, proteção na transição, três ciclos informativos e resposta efetiva do consumidor. |
+| **Nov. 2026** | [NT Conjunta nº 14/2026 da ANEEL](./regulatory-record.pt-BR.md) | Referências nominais à contribuição nos itens 127, 146 e 203, antes das duas notas independentes. |
 | **Nov. 2026** | *Hora Certa e flexibilidade na baixa tensão* · Nota Técnica I | 12 perfis comerciais B3 da Energisa Minas Rio. Escolha tarifária, deslocamento de consumo, GD, baterias e efeitos em um circuito ilustrativo. |
 | **Dez. 2026** | *Hora Certa e participação da baixa tensão* · Nota Técnica II, rev. 3 | 499 perfis em 12 concessões e 99 redes-tipo. Simulações de faturamento e sensibilidade das máximas à reposição de energia. |
 
-[Consultar a referência original do TCC na PUCRS](https://hdl.handle.net/10923/27902) · [Referências das notas técnicas](./CITATION.md)
+[TCC na PUCRS](https://hdl.handle.net/10923/27902) · [Contribuição à CP 46/2025](./consultation-cp46-2025.pt-BR.md) · [Referências](./CITATION.md)
 
 ## O que mostram as simulações de 2026
 
@@ -42,6 +44,12 @@ O mesmo deslocamento de energia pode produzir resultados diferentes na rede. No 
 Ao concentrar essa energia em apenas 30 minutos, as contagens passaram a **93** e **91**, respectivamente. A duração da reposição altera tanto quanto o horário escolhido.
 
 A Nota I apresenta um exemplo mais direto. Uma bomba deslocada da ponta para o meio-dia ou para a noite gera a mesma economia de R$ 11,37 por dia útil, mas a máxima do circuito ilustrativo fica em **33 kW ao meio-dia** e **38 kW à noite**, ante **35 kW** na operação original.
+
+## Pesquisa e contribuição regulatória
+
+A contribuição à [CP 46/2025](./consultation-cp46-2025.pt-BR.md), apresentada em março de 2026, antecipou a discussão sobre adequação econômica por perfil de consumo, informação individual e medição de resposta. Em novembro, a ANEEL registrou a participação nos itens **127, 146 e 203** da sua Nota Técnica Conjunta nº 14/2026. O item 203 reproduz parte da proposta de diagnóstico individual. A decisão de dezembro incorporou contas informativas por pelo menos três ciclos, entre outros mecanismos da transição.
+
+[Consultar o registro documental e os trechos da ANEEL](./regulatory-record.pt-BR.md)
 
 ## Aplicações
 

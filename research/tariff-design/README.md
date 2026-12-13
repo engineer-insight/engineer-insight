@@ -14,10 +14,12 @@ I have worked on these questions systematically since 2018, moving from commerci
 | --- | --- | --- |
 | **2018** | Systematic studies begin | Load profiles and tariff optimization for low-voltage consumers. |
 | **2020** | [Electrical Engineering final project, PUCRS](https://hdl.handle.net/10923/27902) | 12 commercial units across six business categories and at least six utilities. Four units had favorable results under the White tariff. |
+| **Mar 2026** | [Contribution to ANEEL Public Consultation 46/2025](./consultation-cp46-2025.md) | Individual billing information, tariff suitability, phased implementation and measured demand response. |
+| **Nov 2026** | [ANEEL Joint Technical Note 14/2026](./regulatory-record.pt-BR.md) | Names the author in items 127, 146 and 203 before the independent reports. |
 | **Nov 2026** | *Hora Certa e flexibilidade na baixa tensão* · Technical Note I | 12 B3 commercial profiles at Energisa Minas Rio; tariffs, load shifting, distributed generation, storage and an illustrative circuit. |
 | **Dec 2026** | *Hora Certa e participação da baixa tensão* · Technical Note II, rev. 3 | 499 profiles across 12 concessions and 99 representative network curves, examining bills and the timing of shifted demand. |
 
-[PUCRS institutional record](https://hdl.handle.net/10923/27902) · [Technical-note references](./CITATION.md)
+[PUCRS publication](https://hdl.handle.net/10923/27902) · [ANEEL consultation contribution](./consultation-cp46-2025.md) · [References](./CITATION.md)
 
 ## Findings from the 2026 studies
 
@@ -42,6 +44,12 @@ The network results varied with the hour and duration of the shifted load. Acros
 When the same energy was concentrated into **30 minutes**, those counts increased to **93** and **91**, respectively. The return period matters as much as the selected time band.
 
 Note I illustrates the issue with a pump. Moving its load to midday or nighttime saves the same R$ 11.37 per working day, yet the illustrative circuit reaches **33 kW at midday** or **38 kW at night**, compared with **35 kW** in the original routine.
+
+## Research and regulatory participation
+
+My [March 2026 contribution to ANEEL Public Consultation 46/2025](./consultation-cp46-2025.md) addressed customer-specific tariff outcomes, information before automatic enrolment and measured response. In November 2026, ANEEL's Joint Technical Note 14/2026 cited the contribution in **items 127, 146 and 203**. Item 203 reproduces part of the proposal for individualized billing information. The December decision introduced at least three information-only billing cycles ahead of the tariff change.
+
+[Regulatory record and original ANEEL references](./regulatory-record.pt-BR.md)
 
 ## Uses of the research
 

@@ -8,7 +8,7 @@ Sou engenheiro eletricista, com experiência em gestão de energia, inteligênci
 
 ### [Tarifas horárias, flexibilidade e redes de distribuição](./research/tariff-design/README.pt-BR.md)
 
-Estudo sistematicamente otimização tarifária e curvas de carga desde 2018. Essa trajetória inclui o [TCC publicado pela PUCRS em 2020](https://hdl.handle.net/10923/27902) e duas notas técnicas produzidas em 2026, com análises de faturamento, deslocamento do consumo e efeitos sobre as redes.
+Estudo sistematicamente otimização tarifária e curvas de carga desde 2018. Essa trajetória inclui o [TCC publicado pela PUCRS em 2020](https://hdl.handle.net/10923/27902), uma [contribuição à CP 46/2025](./research/tariff-design/consultation-cp46-2025.pt-BR.md) citada pela ANEEL nos itens 127, 146 e 203 da NT Conjunta nº 14/2026 e duas notas técnicas independentes de 2026 sobre faturamento, deslocamento do consumo e efeitos sobre as redes.
 
 ![Perfis com custo anual de TE e TUSD igual ou inferior ao da Convencional após deslocar energia da ponta, Nota Técnica II (2026).](./tarifa-pt.svg)
 
