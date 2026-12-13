@@ -1,31 +1,37 @@
 ![Felipe Figueiró | Electrical engineer | Electricity markets and strategy](./perfil-en.svg)
 
-[Português](./README.pt-BR.md) · [AXIONN](https://axionnenergia.com/sobre) · [Research and publications](https://axionnenergia.com/intelligence)
+[Português](./README.pt-BR.md) · [Research & Applied Engineering](./research/README.md) · [AXIONN](https://axionnenergia.com/sobre)
 
-Electrical engineer with nearly eleven years of experience at ENGIE in energy management and commercial intelligence. At AXIONN, I develop independent applied research, market indicators and decision-support tools for the electricity sector, drawing on power system analysis, energy economics and market intelligence.
+Electrical engineer with nearly eleven years at ENGIE in energy management and commercial intelligence. At AXIONN, I conduct independent applied research, develop market indicators and design decision-support approaches for the electricity sector, connecting electrical engineering, energy economics and market strategy.
 
-My background includes a degree in Electrical Engineering from PUCRS and two MBAs in management, innovation and competitive intelligence.
+Electrical Engineering degree from PUCRS and two MBAs in management, innovation and competitive intelligence.
 
-## Research
+## Research & Applied Engineering
 
-| Area | Selected studies and projects |
-| :--- | :--- |
-| **Electricity markets** | IPC-Varejista, retail competition, market liberalization and customer portfolio economics. [Retail market](https://axionnenergia.com/modelos/mercado-livre-bt) |
-| **Tariff design** | [*Hora Certa*, Technical Notes I and II](./research/tariff-design.md). Time-of-use tariffs, consumer bills and distribution network impacts. |
-| **Power systems** | SIN Insight Studio and ongoing research on residual load, ramps, hourly prices and operational-economic risk regimes in Brazil's interconnected power system. |
-| **Energy flexibility** | Demand response, distributed generation, load management and the economics of behind-the-meter storage. [Battery storage](https://axionnenergia.com/modelos/bess-ci) |
-| **Renewable integration** | Curtailment Index, generation constraints and their economic implications. [Curtailment](https://axionnenergia.com/modelos/curtailment) |
-| **Regulation** | Contributions to ANEEL public consultations on tariff modernization, smart metering and distributed energy resources. |
+**[Time-of-use Tariffs, Demand Flexibility & Distribution Networks](./research/tariff-design/README.md)**
 
-## Technical notes
+A research line pursued since **2018**, with an institutional publication at PUCRS in 2020 and independent Technical Notes I and II in 2026. The dossier provides research questions, results, methods, source records and decision implications, **without publishing proprietary code**.
 
-| Date | Publication |
-| :--- | :--- |
-| Dec 2026 | [*Hora Certa e participação da baixa tensão*](./research/tariff-design.md#technical-note-ii). 499 consumer load profiles, 12 distribution concessions and 99 representative network curves. |
-| Nov 2026 | [*Tarifa Hora Certa na baixa tensão: consumidor, GD e rede*](./research/tariff-design.md#technical-note-i). Tariff choice, distributed generation and flexibility. |
+![Profiles with annual TE + TUSD at or below Conventional in simulated peak-shifting scenarios, Note II (2026).](./tarifa-en.svg)
 
-[Further studies and publications](https://axionnenergia.com/intelligence)
+| Publication | Focus |
+| --- | --- |
+| [**2020 — PUCRS final project**](https://hdl.handle.net/10923/27902) | Tariff optimization across 12 commercial units in multisite operations; original full text archived at PUCRS. |
+| [**Nov 2026 — Technical Note I**](./research/tariff-design/README.md#research-record) | Commercial load profiles, time-of-use tariffs, storage and illustrative grid effects. |
+| [**Dec 2026 — Technical Note II, revision 3**](./research/tariff-design/README.md#selected-result--technical-note-ii) | 499 representative load profiles, 12 distribution concessions and 99 representative network curves. |
+
+[Explore the full research index](./research/README.md) · [Methodology](./research/tariff-design/methodology.md) · [Research publications at AXIONN](https://axionnenergia.com/intelligence)
+
+## Other areas of work
+
+| Area | Applied focus |
+| --- | --- |
+| **Electricity markets** | Retail competition, market liberalization, portfolio economics and IPC-Varejista. [Retail market](https://axionnenergia.com/modelos/mercado-livre-bt) |
+| **Power systems** | Residual load, ramps, intraday prices, operational-economic risk and the SIN. |
+| **Energy flexibility** | Demand response, distributed resources, load management and behind-the-meter storage. [Storage](https://axionnenergia.com/modelos/bess-ci) |
+| **Renewable integration** | Curtailment and economic exposure. [Curtailment](https://axionnenergia.com/modelos/curtailment) |
+| **Regulation** | Documented contributions to ANEEL consultations and tariff modernization; [regulatory evidence](./research/tariff-design/regulatory-record.pt-BR.md). |
 
 ## Collaboration
 
-Interested in joint research on electricity markets, power system modeling, energy economics, operations research and energy regulation, including methodological validation using public energy data.
+Open to technical dialogue and joint applied research in energy economics, electricity markets, system operation, tariff design and regulation, including independent methodological review using documented primary sources.
