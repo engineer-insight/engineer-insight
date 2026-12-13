@@ -10,6 +10,12 @@ Investigo a evolução do sistema elétrico brasileiro em um contexto de maior p
 
 A pesquisa está em desenvolvimento e se articula com outras análises aplicadas sobre o SIN.
 
+## Conexão com uma nota técnica publicada
+
+A [Nota Técnica I sobre tarifas horárias (22/11/2026)](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) já incorpora, na **página 11**, um gráfico com dados do ONS sobre a evolução da carga residual do SIN entre 15h e 19h. As páginas 11 e 14 registram a origem da janela de análise e sua ligação com um trabalho acadêmico em elaboração.
+
+Essa aplicação é um ponto de contato público entre a pesquisa sobre o SIN e os estudos de flexibilidade do consumo. O manuscrito correspondente permanece em revisão e não é disponibilizado aqui.
+
 ## Atividade acadêmica
 
 No semestre **2026/2**, participo como **aluno externo** da disciplina PP236EP, do Programa de Pós-Graduação em Engenharia de Produção e Sistemas (PPGEPS-Multicampi) da UTFPR.
