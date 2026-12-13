@@ -1,5 +1,7 @@
 # Metodologia
 
+**Metodologia atual:** [consultar o repositório específico](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md). A presente página permanece como registro histórico da organização anterior.
+
 [Pesquisa](./README.pt-BR.md) · [English](./methodology.md) · [Fontes](./sources.md)
 
 As análises de 2020 e 2026 tratam de um mesmo problema, mas empregam bases e objetivos distintos. Esta página reúne os parâmetros utilizados nas duas notas técnicas de 2026.

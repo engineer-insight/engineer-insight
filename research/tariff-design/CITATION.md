@@ -1,5 +1,7 @@
 # Como citar | Citation
 
+**Citações atualizadas:** [consultar a versão vigente](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/CITATION.md). Para cada nota técnica, utilizar a data e a edição do PDF efetivamente consultado.
+
 [Pesquisa](./README.pt-BR.md) · [Fontes](./sources.md)
 
 **TCC PUCRS · 2020**
