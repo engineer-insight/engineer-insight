@@ -1,70 +1,54 @@
-# Tarifas horárias, flexibilidade do consumo e redes de distribuição no Brasil
+# Tarifas horárias e flexibilidade do consumo no Brasil
 
-**Felipe Figueiró** · Engenharia elétrica · Pesquisa aplicada independente  
-**Linha de investigação desenvolvida desde 2018** · Primeiro trabalho acadêmico disponível: PUCRS, 2020
+**Felipe Figueiró** · Pesquisa aplicada em engenharia elétrica · 2018–presente
 
-[English](./README.md) · [Perfil](../../README.pt-BR.md) · [Metodologia](./methodology.pt-BR.md) · [Fontes e publicações](./sources.md) · [Registro regulatório](./regulatory-record.pt-BR.md)
+[English](./README.md) · [Pesquisa](../README.pt-BR.md) · [Metodologia](./methodology.pt-BR.md) · [Fontes](./sources.md)
 
-## Questão de pesquisa
+A escolha tarifária depende da curva de carga de cada consumidor. Há situações em que a mudança de modalidade já reduz a conta, enquanto outras exigem alterações de rotina ou continuam desfavoráveis. Para a rede, o resultado também depende de quando e como o consumo é transferido.
 
-Como a estrutura tarifária e o horário de utilização da eletricidade afetam a conta do consumidor, e em que condições uma mudança de rotina também pode melhorar — ou agravar — a máxima de potência nas redes de distribuição?
+Investigo esse tema sistematicamente desde 2018. A pesquisa começou com aplicações em unidades comerciais e passou a incorporar geração distribuída, baterias, tipologias de redes e diferentes formas de resposta da demanda.
 
-A linha de investigação parte de aplicações em unidades comerciais e avança para perfis residenciais, rurais e comerciais, tipologias de redes, resposta da demanda e armazenamento. Os estudos têm **amostras, objetivos e hipóteses diferentes**; não constituem uma série estatística homogênea.
+## Evolução da pesquisa
 
-## Evolução das pesquisas
-
-| Ano | Estudo | Escopo e evidência |
+| Período | Trabalho | Escopo |
 | --- | --- | --- |
-| **2018** | Estudos sistemáticos de otimização tarifária | Marco de trajetória informado pelo autor; primeira publicação institucional localizada é de 2020. |
-| **2020** | [TCC de Engenharia Elétrica — PUCRS](https://hdl.handle.net/10923/27902) | 12 unidades comerciais de seis ramos, distribuídas por ao menos seis distribuidoras; quatro unidades com resultado favorável à Tarifa Branca, nas condições estudadas. |
-| **Nov. 2026** | Nota Técnica I · *Hora Certa e flexibilidade na baixa tensão* | 12 perfis comerciais B3 da Energisa Minas Rio, curvas CTR, preços da Branca 2026–27, deslocamento de consumo, bateria e exemplo ilustrativo de circuito. |
-| **Dez. 2026** | Nota Técnica II · *Hora Certa e participação da baixa tensão* (rev. 3) | 499 consumidores-tipo em 12 concessões e 99 redes-tipo; cenários de faturamento e reposição da energia em diferentes janelas. |
+| **2018** | Início dos estudos sistemáticos | Curvas de carga e otimização tarifária de consumidores de baixa tensão. |
+| **2020** | [TCC de Engenharia Elétrica, PUCRS](https://hdl.handle.net/10923/27902) | 12 unidades comerciais de seis ramos, atendidas por pelo menos seis distribuidoras. Quatro unidades apresentaram resultado favorável à Tarifa Branca. |
+| **Nov. 2026** | *Hora Certa e flexibilidade na baixa tensão* · Nota Técnica I | 12 perfis comerciais B3 da Energisa Minas Rio. Escolha tarifária, deslocamento de consumo, GD, baterias e efeitos em um circuito ilustrativo. |
+| **Dez. 2026** | *Hora Certa e participação da baixa tensão* · Nota Técnica II, rev. 3 | 499 perfis em 12 concessões e 99 redes-tipo. Simulações de faturamento e sensibilidade das máximas à reposição de energia. |
 
-O TCC possui registro permanente na PUCRS. Os relatórios de 2026 são documentos técnicos independentes do autor, não publicações da ANEEL nem artigos revisados por pares. As sínteses estão aqui; os PDFs integrais das notas de 2026 não estão hospedados neste repositório.
+[Consultar a referência original do TCC na PUCRS](https://hdl.handle.net/10923/27902) · [Referências das notas técnicas](./CITATION.md)
 
-## Resultado selecionado · Nota Técnica II
+## O que mostram as simulações de 2026
 
-A mesma rotina foi refaturada nas modalidades **Convencional e Branca**; depois, foram simulados deslocamentos de 5% a 20% da **energia consumida na ponta dos dias úteis**, mantendo o consumo total constante.
+Na Nota II, refaturei **499 perfis de consumidores** na Convencional e na Branca, primeiro mantendo o horário original de consumo e depois deslocando parte da energia utilizada na ponta. O consumo anual de cada perfil foi mantido.
 
-![Perfis com TE e TUSD anual igual ou inferior à Convencional por intensidade de deslocamento da energia de ponta. Fonte: Nota Técnica II, 9/12/2026, revisão 3.](../../tarifa-pt.svg)
+![Número de perfis com custo anual de TE e TUSD igual ou inferior ao da Convencional após deslocar 0%, 5%, 10%, 15% ou 20% da energia de ponta dos dias úteis.](../../tarifa-pt.svg)
 
-| Energia da ponta deslocada | Perfis com custo ≤ Convencional | Perfis acima da Convencional |
-| :-- | --: | --: |
-| 0% | 291 | 208 |
-| 5% | 321 | 178 |
-| 10% | 359 | 140 |
-| 15% | 387 | 112 |
-| 20% | 419 | 80 |
+| Energia da ponta deslocada | Perfis com custo igual ou inferior à Convencional |
+| --- | ---: |
+| 0% | 291 de 499 |
+| 5% | 321 de 499 |
+| 10% | 359 de 499 |
+| 15% | 387 de 499 |
+| 20% | 419 de 499 |
 
-**Leitura correta:** são contagens entre **499 perfis com pesos iguais**, não a porcentagem de consumidores brasileiros que economizariam. A comparação considera **TE + TUSD**, antes de tributos, bandeiras e iluminação pública; nesta análise principal não há MMGD. Trata-se de resposta hipotética, não observada.
+Com a rotina original, **291 perfis** apresentaram custo de TE e TUSD igual ou inferior ao da Convencional. Com deslocamento de 15% da energia da ponta, passaram a ser **387**. São perfis representativos com pesos iguais, sob preços da Tarifa Branca, sem geração própria no cenário principal e antes de tributos e bandeiras.
 
-### Fatura e rede são problemas distintos
+### Economia na conta e efeito sobre a rede
 
-Na sensibilidade das **99 redes-tipo**, ao deslocar 20% da energia da ponta e repô-la uniformemente em duas horas, **37** tipologias ultrapassaram a máxima original na janela de 12h–14h, contra **67** no início do fora de ponta noturno. Com reposição comprimida em **30 minutos**, as contagens alcançaram **93** ao meio-dia e **91** à noite. Isso demonstra sensibilidade à **duração e à simultaneidade** do deslocamento, não comprova sobrecarga em alimentadores reais.
+O mesmo deslocamento de energia pode produzir resultados diferentes na rede. No ensaio com **99 redes-tipo**, transferir 20% da energia da ponta para uma janela de duas horas levou **37 curvas** a superar sua máxima original quando a reposição ocorreu entre 12h e 14h. No início do fora de ponta noturno, foram **67**.
 
-A Nota I ilustra o mecanismo: deslocar os mesmos 10 kWh de uma bomba pode produzir a mesma economia tarifária, mas máximas distintas no circuito ilustrativo (**33 kW** ao meio-dia e **38 kW** à noite, diante de **35 kW** na rotina original).
+Ao concentrar essa energia em apenas 30 minutos, as contagens passaram a **93** e **91**, respectivamente. A duração da reposição altera tanto quanto o horário escolhido.
 
-## Implicações para decisões
+A Nota I apresenta um exemplo mais direto. Uma bomba deslocada da ponta para o meio-dia ou para a noite gera a mesma economia de R$ 11,37 por dia útil, mas a máxima do circuito ilustrativo fica em **33 kW ao meio-dia** e **38 kW à noite**, ante **35 kW** na operação original.
 
-| Decisão | O que a pesquisa permite examinar | O que ela não prova |
-| --- | --- | --- |
-| **Consumidor e comércio** | Adequação entre tarifa, rotina e contas sob cenários explícitos. | Economia universal ou possibilidade física de reagendar qualquer carga. |
-| **Distribuidora** | Sensibilidade de máximas de redes-tipo a horário, duração e concentração. | Estado operacional de um alimentador identificado, sem medição e estudo elétrico local. |
-| **Regulação e planejamento** | Heterogeneidade dos perfis; necessidade de diagnóstico individual e acompanhamento da resposta. | Efeito causal da política tarifária ou participação nacional dos beneficiados. |
-| **Consultoria e novos serviços** | Segmentação, hipóteses de flexibilidade e condições para estudos de viabilidade. | Receita contratável, remuneração por flexibilidade ou retorno de bateria sem avaliação específica. |
+## Aplicações
 
-## Documentação
+Os resultados reforçam a importância de comparar tarifas usando o perfil real de consumo e de testar quais cargas podem mudar de horário sem afetar a operação. Para as distribuidoras, a análise precisa considerar simultaneidade, duração e condições locais da rede. Na modernização tarifária, informações individualizadas e medição da resposta permitem acompanhar esses efeitos.
 
-- [Metodologia, cálculos e limites de inferência](./methodology.pt-BR.md)
-- [Fontes, períodos, versões e referências bibliográficas](./sources.md)
-- [Participação regulatória e cronologia documental](./regulatory-record.pt-BR.md)
-- [Como citar os trabalhos](./CITATION.md)
-- [Síntese anterior da Nota Técnica II](../tariff-design.pt-BR.md)
+As Notas I e II foram concluídas antes da aprovação da Tarifa Hora Certa em **11 de dezembro de 2026**. Suas simulações utilizam os preços da Branca e as hipóteses regulatórias examinadas em cada data, servindo como referência para análise, não como recálculo das regras finais.
 
-## Desenvolvimento e transparência
+## Material de pesquisa
 
-A análise principal da Nota II utiliza **103 perfis B1, 100 B2 e 296 B3**, totalizando 499. As curvas de redes-tipo e os cenários de BESS/GD pertencem a recortes analíticos diferentes. A documentação descreve hipóteses e fontes; **os códigos de processamento e as matrizes intermediárias não são públicos**, portanto este acervo não reivindica reprodutibilidade computacional completa.
-
-A aprovação da Tarifa Hora Certa em **11/12/2026** é posterior às Notas I e II. As simulações das notas empregam preços e desenhos explicitados em cada trabalho e **não devem ser interpretadas como projeções diretas das regras aprovadas**. Ver [registro regulatório](./regulatory-record.pt-BR.md).
-
-**Autoria:** Felipe Figueiró. Pesquisa independente, com vínculo profissional à [AXIONN](https://axionnenergia.com/sobre). PUCRS é a instituição do TCC de 2020; ANEEL e ONS são instituições-fonte, sem endosso atribuído a este repositório.
+[Metodologia e premissas](./methodology.pt-BR.md) · [Bases e datas de referência](./sources.md) · [Participação regulatória](./regulatory-record.pt-BR.md) · [Como citar](./CITATION.md)
