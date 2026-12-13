@@ -12,11 +12,16 @@ This research began in 2018 and includes my [2020 PUCRS final project](https://h
 
 [Results](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · [Methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) · [Sources and publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/sources.md)
 
+## Operational and economic regimes of the Brazilian power system
+
+**[Explore the research in development](./sin-operational-regimes/README.md)**
+
+Hourly-data research on residual-load ramps and the conditions associated with different operational and market-price outcomes. The current academic activity is as an external student in UTFPR's PPGEPS course PP236EP, with intended master's application for 2027/1.
+
 ## Other research areas
 
 | Area | Publications and work |
 | --- | --- |
-| **Brazilian power-system operation and flexibility** | Residual load, ramps, hourly prices and curtailment. [Analysis of system operation and distribution](https://axionnenergia.com/leituras/operacao-sin-fronteira-distribuicao). Operational-economic risk regimes are under investigation. |
 | **Retail electricity markets and market intelligence** | Low-voltage market opening, competition and market indicators including IPC-Varejista. [Article on market scale and customer profiles](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html). |
 
 Further studies will be included as they are completed.

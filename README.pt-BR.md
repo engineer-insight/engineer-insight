@@ -20,11 +20,16 @@ Investigo curvas de carga e otimização tarifária sistematicamente desde 2018.
 
 [**Resultados da pesquisa**](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [Metodologia](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md) · [Fontes](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/sources.md)
 
+## Pesquisa em desenvolvimento
+
+**[Regimes de risco operacional e econômico no SIN](./research/sin-operational-regimes/README.pt-BR.md)**
+
+Investigação com dados horários do ONS e da CCEE, envolvendo carga residual, rampas e preços. Em 2026/2 participo como aluno externo da disciplina PP236EP do PPGEPS/UTFPR. O ingresso no mestrado acadêmico é pretendido para 2027/1, sujeito à seleção.
+
 ## Outras linhas de pesquisa
 
 | Área | Estudos |
 | --- | --- |
-| **Operação do SIN** | Carga residual, rampas, curtailment e formação de preços. [Análise sobre operação e distribuição](https://axionnenergia.com/leituras/operacao-sin-fronteira-distribuicao). |
 | **Mercados de energia** | Abertura do mercado, competição varejista, economia de carteiras e [IPC-Varejista](https://axionnenergia.com/modelos/mercado-livre-bt). |
 | **Flexibilidade e recursos distribuídos** | Resposta da demanda, armazenamento e coordenação entre consumo, rede e sistema. |
 
