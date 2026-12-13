@@ -1,50 +1,45 @@
 ![Felipe Figueiró | Engenheiro eletricista | Mercado de energia e estratégia](./perfil-pt.svg)
 
-[English](./README.md) · [Pesquisa](./research/README.pt-BR.md) · [Lattes](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre)
+[English](./README.md) · [Pesquisas](./research/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre)
 
-Sou engenheiro eletricista, com atuação em gestão de energia, inteligência de mercado e pesquisa aplicada ao setor elétrico. Trabalhei por quase onze anos na GV Energy/ENGIE Soluções e, desde 2025, desenvolvo estudos e projetos independentes na AXIONN. Tenho graduação em Engenharia Elétrica pela PUCRS e dois MBAs nas áreas de gestão, inovação e inteligência competitiva.
+Sou engenheiro eletricista e atuo na conexão entre **gestão de energia, mercados, regulação e operação do sistema elétrico**. Minha trajetória inclui quase onze anos na GV Energy/ENGIE Soluções e, desde 2025, consultoria e pesquisa aplicada na AXIONN. Utilizo dados e modelos para investigar problemas técnicos e econômicos e apoiar decisões no setor.
 
-## Pesquisa em destaque
+## Pesquisa aplicada
 
-### [Tarifas horárias, flexibilidade e redes de distribuição](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md)
+### [Tarifas horárias, flexibilidade do consumo e redes de distribuição](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md)
 
-Investigo curvas de carga e otimização tarifária sistematicamente desde 2018. A pesquisa evoluiu da análise de unidades comerciais para os efeitos da escolha tarifária e do deslocamento de consumo sobre consumidores e redes.
+Linha de estudos iniciada em **2018**, com [TCC de Engenharia Elétrica publicado pela PUCRS em 2020](https://hdl.handle.net/10923/27902), [contribuição à CP 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.pt-BR.md) e duas notas técnicas independentes em 2026. A ANEEL registrou a contribuição nos itens **127, 146 e 203** da NT Conjunta nº 14/2026.
 
-| Ano | Trabalho |
-| --- | --- |
-| **2020** | [TCC na PUCRS](https://hdl.handle.net/10923/27902) · Otimização tarifária em 12 unidades comerciais multisite. |
-| **Mar. 2026** | [Contribuição à CP 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.pt-BR.md) · Citada nos itens 127, 146 e 203 da NT Conjunta nº 14/2026 da ANEEL. |
-| **Nov.–dez. 2026** | [Notas Técnicas I e II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · Faturamento, flexibilidade e efeitos sobre as redes. |
+Na Nota Técnica II, comparei **499 perfis de consumidores em 12 concessões** e **99 redes-tipo**. A análise examina tanto o efeito da tarifa sobre a conta quanto a mudança das máximas da rede quando o consumo é deslocado entre horários.
 
-![Perfis com custo anual de TE e TUSD igual ou inferior ao da Convencional após deslocamento simulado da energia de ponta. Nota Técnica II (2026).](./tarifa-pt.svg)
+![Resultados da Nota Técnica II: perfis representativos com custo anual de TE e TUSD igual ou inferior à modalidade convencional sob diferentes cenários de deslocamento da ponta.](./tarifa-pt.svg)
 
-[**Resultados da pesquisa**](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [Metodologia](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md) · [Fontes](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/sources.md)
+[**Abrir pesquisa e resultados**](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [Ler os PDFs](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Metodologia](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md)
 
-## Pesquisa em desenvolvimento
+A continuidade dessa linha inclui uma *policy note* em revisão, que consolida as duas notas e o contexto técnico-regulatório.
 
-**[Operação e flexibilidade do SIN](./research/sin-operational-regimes/README.pt-BR.md)**
+### [Operação e flexibilidade do Sistema Interligado Nacional](./research/sin-operational-regimes/README.pt-BR.md)
 
-Estudos em andamento sobre a evolução da carga, a integração de fontes renováveis e os desafios operacionais e econômicos do sistema elétrico brasileiro, com base em informações públicas do ONS e da CCEE. Em 2026/2, participo como aluno externo de uma disciplina de pesquisa do PPGEPS/UTFPR.
+Pesquisa em andamento sobre mudanças nos padrões de carga, integração de renováveis e implicações operacionais e econômicas no SIN, com informações públicas do ONS e da CCEE. Uma conexão já publicada com essa linha aparece na [Nota Técnica I sobre tarifas, páginas 11 e 14](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf).
 
-## Outras linhas de pesquisa
+Em 2026/2, participo como aluno externo de uma disciplina de pesquisa do PPGEPS/UTFPR. Os manuscritos em desenvolvimento não estão disponibilizados no GitHub.
 
-| Área | Estudos |
-| --- | --- |
-| **Mercados de energia** | Abertura do mercado, competição varejista, economia de carteiras e [IPC-Varejista](https://axionnenergia.com/modelos/mercado-livre-bt). |
-| **Flexibilidade e recursos distribuídos** | Resposta da demanda, armazenamento e coordenação entre consumo, rede e sistema. |
+[**Consultar a pesquisa em andamento**](./research/sin-operational-regimes/README.pt-BR.md)
 
-[Ver o índice de pesquisas](./research/README.pt-BR.md)
+### Mercados de energia e inteligência comercial
+
+Desenvolvo estudos sobre a abertura do mercado livre, competição varejista, análise econômico-comercial e indicadores como o **IPC-Varejista**, conectando dados de mercado à avaliação de alternativas para empresas e consumidores.
+
+[Estudos na AXIONN](https://axionnenergia.com/intelligence) · [Mercado livre na baixa tensão](https://axionnenergia.com/modelos/mercado-livre-bt)
 
 ## Publicações selecionadas
 
-[**A era da eletricidade exige olhar além da energia média**](https://megawhat.uol.com.br/opiniao-da-comunidade/a-era-da-eletricidade-exige-olhar-alem-da-energia-media/) · MegaWhat, 2026
+- [A era da eletricidade exige olhar além da energia média](https://megawhat.uol.com.br/opiniao-da-comunidade/a-era-da-eletricidade-exige-olhar-alem-da-energia-media/) · *MegaWhat*, 2026.
+- [Quando a flexibilidade do consumidor também beneficia o sistema](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/) · *Canal Solar*, 2026.
+- [Abertura do mercado livre: escala e perfis](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html) · *Jornal do Comércio*, 2026.
 
-[**Quando a flexibilidade do consumidor também beneficia o sistema**](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/) · Canal Solar, 2026
+## Experiência e formação
 
-[**Abertura do mercado livre: escala e perfis**](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html) · Jornal do Comércio, 2026
+Engenheiro eletricista pela **PUCRS**, com MBAs em liderança, inovação e inteligência competitiva. Participei do desenvolvimento do **SMART** na GV Energy/ENGIE Soluções e sou coautor do **SIG ENERGY/SMART DATA**, registrado no INPI sob o nº **BR 51 2017 000285-1**. Minha atuação acadêmica inclui coorientação de TCC na UTFPR e palestras convidadas.
 
-## Experiência em desenvolvimento e pesquisa
-
-Participei da evolução do **SMART**, sistema de gestão de energia da GV Energy/ENGIE, e sou coautor do **SIG ENERGY/SMART DATA**, registrado no INPI sob o nº **BR 51 2017 000285-1**. Também atuo em atividades acadêmicas, incluindo coorientação de TCC na UTFPR e palestras convidadas.
-
-[Lattes](https://lattes.cnpq.br/5377588541788563) · [Publicações AXIONN](https://axionnenergia.com/intelligence)
+[Índice de pesquisas](./research/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [Publicações na AXIONN](https://axionnenergia.com/intelligence)

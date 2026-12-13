@@ -2,28 +2,26 @@
 
 [Português](./README.pt-BR.md) · [Professional profile](../README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563)
 
-My research covers energy economics, power systems and electricity markets. Each documented study brings together its results, sources and publication record.
+This index brings together my research on electrical engineering, energy economics and electricity-market intelligence. Published studies link to their full documents and sources; ongoing work is described according to its publication status.
 
 ## Time-of-use tariffs and demand flexibility
 
-**[Explore tariff-design research](https://github.com/engineer-insight/brazil-time-of-use-tariffs)**
+**[Time-of-use pricing and distribution networks in Brazil](https://github.com/engineer-insight/brazil-time-of-use-tariffs)**
 
-This research began in 2018 and includes my [2020 PUCRS final project](https://hdl.handle.net/10923/27902), [contribution to ANEEL Public Consultation 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.md) and Technical Notes I and II from 2026. The studies examine tariff choice, consumer bills and network peaks under demand-shifting scenarios.
+Research conducted since 2018, including my 2020 PUCRS final project, a submission to ANEEL Public Consultation 46/2025 and two independent technical notes from 2026. The studies examine how tariff structures and shifts in consumption affect both customer bills and network peaks. A policy note integrating these analyses and their regulatory context is under revision.
 
-[Results](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · [Methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) · [Sources and publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/sources.md)
+[Full-text publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) · [Regulatory record](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md)
 
 ## Brazilian power-system operation and flexibility
 
-**[Explore the research in development](./sin-operational-regimes/README.md)**
+**[Power-system research](./sin-operational-regimes/README.md)**
 
-Ongoing studies on changing demand patterns, renewable generation and the operational and economic conditions of Brazil's power system. The work uses publicly available ONS and CCEE data. Academic activities include attending a course at UTFPR's PPGEPS as an external student in 2026/2.
+Ongoing studies of changing demand patterns, renewable integration and operational and economic conditions in the Brazilian interconnected system, using public ONS and CCEE information. Technical Note I in the tariff-design line already contains a chart associated with this work. Academic manuscripts are not currently available for public release.
 
-## Other research areas
+[Research scope](./sin-operational-regimes/README.md) · [Reference in Technical Note I](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)
 
-| Area | Publications and work |
-| --- | --- |
-| **Retail electricity markets and market intelligence** | Low-voltage market opening, competition and market indicators including IPC-Varejista. [Article on market scale and customer profiles](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html). |
+## Markets and commercial intelligence
 
-Further studies will be included as they are completed.
+Electricity-market liberalization, retail competition and indicators applied to market analysis, including IPC-Varejista.
 
-[AXIONN publications](https://axionnenergia.com/intelligence)
+[AXIONN studies](https://axionnenergia.com/intelligence) · [Article on market liberalization](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html)

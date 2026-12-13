@@ -1,29 +1,27 @@
 # Pesquisa aplicada
 
-[English](./README.md) · [Perfil profissional](../README.pt-BR.md) · [Lattes](https://lattes.cnpq.br/5377588541788563)
+[English](./README.md) · [Perfil profissional](../README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563)
 
-Reuni aqui minhas pesquisas sobre economia da energia, sistemas elétricos e mercados. Cada trabalho apresenta seus resultados, bases utilizadas e referências de publicação.
+Este índice reúne minhas linhas de pesquisa em engenharia elétrica, economia da energia e inteligência de mercado. Os estudos publicados têm seus documentos, resultados e fontes disponíveis; os trabalhos em desenvolvimento são apresentados conforme o estágio de divulgação.
 
 ## Tarifas horárias e flexibilidade do consumo
 
-**[Consultar a pesquisa tarifária](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md)**
+**[Tarifas horárias e redes de distribuição no Brasil](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md)**
 
-A linha de investigação começou em 2018. Inclui o [TCC de 2020 na PUCRS](https://hdl.handle.net/10923/27902), a [contribuição à CP 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.pt-BR.md) e as Notas Técnicas I e II de 2026. O estudo compara escolhas tarifárias e a forma como o deslocamento do consumo afeta a fatura e as máximas das redes.
+Pesquisa desenvolvida desde 2018, reunindo o TCC da PUCRS (2020), a contribuição à CP 46/2025 da ANEEL e duas notas técnicas independentes de 2026. Os estudos comparam o efeito de tarifas e alterações no horário do consumo sobre a conta e as máximas da rede. Uma *policy note* que integra as notas anteriores e o contexto regulatório está em revisão.
 
-[Resultados](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [Metodologia](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md) · [Fontes e publicações](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/sources.md)
+[Textos completos](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Metodologia](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md) · [Registro regulatório](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md)
 
 ## Operação e flexibilidade do SIN
 
-**[Consultar a pesquisa em desenvolvimento](./sin-operational-regimes/README.pt-BR.md)**
+**[Pesquisa sobre o Sistema Interligado Nacional](./sin-operational-regimes/README.pt-BR.md)**
 
-Investigação em curso sobre a evolução dos padrões de carga, geração renovável e condições operativas e econômicas do SIN. Utilizo bases públicas do ONS e da CCEE. A atividade acadêmica inclui participação como aluno externo no PPGEPS/UTFPR em 2026/2.
+Estudos em andamento sobre a evolução da carga, integração das fontes renováveis e condições operacionais e econômicas do SIN, com informações públicas do ONS e da CCEE. A Nota Técnica I da linha tarifária já contém um gráfico relacionado a essa pesquisa. Os manuscritos acadêmicos ainda não estão disponíveis para divulgação.
 
-## Outras frentes
+[Consultar o escopo](./sin-operational-regimes/README.pt-BR.md) · [Referência na Nota Técnica I](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)
 
-| Linha | Publicações e trabalhos |
-| --- | --- |
-| **Mercado livre e inteligência setorial** | Abertura da baixa tensão, competição e indicadores de mercado, incluindo o IPC-Varejista. [Artigo sobre escala e perfis](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html). |
+## Mercados e inteligência comercial
 
-As próximas publicações dessas linhas serão incorporadas ao acervo conforme forem concluídas.
+Abertura do mercado livre, competição varejista e indicadores aplicados à análise de mercado, incluindo o IPC-Varejista.
 
-[Publicações AXIONN](https://axionnenergia.com/intelligence)
+[Estudos na AXIONN](https://axionnenergia.com/intelligence) · [Artigo sobre abertura de mercado](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html)
