@@ -6,11 +6,11 @@ Reuni aqui minhas pesquisas sobre economia da energia, sistemas elétricos e mer
 
 ## Tarifas horárias e flexibilidade do consumo
 
-**[Consultar a pesquisa tarifária](./tariff-design/README.pt-BR.md)**
+**[Consultar a pesquisa tarifária](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md)**
 
-A linha de investigação começou em 2018. Inclui o [TCC de 2020 na PUCRS](https://hdl.handle.net/10923/27902), a [contribuição à CP 46/2025](./tariff-design/consultation-cp46-2025.pt-BR.md) e as Notas Técnicas I e II de 2026. O estudo compara escolhas tarifárias e a forma como o deslocamento do consumo afeta a fatura e as máximas das redes.
+A linha de investigação começou em 2018. Inclui o [TCC de 2020 na PUCRS](https://hdl.handle.net/10923/27902), a [contribuição à CP 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.pt-BR.md) e as Notas Técnicas I e II de 2026. O estudo compara escolhas tarifárias e a forma como o deslocamento do consumo afeta a fatura e as máximas das redes.
 
-[Resultados](./tariff-design/README.pt-BR.md) · [Metodologia](./tariff-design/methodology.pt-BR.md) · [Fontes e publicações](./tariff-design/sources.md)
+[Resultados](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [Metodologia](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md) · [Fontes e publicações](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/sources.md)
 
 ## Outras frentes
 

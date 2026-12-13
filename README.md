@@ -6,19 +6,19 @@ I am an electrical engineer working in energy management, electricity markets an
 
 ## Featured research
 
-### [Time-of-use tariffs, demand flexibility and distribution networks](./research/tariff-design/README.md)
+### [Time-of-use tariffs, demand flexibility and distribution networks](https://github.com/engineer-insight/brazil-time-of-use-tariffs)
 
 I have studied load profiles and tariff optimization systematically since 2018, progressing from commercial-unit assessments to the economic and network effects of time-of-use pricing and demand flexibility.
 
 | Year | Work |
 | --- | --- |
 | **2020** | [PUCRS final project](https://hdl.handle.net/10923/27902) · Tariff optimization across 12 multisite commercial units. |
-| **Mar 2026** | [Submission to ANEEL Public Consultation 46/2025](./research/tariff-design/consultation-cp46-2025.md) · Cited in items 127, 146 and 203 of Joint Technical Note 14/2026. |
-| **Nov–Dec 2026** | [Independent Technical Notes I and II](./research/tariff-design/README.md) · Consumer bills, flexibility and distribution-network effects. |
+| **Mar 2026** | [Submission to ANEEL Public Consultation 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.md) · Cited in items 127, 146 and 203 of Joint Technical Note 14/2026. |
+| **Nov–Dec 2026** | [Independent Technical Notes I and II](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · Consumer bills, flexibility and distribution-network effects. |
 
 ![Representative profiles with annual TE and TUSD charges at or below Conventional under hypothetical shifts of peak-period energy. Technical Note II (2026).](./tarifa-en.svg)
 
-[**Research findings**](./research/tariff-design/README.md) · [Methodology](./research/tariff-design/methodology.md) · [Sources](./research/tariff-design/sources.md)
+[**Research findings**](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · [Methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) · [Sources](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/sources.md)
 
 ## Other research areas
 

@@ -6,19 +6,19 @@ Sou engenheiro eletricista, com atuação em gestão de energia, inteligência d
 
 ## Pesquisa em destaque
 
-### [Tarifas horárias, flexibilidade e redes de distribuição](./research/tariff-design/README.pt-BR.md)
+### [Tarifas horárias, flexibilidade e redes de distribuição](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md)
 
 Investigo curvas de carga e otimização tarifária sistematicamente desde 2018. A pesquisa evoluiu da análise de unidades comerciais para os efeitos da escolha tarifária e do deslocamento de consumo sobre consumidores e redes.
 
 | Ano | Trabalho |
 | --- | --- |
 | **2020** | [TCC na PUCRS](https://hdl.handle.net/10923/27902) · Otimização tarifária em 12 unidades comerciais multisite. |
-| **Mar. 2026** | [Contribuição à CP 46/2025](./research/tariff-design/consultation-cp46-2025.pt-BR.md) · Citada nos itens 127, 146 e 203 da NT Conjunta nº 14/2026 da ANEEL. |
-| **Nov.–dez. 2026** | [Notas Técnicas I e II](./research/tariff-design/README.pt-BR.md) · Faturamento, flexibilidade e efeitos sobre as redes. |
+| **Mar. 2026** | [Contribuição à CP 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.pt-BR.md) · Citada nos itens 127, 146 e 203 da NT Conjunta nº 14/2026 da ANEEL. |
+| **Nov.–dez. 2026** | [Notas Técnicas I e II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · Faturamento, flexibilidade e efeitos sobre as redes. |
 
 ![Perfis com custo anual de TE e TUSD igual ou inferior ao da Convencional após deslocamento simulado da energia de ponta. Nota Técnica II (2026).](./tarifa-pt.svg)
 
-[**Resultados da pesquisa**](./research/tariff-design/README.pt-BR.md) · [Metodologia](./research/tariff-design/methodology.pt-BR.md) · [Fontes](./research/tariff-design/sources.md)
+[**Resultados da pesquisa**](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [Metodologia](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md) · [Fontes](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/sources.md)
 
 ## Outras linhas de pesquisa
 
