@@ -12,11 +12,11 @@ This research began in 2018 and includes my [2020 PUCRS final project](https://h
 
 [Results](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · [Methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) · [Sources and publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/sources.md)
 
-## Operational and economic regimes of the Brazilian power system
+## Brazilian power-system operation and flexibility
 
 **[Explore the research in development](./sin-operational-regimes/README.md)**
 
-Ongoing research using hourly data to examine residual load, ramp metrics, data products, electricity prices and operational-economic regimes. This includes a manuscript under revision discussed at PP236EP research seminars at UTFPR's PPGEPS, attended as an external student in 2026/2.
+Ongoing studies on changing demand patterns, renewable generation and the operational and economic conditions of Brazil's power system. The work uses publicly available ONS and CCEE data. Academic activities include attending a course at UTFPR's PPGEPS as an external student in 2026/2.
 
 ## Other research areas
 
