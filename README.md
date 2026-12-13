@@ -24,7 +24,7 @@ I have studied load profiles and tariff optimization systematically since 2018, 
 
 **[Operational and economic risk regimes in the Brazilian power system](./research/sin-operational-regimes/README.md)**
 
-An hourly-data research project involving residual load, ramps and electricity prices. During 2026/2, I participate as an external student in UTFPR's PPGEPS course PP236EP. I plan to apply for master's admission in 2027/1, subject to selection.
+An ongoing research agenda involving hourly ONS and CCEE data on residual load, ramps, electricity prices and operational-economic risk regimes. The work is discussed in PP236EP at UTFPR's PPGEPS with Prof. Dr. Géremi Gilson Dranka. I attend the course as an external student in 2026/2.
 
 ## Other research areas
 

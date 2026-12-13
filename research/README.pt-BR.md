@@ -16,7 +16,7 @@ A linha de investigação começou em 2018. Inclui o [TCC de 2020 na PUCRS](http
 
 **[Consultar a pesquisa em desenvolvimento](./sin-operational-regimes/README.pt-BR.md)**
 
-Pesquisa sobre carga residual, rampas e diferenças entre condições operacionais e econômicas do SIN, com dados horários desde 2023. O trabalho está vinculado à atividade atual como aluno externo da PP236EP, do PPGEPS/UTFPR, e à candidatura pretendida para 2027/1.
+Agenda de pesquisa em andamento sobre carga residual, rampas, produtos de dados, preços e regimes operacionais e econômicos do SIN, com séries horárias desde 2023. Inclui um manuscrito em revisão discutido em seminários da PP236EP, do PPGEPS/UTFPR, cursada como aluno externo no semestre 2026/2.
 
 ## Outras frentes
 
