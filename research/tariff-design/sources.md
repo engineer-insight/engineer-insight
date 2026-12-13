@@ -1,5 +1,7 @@
 # Fontes e publicações | Sources and publications
 
+**Acervo atualizado:** [fontes e datas de referência](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/sources.md) · [textos completos](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md). Esta página é mantida para compatibilidade com links antigos.
+
 [Pesquisa](./README.pt-BR.md) · [Research](./README.md)
 
 ## Publicações
@@ -22,7 +24,7 @@ Figueiró, Felipe. *Hora Certa e flexibilidade na baixa tensão*. Nota técnica 
 
 Figueiró, Felipe. *Hora Certa e participação da baixa tensão: sinal tarifário, horário de reposição e efeitos sobre a rede*. Nota técnica independente, **9 de dezembro de 2026**, revisão 3, 15 páginas. Perfis de consumidores, redes-tipo e sensibilidades de horário e duração da resposta.
 
-O GitHub reúne a apresentação e os métodos selecionados desses trabalhos; os PDFs integrais das duas notas de 2026 podem ser solicitados ao autor.
+Os PDFs das notas e da contribuição à CP 46/2025 encontram-se no [acervo público atualizado](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md), com identificação das versões. O documento disponível da Nota I no novo repositório é de 22/11/2026; a revisão posterior de 25/11/2026 não está hospedada ali.
 
 ## Bases de dados e documentos
 

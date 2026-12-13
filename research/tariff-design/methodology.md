@@ -1,5 +1,7 @@
 # Methodology
 
+**Current methodology:** [consult the dedicated repository](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md). This page remains as a historical record of the previous research portfolio structure.
+
 [Research](./README.md) · [Português](./methodology.pt-BR.md) · [Sources](./sources.md)
 
 The 2020 and 2026 studies address related questions using different datasets. This page summarizes the main parameters of the two technical notes from 2026.
