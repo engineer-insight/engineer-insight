@@ -1,70 +1,54 @@
-# Time-of-Use Tariffs, Demand Flexibility and Distribution Networks in Brazil
+# Time-of-use tariffs and demand flexibility in Brazil
 
-**Felipe Figueiró** · Electrical engineering · Independent applied research  
-**Research pursued since 2018** · First institutional publication: PUCRS, 2020
+**Felipe Figueiró** · Applied research in electrical engineering · 2018–present
 
-[Português](./README.pt-BR.md) · [Profile](../../README.md) · [Methodology](./methodology.md) · [Sources](./sources.md) · [Regulatory record (PT)](./regulatory-record.pt-BR.md)
+[Português](./README.pt-BR.md) · [Research](../README.md) · [Methodology](./methodology.md) · [Sources](./sources.md)
 
-## Research question
+Tariff choice depends on how and when each consumer uses electricity. Some load profiles benefit from a time-of-use tariff without changing their routine. Others need to move consumption to different hours, while some remain better served by the Conventional tariff. At the distribution level, the timing and concentration of that shift can also change network peaks.
 
-How do tariff structures and electricity-use timing affect a consumer's bill? Under what conditions can rescheduling demand also lower — or increase — peak power on distribution networks?
+I have worked on these questions systematically since 2018, moving from commercial-unit assessments to studies involving distributed generation, batteries, representative network curves and demand flexibility.
 
-The work progressed from commercial-unit tariff assessments to representative residential, rural and commercial load profiles, network types, demand-response scenarios and storage. **The studies have distinct populations, methods and assumptions**; their samples must not be treated as one comparable statistical series.
+## Research history
 
-## Research record
-
-| Year | Study | Evidence and scope |
+| Year | Study | Scope |
 | --- | --- | --- |
-| **2018** | Systematic tariff-optimization studies | Research-history milestone reported by the author; the first institutionally archived work found dates from 2020. |
-| **2020** | [Electrical Engineering final project — PUCRS](https://hdl.handle.net/10923/27902) | 12 commercial units across six business categories and at least six distribution utilities. Four units showed favorable outcomes under the time-of-use tariff in the study's conditions. |
-| **Nov 2026** | Technical Note I · *Hora Certa e flexibilidade na baixa tensão* | 12 B3 commercial load profiles for Energisa Minas Rio, 2026–27 tariffs, load shifting, storage and an illustrative distribution circuit. |
-| **Dec 2026** | Technical Note II · *Hora Certa e participação da baixa tensão* (revision 3) | 499 representative consumer profiles across 12 distribution concessions and 99 representative network curves. |
+| **2018** | Systematic studies begin | Load profiles and tariff optimization for low-voltage consumers. |
+| **2020** | [Electrical Engineering final project, PUCRS](https://hdl.handle.net/10923/27902) | 12 commercial units across six business categories and at least six utilities. Four units had favorable results under the White tariff. |
+| **Nov 2026** | *Hora Certa e flexibilidade na baixa tensão* · Technical Note I | 12 B3 commercial profiles at Energisa Minas Rio; tariffs, load shifting, distributed generation, storage and an illustrative circuit. |
+| **Dec 2026** | *Hora Certa e participação da baixa tensão* · Technical Note II, rev. 3 | 499 profiles across 12 concessions and 99 representative network curves, examining bills and the timing of shifted demand. |
 
-The 2020 final project is archived by PUCRS. The 2026 notes are **independent technical reports**, not publications by ANEEL or peer-reviewed journal articles. This repository provides curated summaries; the full 2026 report PDFs are not hosted here.
+[PUCRS institutional record](https://hdl.handle.net/10923/27902) · [Technical-note references](./CITATION.md)
 
-## Selected result · Technical Note II
+## Findings from the 2026 studies
 
-For the principal billing experiment, each profile was re-billed under **Conventional and White (Branca) tariffs**. Then 5–20% of weekday peak-period energy was hypothetically shifted to off-peak hours while total energy remained fixed.
+In Note II, I compared **499 consumer profiles** under Conventional and White tariffs, first keeping the original schedule and then shifting part of weekday peak-period consumption to off-peak hours. Each profile's annual energy remained constant.
 
-![Representative profiles with annual energy and distribution charges at or below Conventional tariff. Technical Note II, 9 Dec 2026, revision 3.](../../tarifa-en.svg)
+![Profiles with annual TE and TUSD charges at or below Conventional with 0%, 5%, 10%, 15% and 20% of weekday peak energy shifted.](../../tarifa-en.svg)
 
-| Weekday peak energy shifted | Profiles ≤ Conventional | Profiles above Conventional |
-| :-- | --: | --: |
-| 0% | 291 | 208 |
-| 5% | 321 | 178 |
-| 10% | 359 | 140 |
-| 15% | 387 | 112 |
-| 20% | 419 | 80 |
+| Weekday peak energy shifted | Profiles at or below Conventional cost |
+| --- | ---: |
+| 0% | 291 of 499 |
+| 5% | 321 of 499 |
+| 10% | 359 of 499 |
+| 15% | 387 of 499 |
+| 20% | 419 of 499 |
 
-**Interpretation:** these are counts among **499 equally weighted profiles**, not percentages of Brazilian consumers. The main comparison covers **TE + TUSD** (energy and distribution network charges), before taxes, tariff flags and public-lighting charges; it excludes distributed generation. Demand response was simulated, not observed.
+With unchanged consumption timing, **291 profiles** had annual TE and TUSD charges at or below Conventional. That count rose to **387** when 15% of peak-period energy was shifted. The calculation uses equally weighted representative profiles, White-tariff prices, and excludes on-site generation, taxes and tariff flags in this main scenario.
 
-### Bill savings are not synonymous with grid relief
+### Consumer savings and distribution-network peaks
 
-Of **99 representative network curves**, with 20% of peak energy uniformly replenished over two hours, **37** exceeded their original maxima for the 12:00–14:00 window, compared with **67** at the beginning of nighttime off-peak. When the same energy was concentrated in **30 minutes**, the respective counts rose to **93** and **91**. These scenarios are **not measurements of actual feeder overload**.
+The network results varied with the hour and duration of the shifted load. Across **99 representative network curves**, moving 20% of peak-period energy into a two-hour window produced **37 curves** above their original maximum at midday, compared with **67** at the start of nighttime off-peak.
 
-In the illustrative circuit from Note I, rescheduling a 10-kWh pump produces the same tariff saving, but differs in local peak power: **33 kW at midday** versus **38 kW at night**, compared with **35 kW** under the original routine.
+When the same energy was concentrated into **30 minutes**, those counts increased to **93** and **91**, respectively. The return period matters as much as the selected time band.
 
-## Implications for practice
+Note I illustrates the issue with a pump. Moving its load to midday or nighttime saves the same R$ 11.37 per working day, yet the illustrative circuit reaches **33 kW at midday** or **38 kW at night**, compared with **35 kW** in the original routine.
 
-| Decision context | Contribution | Boundary |
-| --- | --- | --- |
-| **Consumers and businesses** | Compare tariffs and feasible consumption schedules. | No universal savings or assumption that all loads are shiftable. |
-| **Distribution utilities** | Screen timing, duration and concentration effects in representative network profiles. | No feeder-specific power-flow or thermal-overload conclusion. |
-| **Regulators and planners** | Evaluate heterogeneity and the case for individual information and measured response. | No estimate of national adoption or policy causality. |
-| **Consulting and service development** | Frame segment economics, alternatives and sensitivity tests. | No proof of contracted revenue or bankable storage returns. |
+## Uses of the research
 
-## Research documentation
+Tariff assessment starts with the consumer's load profile and the operational scope for moving demand. Distribution-network assessment also needs the timing, duration and coincidence of that demand. For tariff modernization, individual billing information and measured response can help assess both outcomes.
 
-- [Methodology, scenarios and interpretation limits](./methodology.md)
-- [Primary sources, dates, versions and bibliographic records](./sources.md)
-- [Regulatory record (Portuguese)](./regulatory-record.pt-BR.md)
-- [Citation guide](./CITATION.md)
-- [Previous technical-note summary](../tariff-design.md)
+Technical Notes I and II preceded the **11 December 2026** approval of Tarifa Hora Certa. Their calculations use the White-tariff prices and regulatory assumptions considered at the time, rather than the final approved tariff rules.
 
-## Disclosure and status
+## Research material
 
-Technical Note II's principal billing experiment uses **103 B1, 100 B2 and 296 B3 profiles**. Network-curve and GD/storage experiments are separate analytical scopes. The analytical code and intermediate matrices are not published, so **complete computational reproducibility is not claimed**.
-
-**Timing matters:** ANEEL approved the Tarifa Hora Certa changes on **11 December 2026**, after the two independent notes. Their calculations use the tariff prices and regulatory scenarios specified at the respective analysis dates, **not a retrospective simulation of the final approved rules**.
-
-**Author:** Felipe Figueiró, independent applied research; professional association with [AXIONN](https://axionnenergia.com/sobre). PUCRS is associated with the 2020 final project. ANEEL and ONS are data and regulatory sources, not sponsors or endorsers of these independent reports.
+[Methodology](./methodology.md) · [Data sources and dates](./sources.md) · [Regulatory record (Portuguese)](./regulatory-record.pt-BR.md) · [Citation details](./CITATION.md)

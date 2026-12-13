@@ -1,21 +1,19 @@
-# Research & Applied Engineering
+# Applied research
 
 [Português](./README.pt-BR.md) · [Profile](../README.md)
 
-Felipe Figueiró's portfolio of **applied electrical engineering, energy economics, power-system and electricity-regulation research**. The emphasis is on research questions, evidence, methods, limitations and implications for decisions — not on programming tools.
+Research by Felipe Figueiró on electrical engineering, energy economics and electricity-market intelligence. The collection brings together findings, publications and the sources behind each study.
 
-## Documented research
+## Tariff design and flexibility
 
-### [Time-of-use tariffs, demand flexibility and distribution networks](./tariff-design/README.md)
+**[Time-of-use tariffs, demand flexibility and distribution networks in Brazil](./tariff-design/README.md)**
 
-**2018–present** · First institutional publication in 2020 (PUCRS); independent Technical Notes I and II in 2026. Comparative tariffs, consumer costs, load shifting, network-type sensitivity and tariff modernization.
+An ongoing research line since 2018, including a 2020 final project at PUCRS and two technical notes from 2026. The work examines tariff choice, consumption timing and their economic and network implications.
 
-[Research dossier](./tariff-design/README.md) · [Methodology](./tariff-design/methodology.md) · [2020 PUCRS publication](https://hdl.handle.net/10923/27902)
+[Explore the research](./tariff-design/README.md) · [PUCRS institutional publication](https://hdl.handle.net/10923/27902)
 
-## Research areas in development
+## Other research
 
-**Power-system operation and flexibility:** residual load, ramps, curtailment and operational-economic risk regimes. **Electricity markets and intelligence:** market liberalization, retail competition and market indicators.
+My work also covers residual load, ramps and power-system flexibility in Brazil, alongside electricity-market liberalization, retail competition and market intelligence. New studies will be added as they are published.
 
-These areas are not represented here as completed research repositories. Findings will be added once source, methodology, limitations and disclosure have been reviewed.
-
-[AXIONN analyses and publications](https://axionnenergia.com/intelligence)
+[Research at AXIONN](https://axionnenergia.com/intelligence)

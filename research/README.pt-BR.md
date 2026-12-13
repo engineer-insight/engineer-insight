@@ -1,21 +1,19 @@
-# Research & Applied Engineering
+# Pesquisa aplicada
 
 [English](./README.md) · [Perfil](../README.pt-BR.md)
 
-Acervo de **pesquisa aplicada em engenharia elétrica, economia da energia, operação do sistema e regulação** de Felipe Figueiró. O foco está em problemas investigados, resultados, hipóteses, fontes e consequências para decisões — não na demonstração de ferramentas de programação.
+Estudos de Felipe Figueiró em engenharia elétrica, economia da energia e inteligência de mercado. Aqui estão reunidos os resultados, as publicações e as fontes que permitem acompanhar o desenvolvimento de cada pesquisa.
 
-## Pesquisa documentada
+## Tarifas horárias e flexibilidade
 
-### [Tarifas horárias, flexibilidade e redes de distribuição](./tariff-design/README.pt-BR.md)
+**[Tarifas horárias, flexibilidade e redes de distribuição no Brasil](./tariff-design/README.pt-BR.md)**
 
-**2018–presente** · Primeira publicação institucional em 2020 (PUCRS); Notas Técnicas I e II em 2026. Estudos sobre adequação tarifária, faturamento, resposta do consumo, redes-tipo e modernização tarifária.
+Uma linha de pesquisa desenvolvida desde 2018, com TCC na PUCRS em 2020 e duas notas técnicas em 2026. O estudo aborda a escolha tarifária, a mudança de horários de consumo e seus efeitos econômicos e operacionais.
 
-[Consultar estudo](./tariff-design/README.pt-BR.md) · [Metodologia](./tariff-design/methodology.pt-BR.md) · [TCC no repositório PUCRS](https://hdl.handle.net/10923/27902)
+[Pesquisa completa](./tariff-design/README.pt-BR.md) · [TCC no repositório da PUCRS](https://hdl.handle.net/10923/27902)
 
-## Linhas de investigação em desenvolvimento
+## Outras linhas de pesquisa
 
-**Operação do SIN e flexibilidade:** carga residual, rampas, curtailment e regimes de risco operacional-econômico. **Mercados e inteligência energética:** abertura do mercado, varejo e indicadores de competitividade.
+Também desenvolvo estudos sobre carga residual, rampas e flexibilidade do SIN, além de inteligência de mercado, abertura do mercado livre e competição varejista. Os trabalhos serão incorporados ao acervo conforme forem publicados.
 
-Essas linhas ainda não são apresentadas como repositórios de pesquisas completas neste acervo. Os resultados serão adicionados após revisão das fontes, das limitações e do material passível de divulgação.
-
-[Publicações e análises da AXIONN](https://axionnenergia.com/intelligence)
+[Publicações na AXIONN](https://axionnenergia.com/intelligence)

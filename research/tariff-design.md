@@ -1,23 +1,15 @@
-# Time-of-use tariffs and low-voltage consumer participation
+# Time-of-use tariffs and low-voltage consumers
 
-Felipe Figueiró · Independent technical research · 2026
+**Felipe Figueiró** · Technical Notes I and II, 2026
 
-**[Open the complete research dossier](./tariff-design/README.md)** · [Português](./tariff-design.pt-BR.md) · [Profile](../README.md)
+[**Explore the full research**](./tariff-design/README.md) · [Português](./tariff-design.pt-BR.md) · [Profile](../README.md)
 
-## Technical Note I
+The research examines how tariff choice and the timing of electricity use affect both customer bills and peaks on distribution networks.
 
-*Hora Certa e flexibilidade na baixa tensão* — 25 November 2026.
+Note I covers 12 B3 commercial profiles from Energisa Minas Rio. Note II expands the analysis to **499 consumer profiles in 12 concessions and 99 representative network curves**.
 
-Twelve representative B3 commercial load profiles from Energisa Minas Rio; White-tariff 2026–27 prices, tariff choice, load shifting, distributed generation, storage and an illustrative network circuit.
+![Profiles with annual TE and TUSD at or below Conventional as weekday peak energy is shifted.](../tarifa-en.svg)
 
-## Technical Note II
+In Note II, **291 profiles** had annual charges at or below Conventional without a schedule change. Under a hypothetical 15% shift of peak-period energy, the count increased to **387**.
 
-*Hora Certa e participação da baixa tensão* — 9 December 2026, revision 3.
-
-The main comparison covers **499 equally weighted consumer profiles** across 12 concessions; there are also 99 representative network curves.
-
-![Counts with annual TE + TUSD at or below Conventional, 0–20% of weekday peak energy shifted.](../tarifa-en.svg)
-
-The counts are **291, 321, 359, 387 and 419** out of 499 for shifts of **0%, 5%, 10%, 15% and 20%**, respectively. Main experiment: no distributed generation, unchanged annual consumption, TE + TUSD before taxes, tariff flags and public-lighting charges. Not a population estimate or observed demand response.
-
-The complete methodology, 2020 PUCRS research record, regulatory chronology and source limitations are documented in the **[research dossier](./tariff-design/README.md)**.
+[Results, methodology and sources](./tariff-design/README.md) · [2020 PUCRS project](https://hdl.handle.net/10923/27902)
