@@ -18,19 +18,19 @@ The research examines residual-load trajectories and their relationship with pri
 
 The initial scope draws on publicly available hourly data from ONS and CCEE since 2023. Characterizing trajectories does not, on its own, establish that the power system lacks sufficient flexibility resources.
 
-## Academic activities and planned admission
+## Academic research activities
 
-During **the second semester of 2026**, I participate as an **external student** in **PP236EP — Applied Research Projects in Production Engineering**, part of UTFPR's PPGEPS-Multicampi graduate program, taught by **Prof. Dr. Géremi Gilson Dranka**.
+This is an **ongoing research agenda**, discussed within academic activities at UTFPR's **PPGEPS-Multicampi** program. During **the second semester of 2026**, I participate as an **external student** in **PP236EP — Applied Research Projects in Production Engineering**, taught by **Prof. Dr. Géremi Gilson Dranka**. Work on metrics and public data products has been discussed in the course's research seminars and remains under revision.
 
-I intend to apply for the **2027 first-semester master's intake** in the research line *Models and methods for decision support*, within *Management of Production Systems*. Admission and regular enrollment depend on the selection process. Participation in the course does not imply regular master's enrollment or a formally appointed supervisor.
+The research relates to the program's *Models and methods for decision support* line within *Management of Production Systems*. Formal enrollment in the academic master's program has **not yet been completed**; the relevant institutional admission process is planned for **2027/1**.
 
 [UTFPR — PPGEPS-Multicampi](https://www.utfpr.edu.br/cursos/programas-de-pos-graduacao/ppgeps-multicampi) · [PP236EP course listing, 2026/2](https://www.utfpr.edu.br/cursos/programas-de-pos-graduacao/ppgeps-multicampi/area-academica/calendario-academico/horarios-ppgeps-2026-2)
 
-## Work in preparation
+## Ongoing studies
 
 - **Metric and data product choices for residual load monitoring in the Brazilian power system.** Discussed in a PP236EP research seminar in December 2026; manuscript under revision, not submitted or accepted.
-- **Classification of operational and economic risk regimes in the SIN.** Research project being structured for the intended graduate program.
+- **Classification of operational and economic risk regimes in the SIN.** Ongoing investigation of hourly patterns, prices and operational conditions in the power system.
 
-Manuscripts and research findings will be added when cleared for public release. No published research article or completed master's dissertation is claimed here.
+Manuscripts and results will be added as versions suitable for public release are completed.
 
 *Status as of 13 December 2026.*

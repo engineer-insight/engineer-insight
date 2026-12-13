@@ -16,7 +16,7 @@ This research began in 2018 and includes my [2020 PUCRS final project](https://h
 
 **[Explore the research in development](./sin-operational-regimes/README.md)**
 
-Hourly-data research on residual-load ramps and the conditions associated with different operational and market-price outcomes. The current academic activity is as an external student in UTFPR's PPGEPS course PP236EP, with intended master's application for 2027/1.
+Ongoing research using hourly data to examine residual load, ramp metrics, data products, electricity prices and operational-economic regimes. This includes a manuscript under revision discussed at PP236EP research seminars at UTFPR's PPGEPS, attended as an external student in 2026/2.
 
 ## Other research areas
 

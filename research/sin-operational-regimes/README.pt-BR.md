@@ -18,19 +18,19 @@ A pesquisa examina as trajetórias da carga residual e sua relação com preços
 
 O recorte parte de séries horárias públicas do ONS e da CCEE desde 2023. A caracterização das trajetórias não equivale, por si só, à comprovação de insuficiência de recursos de flexibilidade.
 
-## Atividade acadêmica
+## Articulação acadêmica
 
-No semestre **2026/2**, participo como **aluno externo** da disciplina **PP236EP — Projetos de Pesquisa Aplicados à Engenharia de Produção**, do PPGEPS-Multicampi da UTFPR, ministrada pelo **Prof. Dr. Géremi Gilson Dranka**.
+Esta agenda já se desenvolve no contexto das atividades acadêmicas do **PPGEPS-Multicampi da UTFPR**. No semestre **2026/2**, participo como **aluno externo** da disciplina **PP236EP — Projetos de Pesquisa Aplicados à Engenharia de Produção**, ministrada pelo **Prof. Dr. Géremi Gilson Dranka**. O estudo sobre indicadores e produtos de dados foi discutido nos seminários da disciplina e segue em revisão.
 
-Pretendo ingressar no **mestrado acadêmico em 2027/1**, na linha *Modelos e métodos de suporte à tomada de decisão*, vinculada à área de concentração *Gestão dos Sistemas Produtivos*. A candidatura e o eventual vínculo regular dependem do processo seletivo. A participação atual na disciplina não constitui matrícula regular no mestrado nem confirmação de orientação formal.
+A pesquisa se relaciona à linha *Modelos e métodos de suporte à tomada de decisão*, na área de *Gestão dos Sistemas Produtivos*. A formalização do vínculo regular com o mestrado acadêmico é uma etapa institucional ainda pendente, prevista para o processo de ingresso de **2027/1**.
 
 [Programa PPGEPS-Multicampi — UTFPR](https://www.utfpr.edu.br/cursos/programas-de-pos-graduacao/ppgeps-multicampi) · [Disciplina PP236EP — oferta 2026/2](https://www.utfpr.edu.br/cursos/programas-de-pos-graduacao/ppgeps-multicampi/area-academica/calendario-academico/horarios-ppgeps-2026-2)
 
-## Trabalhos em preparação
+## Estudos em andamento
 
 - **Escolha de métricas e produtos de dados no monitoramento da carga residual do SIN.** Estudo discutido em seminário da PP236EP em dezembro de 2026; manuscrito em revisão, ainda sem submissão ou aceite.
-- **Classificação de regimes de risco operacional e econômico no SIN.** Projeto de investigação em estruturação para o percurso acadêmico pretendido.
+- **Classificação de regimes de risco operacional e econômico no SIN.** Linha de pesquisa em desenvolvimento sobre padrões horários, preços e condições operativas do sistema.
 
-Os manuscritos e os resultados de pesquisa serão incorporados quando houver versões definidas para divulgação. Não há artigo científico publicado nem dissertação concluída nesta linha neste momento.
+Os manuscritos e resultados serão incorporados ao acervo à medida que as versões para divulgação forem concluídas.
 
 *Situação descrita em 13 de dezembro de 2026.*
