@@ -20,11 +20,16 @@ I have studied load profiles and tariff optimization systematically since 2018, 
 
 [**Research findings**](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · [Methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) · [Sources](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/sources.md)
 
+## Research in development
+
+**[Operational and economic risk regimes in the Brazilian power system](./research/sin-operational-regimes/README.md)**
+
+An hourly-data research project involving residual load, ramps and electricity prices. During 2026/2, I participate as an external student in UTFPR's PPGEPS course PP236EP. I plan to apply for master's admission in 2027/1, subject to selection.
+
 ## Other research areas
 
 | Area | Work |
 | --- | --- |
-| **Brazilian power system** | Residual load, ramps, curtailment and electricity prices. [Analysis of system operation and distribution](https://axionnenergia.com/leituras/operacao-sin-fronteira-distribuicao). |
 | **Electricity markets** | Market liberalization, retail competition, portfolio economics and [IPC-Varejista](https://axionnenergia.com/modelos/mercado-livre-bt). |
 | **Flexibility and distributed resources** | Demand response, storage and coordination between consumers, networks and the power system. |
 
