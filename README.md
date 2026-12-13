@@ -2,43 +2,44 @@
 
 [Português](./README.pt-BR.md) · [Research](./research/README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre)
 
-I am an electrical engineer working in energy management, market intelligence, strategy and applied electricity-sector research. I spent nearly eleven years at GV Energy/ENGIE Soluções and have developed independent studies and projects at AXIONN since 2025. I hold an Electrical Engineering degree from PUCRS and two MBAs in management, innovation and competitive intelligence.
+I am an electrical engineer working in energy management, electricity markets and applied research. I spent nearly eleven years at GV Energy/ENGIE Soluções and have developed independent studies and projects at AXIONN since 2025. I hold an Electrical Engineering degree from PUCRS and two MBAs in management, innovation and competitive intelligence.
 
 ## Featured research
 
 ### [Time-of-use tariffs, demand flexibility and distribution networks](./research/tariff-design/README.md)
 
-I have studied load profiles and tariff optimization systematically since 2018. The work has progressed from commercial-unit assessments to consumer profiles, demand response and distribution-network impacts.
+I have studied load profiles and tariff optimization systematically since 2018, progressing from commercial-unit assessments to the economic and network effects of time-of-use pricing and demand flexibility.
 
-| Year | Research and regulatory work |
+| Year | Work |
 | --- | --- |
-| **2020** | [PUCRS undergraduate research](https://hdl.handle.net/10923/27902) — tariff optimization across 12 multisite commercial units. |
-| **Mar 2026** | [Contribution to ANEEL Public Consultation 46/2025](./research/tariff-design/consultation-cp46-2025.md) — cited in items 127, 146 and 203 of Joint Technical Note 14/2026. |
-| **Nov–Dec 2026** | [Technical Notes I and II](./research/tariff-design/README.md) — bills, load shifting and distribution-network effects. |
+| **2020** | [PUCRS final project](https://hdl.handle.net/10923/27902) · Tariff optimization across 12 multisite commercial units. |
+| **Mar 2026** | [Submission to ANEEL Public Consultation 46/2025](./research/tariff-design/consultation-cp46-2025.md) · Cited in items 127, 146 and 203 of Joint Technical Note 14/2026. |
+| **Nov–Dec 2026** | [Independent Technical Notes I and II](./research/tariff-design/README.md) · Consumer bills, flexibility and distribution-network effects. |
 
-![Profiles with annual TE and TUSD charges at or below Conventional under hypothetical shifts of peak-period energy. Technical Note II, 2026.](./tarifa-en.svg)
+![Representative profiles with annual TE and TUSD charges at or below Conventional under hypothetical shifts of peak-period energy. Technical Note II (2026).](./tarifa-en.svg)
 
-[**Research findings**](./research/tariff-design/README.md) · [Methodology](./research/tariff-design/methodology.md) · [Data sources](./research/tariff-design/sources.md)
+[**Research findings**](./research/tariff-design/README.md) · [Methodology](./research/tariff-design/methodology.md) · [Sources](./research/tariff-design/sources.md)
 
-## Other areas of work
+## Other research areas
 
-| Area | Focus |
+| Area | Work |
 | --- | --- |
-| **Brazilian power system** | Residual load, ramps, hourly prices, renewable curtailment and operational-economic risk regimes. |
+| **Brazilian power system** | Residual load, ramps, curtailment and electricity prices. [Analysis of system operation and distribution](https://axionnenergia.com/leituras/operacao-sin-fronteira-distribuicao). |
 | **Electricity markets** | Market liberalization, retail competition, portfolio economics and [IPC-Varejista](https://axionnenergia.com/modelos/mercado-livre-bt). |
-| **Distributed energy and flexibility** | Demand response, distributed generation, storage and technical-economic alternatives. |
-| **Regulation** | Contributions to ANEEL and MME consultations on tariffs, metering, distributed resources and system planning. |
+| **Flexibility and distributed resources** | Demand response, storage and coordination between consumers, networks and the power system. |
+
+[Research index](./research/README.md)
 
 ## Selected publications
 
-- [The age of electricity calls for looking beyond average energy consumption](https://megawhat.uol.com.br/opiniao-da-comunidade/a-era-da-eletricidade-exige-olhar-alem-da-energia-media/) — *MegaWhat*, 2026 (in Portuguese).
-- [When consumer flexibility also benefits the power system](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/) — *Canal Solar*, 2026 (in Portuguese).
-- [Electricity-market liberalization: scale and consumer profiles](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html) — *Jornal do Comércio*, 2026 (in Portuguese).
+[**The age of electricity calls for looking beyond average energy consumption**](https://megawhat.uol.com.br/opiniao-da-comunidade/a-era-da-eletricidade-exige-olhar-alem-da-energia-media/) · MegaWhat, 2026 (Portuguese)
 
-## Engineering and academic activity
+[**When consumer flexibility also benefits the power system**](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/) · Canal Solar, 2026 (Portuguese)
 
-I contributed to the development of **SMART**, the energy-monitoring and management system at GV Energy/ENGIE, and am a co-creator of **SIG ENERGY/SMART DATA**, registered with Brazil's INPI under **BR 51 2017 000285-1**. My academic activities include co-supervision of an undergraduate engineering project at UTFPR and invited talks on electricity markets and energy systems.
+[**Electricity-market liberalization: scale and consumer profiles**](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html) · Jornal do Comércio, 2026 (Portuguese)
 
-I am interested in joint research and technical exchanges involving power systems, energy economics, market intelligence and regulation.
+## Engineering and academic experience
 
-[Lattes CV](https://lattes.cnpq.br/5377588541788563) · [Further studies at AXIONN](https://axionnenergia.com/intelligence)
+I contributed to the development of **SMART**, the energy-management system at GV Energy/ENGIE, and am a co-creator of **SIG ENERGY/SMART DATA**, registered with Brazil's INPI under **BR 51 2017 000285-1**. My academic work includes co-supervision of a final-year engineering project at UTFPR and invited lectures.
+
+[Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN publications](https://axionnenergia.com/intelligence)

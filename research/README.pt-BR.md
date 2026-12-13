@@ -1,19 +1,24 @@
 # Pesquisa aplicada
 
-[English](./README.md) · [Perfil](../README.pt-BR.md)
+[English](./README.md) · [Perfil profissional](../README.pt-BR.md) · [Lattes](https://lattes.cnpq.br/5377588541788563)
 
-Estudos de Felipe Figueiró em engenharia elétrica, economia da energia e inteligência de mercado. Aqui estão reunidos os resultados, as publicações e as fontes que permitem acompanhar o desenvolvimento de cada pesquisa.
+Reuni aqui minhas pesquisas sobre economia da energia, sistemas elétricos e mercados. Cada trabalho apresenta seus resultados, bases utilizadas e referências de publicação.
 
-## Tarifas horárias e flexibilidade
+## Tarifas horárias e flexibilidade do consumo
 
-**[Tarifas horárias, flexibilidade e redes de distribuição no Brasil](./tariff-design/README.pt-BR.md)**
+**[Consultar a pesquisa tarifária](./tariff-design/README.pt-BR.md)**
 
-Uma linha de pesquisa desenvolvida desde 2018, com TCC na PUCRS em 2020, contribuição documentada à CP 46/2025 da ANEEL e duas notas técnicas em 2026. O estudo aborda a escolha tarifária, a mudança de horários de consumo e seus efeitos econômicos e operacionais.
+A linha de investigação começou em 2018. Inclui o [TCC de 2020 na PUCRS](https://hdl.handle.net/10923/27902), a [contribuição à CP 46/2025](./tariff-design/consultation-cp46-2025.pt-BR.md) e as Notas Técnicas I e II de 2026. O estudo compara escolhas tarifárias e a forma como o deslocamento do consumo afeta a fatura e as máximas das redes.
 
-[Pesquisa completa](./tariff-design/README.pt-BR.md) · [Contribuição à ANEEL](./tariff-design/consultation-cp46-2025.pt-BR.md) · [TCC na PUCRS](https://hdl.handle.net/10923/27902)
+[Resultados](./tariff-design/README.pt-BR.md) · [Metodologia](./tariff-design/methodology.pt-BR.md) · [Fontes e publicações](./tariff-design/sources.md)
 
-## Outras linhas de pesquisa
+## Outras frentes
 
-Também desenvolvo estudos sobre carga residual, rampas e flexibilidade do SIN, além de inteligência de mercado, abertura do mercado livre e competição varejista. Os trabalhos serão incorporados ao acervo conforme forem publicados.
+| Linha | Publicações e trabalhos |
+| --- | --- |
+| **Operação e flexibilidade do SIN** | Carga residual, rampas, preços horários e curtailment. [Análise sobre a fronteira entre operação e distribuição](https://axionnenergia.com/leituras/operacao-sin-fronteira-distribuicao). Pesquisa sobre regimes operacional-econômicos em desenvolvimento. |
+| **Mercado livre e inteligência setorial** | Abertura da baixa tensão, competição e indicadores de mercado, incluindo o IPC-Varejista. [Artigo sobre escala e perfis](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html). |
 
-[Publicações na AXIONN](https://axionnenergia.com/intelligence)
+As próximas publicações dessas linhas serão incorporadas ao acervo conforme forem concluídas.
+
+[Publicações AXIONN](https://axionnenergia.com/intelligence)

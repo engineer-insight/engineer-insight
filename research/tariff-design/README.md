@@ -2,7 +2,7 @@
 
 **Felipe Figueiró** · Applied research in electrical engineering · 2018–present
 
-[Português](./README.pt-BR.md) · [Research](../README.md) · [Methodology](./methodology.md) · [Sources](./sources.md)
+[Português](./README.pt-BR.md) · [Professional profile](https://github.com/engineer-insight) · [Methodology](./methodology.md) · [Sources](./sources.md)
 
 Tariff choice depends on how and when each consumer uses electricity. Some load profiles benefit from a time-of-use tariff without changing their routine. Others need to move consumption to different hours, while some remain better served by the Conventional tariff. At the distribution level, the timing and concentration of that shift can also change network peaks.
 
@@ -25,7 +25,7 @@ I have worked on these questions systematically since 2018, moving from commerci
 
 In Note II, I compared **499 consumer profiles** under Conventional and White tariffs, first keeping the original schedule and then shifting part of weekday peak-period consumption to off-peak hours. Each profile's annual energy remained constant.
 
-![Profiles with annual TE and TUSD charges at or below Conventional with 0%, 5%, 10%, 15% and 20% of weekday peak energy shifted.](../../tarifa-en.svg)
+![Profiles with annual TE and TUSD charges at or below Conventional with 0%, 5%, 10%, 15% and 20% of weekday peak energy shifted.](./figures/tariff-scenarios-en.svg)
 
 | Weekday peak energy shifted | Profiles at or below Conventional cost |
 | --- | ---: |
@@ -42,6 +42,8 @@ With unchanged consumption timing, **291 profiles** had annual TE and TUSD charg
 The network results varied with the hour and duration of the shifted load. Across **99 representative network curves**, moving 20% of peak-period energy into a two-hour window produced **37 curves** above their original maximum at midday, compared with **67** at the start of nighttime off-peak.
 
 When the same energy was concentrated into **30 minutes**, those counts increased to **93** and **91**, respectively. The return period matters as much as the selected time band.
+
+![Network curves exceeding their original maximum after shifting 20% of weekday peak energy. Two-hour, one-hour and 30-minute return windows, Technical Note II (2026).](./figures/network-peak-sensitivity-en.svg)
 
 Note I illustrates the issue with a pump. Moving its load to midday or nighttime saves the same R$ 11.37 per working day, yet the illustrative circuit reaches **33 kW at midday** or **38 kW at night**, compared with **35 kW** in the original routine.
 
