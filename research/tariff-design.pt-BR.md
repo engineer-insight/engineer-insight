@@ -2,34 +2,22 @@
 
 Felipe Figueiró · Pesquisa técnica independente · 2026
 
-[Perfil](../README.pt-BR.md) · [English](./tariff-design.md) · [Publicações AXIONN](https://axionnenergia.com/intelligence)
+**[Abrir o dossiê completo de pesquisa](./tariff-design/README.pt-BR.md)** · [English](./tariff-design.md) · [Perfil](../README.pt-BR.md)
 
 ## Nota Técnica I
 
-*Tarifa Hora Certa na baixa tensão: consumidor, GD e rede*  
-25 de novembro de 2026
+*Hora Certa e flexibilidade na baixa tensão* — 25 de novembro de 2026.
 
-Análise da escolha tarifária, geração distribuída, deslocamento de carga e armazenamento em baterias a partir de 12 perfis comerciais da concessão Energisa Minas Rio.
+Doze perfis B3 da Energisa Minas Rio, preços da Branca 2026–27, escolha tarifária, deslocamento de carga, geração distribuída, armazenamento e um circuito ilustrativo.
 
 ## Nota Técnica II
 
-*Hora Certa e participação da baixa tensão*  
-9 de dezembro de 2026 · Revisão 3
+*Hora Certa e participação da baixa tensão* — 9 de dezembro de 2026, revisão 3.
 
-O segundo estudo abrange 12 concessões, 499 consumidores-tipo e 99 redes-tipo. Examina os efeitos da tarifa horária sobre o faturamento e a influência do horário e da concentração da resposta da demanda.
+O recorte principal compara **499 consumidores-tipo com pesos iguais**, de 12 concessões; o estudo também examina 99 redes-tipo.
 
-![Perfis com custo anual de TE e TUSD igual ou inferior ao da Convencional: 291, 321, 359, 387 e 419 de 499, para deslocamentos de 0%, 5%, 10%, 15% e 20% da energia da ponta, respectivamente.](../tarifa-pt.svg)
+![Contagens de perfis com TE + TUSD anual igual ou inferior à Convencional após deslocar de 0 a 20% da energia da ponta útil.](../tarifa-pt.svg)
 
-Na condição original de consumo, 291 dos 499 perfis apresentaram custo anual de TE e TUSD igual ou inferior ao da Convencional. Com o deslocamento de 15% da energia da ponta dos dias úteis para o fora de ponta, esse número passou para 387. Nos outros 112 perfis, a Branca permaneceu mais cara.
+As contagens são **291, 321, 359, 387 e 419** dos 499 perfis, com **0%, 5%, 10%, 15% e 20%** de energia da ponta deslocada. Comparação principal sem MMGD, com consumo anual constante, TE + TUSD antes de tributos, bandeiras e iluminação pública. Não representa a população de consumidores nem resposta observada.
 
-### Metodologia
-
-Os 499 perfis receberam pesos iguais. O consumo total foi mantido constante entre os cenários. A comparação anual considera TE e TUSD, sem MMGD, tributos, bandeiras tarifárias e iluminação pública. A amostra não é probabilística e a resposta simulada não corresponde a comportamento observado.
-
-### Efeitos sobre a rede
-
-O horário e a concentração da reposição de energia também alteram as máximas simuladas das redes-tipo. A economia tarifária, isoladamente, não permite caracterizar os efeitos sobre as redes locais e o sistema elétrico.
-
-### Referência
-
-Figueiró, F. (2026). *Nota Técnica II. Hora Certa e participação da baixa tensão*. Revisão 3, pp. 1, 4 e 14. Tarifas e curvas de carga da ANEEL.
+A metodologia completa, o TCC de 2020 na PUCRS, a cronologia regulatória e os limites de inferência estão no **[dossiê de pesquisa](./tariff-design/README.pt-BR.md)**.
