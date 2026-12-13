@@ -22,9 +22,9 @@ Investigo curvas de carga e otimização tarifária sistematicamente desde 2018.
 
 ## Pesquisa em desenvolvimento
 
-**[Regimes de risco operacional e econômico no SIN](./research/sin-operational-regimes/README.pt-BR.md)**
+**[Operação e flexibilidade do SIN](./research/sin-operational-regimes/README.pt-BR.md)**
 
-Agenda de pesquisa em andamento com dados horários do ONS e da CCEE, envolvendo carga residual, rampas, preços e regimes de risco operacional-econômico. Os estudos vêm sendo discutidos na PP236EP do PPGEPS/UTFPR, com o Prof. Dr. Géremi Gilson Dranka. Em 2026/2, participo da disciplina como aluno externo.
+Estudos em andamento sobre a evolução da carga, a integração de fontes renováveis e os desafios operacionais e econômicos do sistema elétrico brasileiro, com base em informações públicas do ONS e da CCEE. Em 2026/2, participo como aluno externo de uma disciplina de pesquisa do PPGEPS/UTFPR.
 
 ## Outras linhas de pesquisa
 

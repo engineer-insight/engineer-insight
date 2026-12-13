@@ -12,11 +12,11 @@ A linha de investigação começou em 2018. Inclui o [TCC de 2020 na PUCRS](http
 
 [Resultados](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [Metodologia](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md) · [Fontes e publicações](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/sources.md)
 
-## Regimes operacionais e econômicos do SIN
+## Operação e flexibilidade do SIN
 
 **[Consultar a pesquisa em desenvolvimento](./sin-operational-regimes/README.pt-BR.md)**
 
-Agenda de pesquisa em andamento sobre carga residual, rampas, produtos de dados, preços e regimes operacionais e econômicos do SIN, com séries horárias desde 2023. Inclui um manuscrito em revisão discutido em seminários da PP236EP, do PPGEPS/UTFPR, cursada como aluno externo no semestre 2026/2.
+Investigação em curso sobre a evolução dos padrões de carga, geração renovável e condições operativas e econômicas do SIN. Utilizo bases públicas do ONS e da CCEE. A atividade acadêmica inclui participação como aluno externo no PPGEPS/UTFPR em 2026/2.
 
 ## Outras frentes
 
