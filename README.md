@@ -8,7 +8,7 @@ I am an electrical engineer working across energy management, market intelligenc
 
 ### [Time-of-use tariffs, demand flexibility and distribution networks](./research/tariff-design/README.md)
 
-I have studied tariff optimization and load profiles systematically since 2018. This work includes my [2020 undergraduate research at PUCRS](https://hdl.handle.net/10923/27902) and two technical notes published in 2026 on consumer bills, load shifting and distribution-network effects.
+I have studied tariff optimization and load profiles systematically since 2018. This work includes my [2020 undergraduate research at PUCRS](https://hdl.handle.net/10923/27902), a [March 2026 contribution to ANEEL Public Consultation 46/2025](./research/tariff-design/consultation-cp46-2025.md) cited by ANEEL in items 127, 146 and 203 of Joint Technical Note 14/2026, and two independent technical notes on consumer bills, load shifting and distribution-network effects.
 
 ![Representative profiles with annual TE and TUSD charges at or below Conventional under peak-energy shifting scenarios, Technical Note II (2026).](./tarifa-en.svg)
 

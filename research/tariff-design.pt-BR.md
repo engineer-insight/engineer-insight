@@ -4,7 +4,7 @@
 
 [**Acessar a pesquisa completa**](./tariff-design/README.pt-BR.md) · [English](./tariff-design.md) · [Perfil](../README.pt-BR.md)
 
-A pesquisa examina como a escolha tarifária e o deslocamento de consumo afetam a conta de energia e a máxima nas redes de distribuição.
+A pesquisa examina como a escolha tarifária e o deslocamento de consumo afetam a conta de energia e a máxima nas redes de distribuição. O histórico reúne o [TCC da PUCRS (2020)](https://hdl.handle.net/10923/27902), a [contribuição à CP 46/2025](./tariff-design/consultation-cp46-2025.pt-BR.md) analisada pela ANEEL e duas notas técnicas de 2026.
 
 Na Nota I, foram analisados 12 perfis comerciais B3 da Energisa Minas Rio. A Nota II ampliou o trabalho para **499 perfis de consumidores em 12 concessões e 99 redes-tipo**.
 
