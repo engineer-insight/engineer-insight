@@ -2,7 +2,7 @@
 
 **Felipe Figueiró** · Pesquisa aplicada em engenharia elétrica · 2018–presente
 
-[English](./README.md) · [Pesquisa](../README.pt-BR.md) · [Metodologia](./methodology.pt-BR.md) · [Fontes](./sources.md)
+[English](./README.md) · [Perfil profissional](https://github.com/engineer-insight) · [Metodologia](./methodology.pt-BR.md) · [Fontes](./sources.md)
 
 A escolha tarifária depende da curva de carga de cada consumidor. Há situações em que a mudança de modalidade já reduz a conta, enquanto outras exigem alterações de rotina ou continuam desfavoráveis. Para a rede, o resultado também depende de quando e como o consumo é transferido.
 
@@ -25,7 +25,7 @@ Investigo esse tema sistematicamente desde 2018. A pesquisa começou com aplica�
 
 Na Nota II, refaturei **499 perfis de consumidores** na Convencional e na Branca, primeiro mantendo o horário original de consumo e depois deslocando parte da energia utilizada na ponta. O consumo anual de cada perfil foi mantido.
 
-![Número de perfis com custo anual de TE e TUSD igual ou inferior ao da Convencional após deslocar 0%, 5%, 10%, 15% ou 20% da energia de ponta dos dias úteis.](../../tarifa-pt.svg)
+![Número de perfis com custo anual de TE e TUSD igual ou inferior ao da Convencional após deslocar 0%, 5%, 10%, 15% ou 20% da energia de ponta dos dias úteis.](./figures/tariff-scenarios-pt.svg)
 
 | Energia da ponta deslocada | Perfis com custo igual ou inferior à Convencional |
 | --- | ---: |
@@ -42,6 +42,8 @@ Com a rotina original, **291 perfis** apresentaram custo de TE e TUSD igual ou i
 O mesmo deslocamento de energia pode produzir resultados diferentes na rede. No ensaio com **99 redes-tipo**, transferir 20% da energia da ponta para uma janela de duas horas levou **37 curvas** a superar sua máxima original quando a reposição ocorreu entre 12h e 14h. No início do fora de ponta noturno, foram **67**.
 
 Ao concentrar essa energia em apenas 30 minutos, as contagens passaram a **93** e **91**, respectivamente. A duração da reposição altera tanto quanto o horário escolhido.
+
+![Redes-tipo acima da máxima original após deslocar 20% da energia da ponta, conforme janelas de reposição de duas horas, uma hora e 30 minutos. Nota Técnica II (2026).](./figures/network-peak-sensitivity-pt.svg)
 
 A Nota I apresenta um exemplo mais direto. Uma bomba deslocada da ponta para o meio-dia ou para a noite gera a mesma economia de R$ 11,37 por dia útil, mas a máxima do circuito ilustrativo fica em **33 kW ao meio-dia** e **38 kW à noite**, ante **35 kW** na operação original.
 
