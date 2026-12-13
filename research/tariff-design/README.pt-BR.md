@@ -1,5 +1,7 @@
 # Tarifas horárias e flexibilidade do consumo no Brasil
 
+A versão atual, com gráficos e referências, está no repositório próprio. **[Acessar o repositório atualizado](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md)**.
+
 **Felipe Figueiró** · Pesquisa aplicada em engenharia elétrica · 2018–presente
 
 [English](./README.md) · [Perfil profissional](https://github.com/engineer-insight) · [Metodologia](./methodology.pt-BR.md) · [Fontes](./sources.md)

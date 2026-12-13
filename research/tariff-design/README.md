@@ -1,5 +1,7 @@
 # Time-of-use tariffs and demand flexibility in Brazil
 
+The current version, including the figures and source register, is maintained in the dedicated repository. **[Current research repository](https://github.com/engineer-insight/brazil-time-of-use-tariffs)**.
+
 **Felipe Figueiró** · Applied research in electrical engineering · 2018–present
 
 [Português](./README.pt-BR.md) · [Professional profile](https://github.com/engineer-insight) · [Methodology](./methodology.md) · [Sources](./sources.md)

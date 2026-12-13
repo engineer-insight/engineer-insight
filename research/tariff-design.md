@@ -2,7 +2,7 @@
 
 **Felipe Figueiró** · Technical Notes I and II, 2026
 
-[**Explore the full research**](./tariff-design/README.md) · [Português](./tariff-design.pt-BR.md) · [Profile](../README.md)
+[**Explore the full research**](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · [Português](./tariff-design.pt-BR.md) · [Profile](../README.md)
 
 The research examines how tariff choice and the timing of electricity use affect both customer bills and peaks on distribution networks. Its history links [2020 research at PUCRS](https://hdl.handle.net/10923/27902), a [contribution to ANEEL Public Consultation 46/2025](./tariff-design/consultation-cp46-2025.md) and two independent technical notes from 2026.
 
