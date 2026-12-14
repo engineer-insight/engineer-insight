@@ -1,8 +1,25 @@
-![Felipe Figueiró | Electrical engineer | Electricity markets and strategy](./perfil-en.svg)
+![Felipe Figueiró | Electrical engineer and energy consultant | Electricity sector since 2014](./perfil-en.svg)
 
 [Português](./README.pt-BR.md) · **English** · [Research](./research/README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
-I am an electrical engineer working across **energy management, electricity markets, regulation and power-system operation**. My background includes nearly eleven years at GV Energy/ENGIE Soluções and independent consulting and applied research at AXIONN since 2025. I use data and models to investigate technical and economic questions and support decisions in the electricity sector.
+I am an electrical engineer and energy consultant with **nearly 13 years of experience in Brazil's electricity sector**, working in the industry since June 2014. My career includes more than a decade at GV Energy / ENGIE Soluções (2014–2025), followed by independent consulting through [AXIONN](https://axionnenergia.com/sobre) since February 2025.
+
+My work combines energy management, electricity markets, commercial strategy, regulation and technical-economic analysis. The research presented here grew out of practical questions encountered in consulting, corporate energy management and the development of solutions for the electricity sector.
+
+## Professional experience and delivery
+
+| Period | Professional practice |
+| :--- | :--- |
+| **2014–2025** | **GV Energy / ENGIE Soluções** — career spanning energy management, product development, energy consulting and market intelligence; senior specialist in energy, with responsibilities in commercial strategy and business development. |
+| **Since 2025** | **AXIONN — independent energy consulting** — market intelligence, technical-economic studies, regulatory analysis, commercial opportunities and applied research. |
+
+Selected areas of professional delivery:
+
+- **Energy management for large consumers and multisite portfolios.** Consumption and tariff diagnostics, contract optimization, migration to the free electricity market (ACL), metering, telemetry and billing analysis, including retail, industry, telecommunications, sanitation and infrastructure.
+- **Corporate solutions and product implementation.** Development and implementation of SMART/SIGEnergy at GV Energy / ENGIE Soluções, technical project coordination and structuring of data-management processes. Co-authorship of the registered computer program **BR 51 2017 000285-1** (INPI).
+- **Commercial and strategic intelligence.** Portfolio and competitive analysis, market segmentation, product development and decision support; independent studies of distributed generation, storage, flexibility and electricity-market liberalization at AXIONN, including the IPC-Varejista initiative.
+
+These repositories document the public, independent research agenda associated with that professional experience. Confidential client information, former employers' internal work and proprietary commercial implementations remain private.
 
 ## Applied research | Research areas
 
@@ -44,9 +61,9 @@ The three areas are complementary: customer-level tariff signals shape consumpti
 - [When consumer flexibility also benefits the power system](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/) · *Canal Solar*, 2026 (Portuguese).
 - [Electricity-market liberalization: scale and consumer profiles](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html) · *Jornal do Comércio*, 2026 (Portuguese).
 
-## Engineering and academic background
+## Education and academic activity
 
-I hold an Electrical Engineering degree from **PUCRS** and two MBAs covering leadership, innovation and competitive intelligence. I contributed to **SMART** at GV Energy/ENGIE Soluções and am a co-creator of **SIG ENERGY/SMART DATA**, registered with Brazil's INPI under **BR 51 2017 000285-1**. My academic activities include undergraduate project co-supervision at UTFPR and invited lectures.
+I hold an Electrical Engineering degree from **PUCRS** and two MBAs covering leadership, innovation, management and competitive intelligence. My academic activities include undergraduate project co-supervision at UTFPR and invited lectures. This academic background complements my experience in energy consulting and corporate practice.
 
 [Research index](./research/README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN publications](https://axionnenergia.com/intelligence)
 
