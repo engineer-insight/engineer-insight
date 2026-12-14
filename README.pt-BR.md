@@ -67,6 +67,8 @@ Engenheiro eletricista pela **PUCRS**, com dois MBAs em liderança, inovação, 
 
 [Índice de pesquisas](./research/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [Publicações na AXIONN](https://axionnenergia.com/intelligence)
 
+Documentação complementar: [pesquisa aplicada e inovação em energia](https://github.com/engineer-insight/energy-decision-support/blob/main/README.pt-BR.md), com a evolução dos métodos e suas aplicações em consultoria e negócios.
+
 ---
 
 ## Direitos autorais e condições de uso
