@@ -1,9 +1,11 @@
 # Technical contribution to ANEEL Public Consultation 46/2025
 
+**Main version:** [current research repository](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.md). This page preserves previous links.
+
 **Felipe Figueiró** · 8 March 2026 · 20 pages  
 **ANEEL Public Consultation 46/2025** · Case 48500.034060/2025-88
 
-[Research overview](./README.md) · [Português](./consultation-cp46-2025.pt-BR.md) · [ANEEL documentary record](./regulatory-record.pt-BR.md)
+[**Read the original 20-page submission (PDF, Portuguese)**](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf) · [Research overview](./README.md) · [Português](./consultation-cp46-2025.pt-BR.md) · [ANEEL documentary record](./regulatory-record.md)
 
 ## Research position
 

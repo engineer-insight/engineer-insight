@@ -1,27 +1,44 @@
-# Participação regulatória na modernização tarifária
+# Participação regulatória | Tarifa Hora Certa
 
-[Pesquisa](./README.pt-BR.md) · [Contribuição à CP 46/2025](./consultation-cp46-2025.pt-BR.md) · [Fontes](./sources.md)
+**Versão principal:** [repositório de pesquisa atualizado](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md). Esta página é mantida para compatibilidade com links anteriores.
 
-Em **8 de março de 2026**, apresentei uma contribuição técnica individual à **Consulta Pública ANEEL nº 46/2025**, processo **48500.034060/2025-88**, sobre a aplicação automática da tarifa horária na baixa tensão.
+**Felipe Figueiró · CP ANEEL nº 46/2025 · Processo 48500.034060/2025-88**
 
-A análise partiu de uma distinção importante para a implantação: **o consumo mensal indica porte; a aderência tarifária depende da curva de carga e da possibilidade de alterar horários de consumo**. Entre as propostas estavam a comparação individual de contas, três ciclos informativos, comunicação acessível e acompanhamento da resposta real da demanda.
+[Pesquisa](./README.pt-BR.md) · [English](./regulatory-record.md) · [Contribuição integral (PDF)](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf) · [Fontes](./sources.md)
 
-[**Ler a síntese da contribuição e suas propostas**](./consultation-cp46-2025.pt-BR.md)
+Em **8 de março de 2026**, apresentei contribuição técnica individual sobre a aplicação automática da tarifa horária na baixa tensão. O trabalho parte da distinção entre elegibilidade por consumo e aderência econômica ao perfil de carga.
 
-## Onde a ANEEL registrou a contribuição
+## Rastreabilidade documental
 
-A [Nota Técnica Conjunta nº 14/2026-STR-STD/ANEEL](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf), de novembro de 2026, menciona Felipe Figueiró nos seguintes trechos:
+| Documento | Registro e alcance |
+| :--- | :--- |
+| NT Conjunta 14/2026, § 127 | Discussão de elasticidade e heterogeneidade da resposta da demanda. |
+| NT Conjunta 14/2026, § 146 | Sugestão de nome Tarifa Hora Certa, compartilhada com outros participantes. |
+| NT Conjunta 14/2026, §§ 203–204 | Destaque nominal à contribuição no § 203; o § 204 orienta mensagens conforme o perfil definido no parágrafo anterior. |
+| Anexo IV da NT 14/2026, §§ IV.310–311 | A área técnica cita o argumento apresentado ao justificar a manutenção de três ciclos informativos, já previstos na minuta. |
+| Voto de 11/12/2026, § 308, VII e VIII | Comunicação diferenciada conforme efeito favorável, neutro ou desfavorável, com detalhamento do faturamento informativo. |
+| Voto de 11/12/2026, §§ 319 e 352 | Indicadores de acompanhamento e manutenção do mínimo de três ciclos informativos nas etapas por consumo. |
 
-| Item | Assunto | Registro |
-| --- | --- | --- |
-| [**127**](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=25) | Elasticidade e resposta da demanda | A contribuição integra o debate sobre a baixa elasticidade de curto prazo e a heterogeneidade dos consumidores. |
-| [**146**](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=28) | Comunicação e nome da modalidade | O autor é citado entre os defensores do nome Tarifa Hora Certa, posteriormente adotado. |
-| [**203**](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=39) | Informação individual | A nota destaca nominalmente e reproduz parte da proposta de comparação de faturas e diagnóstico de aderência. |
+[Nota Técnica Conjunta nº 14/2026 (SEI 0497204)](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf) · [Voto da relatora](https://www2.aneel.gov.br/aplicacoes/noticias_area/arquivos/6rpe2026-item01-48500.034060-2025-88.pdf)
 
-## Desdobramento regulatório
+## Resultado da análise das contribuições
 
-A Diretoria Colegiada aprovou a Tarifa Hora Certa em **11/12/2026**. O desenho aprovado prevê notificação individual e **pelo menos três ciclos de faturamento informativo** antes da mudança de cobrança. Há, portanto, convergência verificável entre a contribuição apresentada e elementos da regulamentação. A obrigação de classificar cada consumidor como aderente, neutro ou não aderente, proposta na contribuição, não está confirmada na comunicação oficial como regra aprovada.
+O RAC da CP 46/2025 (aba RAC, IDs 546–555) registra dez entradas em nome de Felipe Figueiró, abrangendo os sete temas da consulta. Cinco foram classificadas como aceitas e cinco como parcialmente aceitas. Esses registros podem reunir várias propostas; o resultado não significa adoção integral de todas as recomendações nem atribuição exclusiva da decisão.
 
-[Regulamentação aprovada — notícia oficial da ANEEL, 11/12/2026](https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa)
+| Frente | Resultado documentado |
+| :--- | :--- |
+| Informação ao consumidor | Comunicação individualizada e comparação com consumo medido. |
+| Faturamento informativo | Argumento considerado para manter o mínimo de três ciclos. |
+| Monitoramento | Pedido parcialmente acolhido, com indicadores de fatura e deslocamento de consumo. |
 
-A Nota Conjunta da ANEEL é anterior às **Notas Técnicas independentes I (25/11/2026) e II (09/12/2026)**. A contribuição, as notas posteriores e a decisão formam uma linha de pesquisa e participação documentada, cada uma em seu momento.
+[Consultar a síntese da contribuição](./consultation-cp46-2025.pt-BR.md)
+
+## Decisão e sequência da pesquisa
+
+Em 11/12/2026, a Diretoria da ANEEL aprovou as regras da Tarifa Hora Certa. O plano de conscientização prevê comunicação conforme o impacto percebido; isso não equivale à confirmação de uma classificação formal obrigatória em aderente, neutro ou não aderente nos termos exatos da proposta original.
+
+A NT Conjunta 14/2026 é anterior às notas independentes I (22/11/2026) e II (09/12/2026). As simulações dessas notas são estudos próprios, anteriores à votação, e não cálculos oficiais nem estimativas dos impactos das regras finais.
+
+[Notícia oficial da decisão](https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa) · [Publicações e versões](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md)
+
+O mérito da condução regulatória cabe à ANEEL. Esta página documenta a participação individual no processo público e seu vínculo com as pesquisas desenvolvidas.

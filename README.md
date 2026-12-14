@@ -1,12 +1,12 @@
 ![Felipe Figueiró | Electrical engineer | Electricity markets and strategy](./perfil-en.svg)
 
-[Português](./README.pt-BR.md) · [Research](./research/README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre)
+[Português](./README.pt-BR.md) · **English** · [Research](./research/README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre)
 
 I am an electrical engineer working across **energy management, electricity markets, regulation and power-system operation**. My background includes nearly eleven years at GV Energy/ENGIE Soluções and independent consulting and applied research at AXIONN since 2025. I use data and models to investigate technical and economic questions and support decisions in the electricity sector.
 
-## Applied research
+## Applied research | Research areas
 
-### [Time-of-use tariffs, demand flexibility and distribution networks](https://github.com/engineer-insight/brazil-time-of-use-tariffs)
+### 01 | [Time-of-use tariffs, demand flexibility and distribution networks](https://github.com/engineer-insight/brazil-time-of-use-tariffs)
 
 This research began in **2018**, leading to a [2020 Electrical Engineering final project published by PUCRS](https://hdl.handle.net/10923/27902), a [submission to ANEEL Public Consultation 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.md) and two independent technical notes in 2026. ANEEL cited the contribution in **items 127, 146 and 203** of Joint Technical Note 14/2026.
 
@@ -14,11 +14,13 @@ Technical Note II examines **499 representative consumer profiles in 12 concessi
 
 ![Technical Note II: representative profiles with annual TE and TUSD costs at or below the Conventional tariff under simulated shifts of peak-period consumption.](./tarifa-en.svg)
 
-[**Research and findings**](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · [Full-text publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md)
+**58.3% → 77.6%** of the 499 profiles had charges at or below the Conventional tariff, with no timing change and with a simulated shift of 15% of peak-period energy, respectively. These independent simulations predate the 11 December 2026 decision; they do not measure actual adoption.
+
+[**Research and findings**](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · [Full-text publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) · [Regulatory record](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md)
 
 A policy note integrating the two technical notes and their regulatory context is currently under revision.
 
-### [Brazilian power-system operation and flexibility](./research/sin-operational-regimes/README.md)
+### 02 | [Brazilian power-system operation and flexibility](./research/sin-operational-regimes/README.md)
 
 Ongoing research on demand patterns, renewable integration and operational-economic conditions in Brazil's interconnected electricity system, using public ONS and CCEE information. A connection to this research is already documented in [Technical Note I, pages 11 and 14](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf).
 
@@ -26,7 +28,7 @@ In 2026/2, I attend a research course at UTFPR's PPGEPS as an external student. 
 
 [**Explore ongoing research**](./research/sin-operational-regimes/README.md)
 
-### Electricity markets and commercial intelligence
+### 03 | Electricity markets and commercial intelligence
 
 My work also covers electricity-market liberalization, retail competition, commercial analysis and market indicators such as **IPC-Varejista**, connecting market evidence with business and consumer decisions.
 

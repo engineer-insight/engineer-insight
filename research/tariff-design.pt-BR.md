@@ -10,6 +10,8 @@ Na Nota I, foram analisados 12 perfis comerciais B3 da Energisa Minas Rio. A Not
 
 ![Perfis com TE e TUSD anual igual ou inferior à Convencional, segundo a energia da ponta deslocada.](../tarifa-pt.svg)
 
+*Simulação independente anterior à aprovação da Hora Certa. Os resultados não representam adesão observada nem estimam o impacto da decisão.*
+
 Na Nota II, **291 perfis** apresentaram custo igual ou inferior ao da Convencional sem mudar a rotina. Com deslocamento simulado de 15% da energia da ponta, esse total foi para **387**.
 
 [Resultados, metodologia e fontes](./tariff-design/README.pt-BR.md) · [TCC PUCRS, 2020](https://hdl.handle.net/10923/27902)

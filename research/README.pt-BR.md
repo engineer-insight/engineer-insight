@@ -4,7 +4,9 @@
 
 Este índice reúne minhas linhas de pesquisa em engenharia elétrica, economia da energia e inteligência de mercado. Os estudos publicados têm seus documentos, resultados e fontes disponíveis; os trabalhos em desenvolvimento são apresentados conforme o estágio de divulgação.
 
-## Tarifas horárias e flexibilidade do consumo
+![Linhas de pesquisa aplicada em energia](./overview-pt.svg)
+
+## 01 | Tarifas horárias e flexibilidade do consumo
 
 **[Tarifas horárias e redes de distribuição no Brasil](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md)**
 
@@ -12,7 +14,7 @@ Pesquisa desenvolvida desde 2018, reunindo o TCC da PUCRS (2020), a contribuiç�
 
 [Textos completos](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Metodologia](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md) · [Registro regulatório](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md)
 
-## Operação e flexibilidade do SIN
+## 02 | Operação e flexibilidade do SIN
 
 **[Pesquisa sobre o Sistema Interligado Nacional](./sin-operational-regimes/README.pt-BR.md)**
 
@@ -20,7 +22,7 @@ Estudos em andamento sobre a evolução da carga, integração das fontes renov�
 
 [Consultar o escopo](./sin-operational-regimes/README.pt-BR.md) · [Referência na Nota Técnica I](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)
 
-## Mercados e inteligência comercial
+## 03 | Mercados e inteligência comercial
 
 Abertura do mercado livre, competição varejista e indicadores aplicados à análise de mercado, incluindo o IPC-Varejista.
 
