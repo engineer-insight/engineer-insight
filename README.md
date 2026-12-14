@@ -67,6 +67,8 @@ I hold an Electrical Engineering degree from **PUCRS** and two MBAs covering lea
 
 [Research index](./research/README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN publications](https://axionnenergia.com/intelligence)
 
+Additional documentation: [applied research and innovation in energy](https://github.com/engineer-insight/energy-decision-support), covering the evolution of methods and their consulting and business applications.
+
 ---
 
 ## Copyright and permitted use
