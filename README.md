@@ -3,48 +3,48 @@
 
 [Português](./README.pt-BR.md) · **English** · [Research](./research/README.md) · [Methods and solutions](https://github.com/engineer-insight/energy-decision-support) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
-I am an electrical engineer and energy consultant working in the electricity sector since June 2014, combining energy management, markets, commercial strategy, regulation and techno-economic analysis.
+Electrical engineer and energy consultant since June 2014, integrating energy management, markets, commercial strategy, regulation and techno-economic analysis.
 
 ## Professional experience and delivery
 
 | Period | Professional practice |
 | :--- | :--- |
-| **2014–2025** | **GV Energy / ENGIE Soluções**: career spanning energy management, product development, energy consulting and market intelligence; senior specialist in energy, with responsibilities in commercial strategy and business development. |
-| **Since 2025** | **AXIONN (independent energy consulting)**: market intelligence, technical-economic studies, regulatory analysis, commercial opportunities and applied research. |
+| **2014–2025** | **GV Energy / ENGIE Soluções**: Energy management, product development, consulting and market intelligence; senior energy specialist in commercial strategy and business development. |
+| **Since 2025** | **AXIONN (independent energy consulting)**: Market intelligence, techno-economic studies, regulation and business opportunities. |
 
-My experience includes consulting for large consumers and multisite portfolios in retail, industry, telecommunications, sanitation and infrastructure. At GV Energy / ENGIE Soluções, I contributed to the evolution of spreadsheet models into corporate processes integrated with SMART/SIGEnergy. I co-authored the computer program registered with INPI under **BR 51 2017 000285-1**. At AXIONN, I delivered a [contracted BESS market-entry study](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.md) to a consultancy advising an international supplier.
+I advised large consumers and multisite portfolios in retail, industry, telecommunications, sanitation and infrastructure. At GV Energy / ENGIE Soluções, I helped integrate spreadsheet models into SMART/SIGEnergy corporate processes and co-authored the software registered with INPI under **BR 51 2017 000285-1**. At AXIONN, I delivered a [contracted BESS market-entry study](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.md) to a consultancy advising an international supplier.
 
 ## Applied research | Research areas
 
 ![Integrated applied research: tariffs and low voltage, power systems and flexibility, electricity and retail markets, connected through applied research and regulation.](./research/overview-en.svg)
 
-Tariff signals shape consumption; network and system conditions determine the value of flexibility; market design influences how that value can be reflected in products and contracts. Together, the three areas inform decisions on costs, risks and business opportunities.
+Tariff signals shape consumption, system and network conditions determine flexibility value, and market design influences its commercial application. The three areas connect costs, risks and business opportunities.
 
 ### 01 | [Tariffs and low-voltage consumers](https://github.com/engineer-insight/brazil-time-of-use-tariffs)
 
-This research began in **2018**, leading to a [2020 Electrical Engineering final project published by PUCRS](https://hdl.handle.net/10923/27902), a [submission to ANEEL Public Consultation 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.md) and two independent technical notes in 2026. ANEEL cited the contribution in **items 127, 146 and 203** of Joint Technical Note 14/2026. Five consultation entries were accepted and five partially accepted. Individualized communication is documented in the rapporteur's vote preceding the Board's approval of **Tarifa Hora Certa** on 11 December 2026.
+This research began in **2018**, leading to a [2020 Electrical Engineering final project published by PUCRS](https://hdl.handle.net/10923/27902), a [submission to ANEEL Public Consultation 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.md) and two independent technical notes in 2026. ANEEL cited the contribution in **items 127, 146 and 203** of Joint Technical Note 14/2026. Five entries were accepted and five partially accepted; individualized communication appears in the vote supporting ANEEL's approval of **Tarifa Hora Certa** on 11 December 2026.
 
-Technical Note II examines **499 representative consumer profiles in 12 concessions** and **99 representative distribution-network curves**. It assesses tariff outcomes for consumers alongside changes in network peaks when demand is moved between hours.
+Technical Note II examines bills and network peaks using **499 representative consumer profiles in 12 concessions** and **99 representative distribution-network curves**.
 
-**58.3% → 77.6%** of the 499 profiles had TE + TUSD charges at or below the Conventional tariff, with no timing change and with a simulated shift of 15% of weekday peak-period energy, respectively (no distributed generation; before taxes, tariff flags and public-lighting charges). These independent White Tariff simulations predate the approved framework. Tariff suitability depends on load profiles; network benefits also depend on the timing and concentration of shifted demand.
+**58.3% → 77.6%** of the 499 profiles had TE + TUSD charges at or below the Conventional tariff, with no timing change and with a simulated shift of 15% of weekday peak-period energy, respectively (no distributed generation; before taxes, tariff flags and public-lighting charges). These pre-decision White Tariff simulations show why load profiles matter for tariff suitability, and timing and concentration for network benefits.
 
 [**Research and findings**](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · [Full-text publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) · [Regulatory record](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md)
 
 ### 02 | [Power-system operation and flexibility](https://github.com/engineer-insight/brazil-power-system-flexibility)
 
-My ONS-based curtailment analysis, reported by Valor Econômico in May 2026, identified **8.17 TWh** of restricted generation in January–April, with an indicative PLD-based valuation of **BRL 1.34 billion**, not realized financial losses. Research on residual load, ramps, Type III plants and network coordination informs generation-risk assessment and the conditions under which storage and demand flexibility may create value.
+ONS-based analysis reported by Valor Econômico in May 2026: **8.17 TWh** of restricted generation in January–April, with indicative PLD-based valuation of **BRL 1.34 billion**, not realized losses. Research on residual load, ramps, Type III plants and networks informs generation-risk and flexibility assessments, including storage.
 
 [**Research, findings and public references**](https://github.com/engineer-insight/brazil-power-system-flexibility) · [Academic research scope](./research/sin-operational-regimes/README.md)
 
 ### 03 | [Electricity markets and retail competition](https://github.com/engineer-insight/brazil-electricity-market)
 
-In a 2026 study of the RGE and CEEE concession areas, I examined over **4.6 million consumer units**, including approximately 400,000 in subgroup B3; these are not counts of eligible or migrated customers. The research connects market scale and heterogeneous demand profiles to offer design. **IPC-Varejista** uses CCEE information to compare retail suppliers' performance and competitive positioning.
+A 2026 RGE and CEEE study examined over **4.6 million consumer units** (about 400,000 in B3), not counts of eligible or migrated customers. It connects market scale and demand profiles to offer design. **IPC-Varejista** compares retail suppliers' performance and positioning using CCEE information.
 
 [**Research and public references**](https://github.com/engineer-insight/brazil-electricity-market) · [AXIONN research](https://axionnenergia.com/intelligence) · [Brazilian retail market](https://axionnenergia.com/modelos/mercado-livre-bt)
 
 ## Methods, solutions and applied innovation
 
-These methods and solutions support all three research areas and their business applications, from energy management to market analysis.
+Methods and solutions support all three research areas and their business applications.
 
 | Application area | Documented cases | Practical contribution |
 | :--- | :--- | :--- |
