@@ -4,15 +4,17 @@
 
 This index brings together my research on electrical engineering, energy economics and electricity-market intelligence. Published studies link to their full documents and sources; ongoing work is described according to its publication status.
 
-## Time-of-use tariffs and demand flexibility
+![Applied energy research areas](./overview-en.svg)
+
+## 01 | Time-of-use tariffs and demand flexibility
 
 **[Time-of-use pricing and distribution networks in Brazil](https://github.com/engineer-insight/brazil-time-of-use-tariffs)**
 
 Research conducted since 2018, including my 2020 PUCRS final project, a submission to ANEEL Public Consultation 46/2025 and two independent technical notes from 2026. The studies examine how tariff structures and shifts in consumption affect both customer bills and network peaks. A policy note integrating these analyses and their regulatory context is under revision.
 
-[Full-text publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) · [Regulatory record](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md)
+[Full-text publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) · [Regulatory record](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md)
 
-## Brazilian power-system operation and flexibility
+## 02 | Brazilian power-system operation and flexibility
 
 **[Power-system research](./sin-operational-regimes/README.md)**
 
@@ -20,7 +22,7 @@ Ongoing studies of changing demand patterns, renewable integration and operation
 
 [Research scope](./sin-operational-regimes/README.md) · [Reference in Technical Note I](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)
 
-## Markets and commercial intelligence
+## 03 | Markets and commercial intelligence
 
 Electricity-market liberalization, retail competition and indicators applied to market analysis, including IPC-Varejista.
 

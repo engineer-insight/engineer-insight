@@ -1,9 +1,11 @@
 # Contribuição técnica à CP 46/2025
 
+**Versão principal:** [repositório de pesquisa atualizado](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.pt-BR.md). Esta página é mantida para compatibilidade com links anteriores.
+
 **Felipe Figueiró** · 8 de março de 2026 · 20 páginas  
 **Consulta Pública ANEEL nº 46/2025** · Processo 48500.034060/2025-88
 
-[Pesquisa tarifária](./README.pt-BR.md) · [English](./consultation-cp46-2025.md) · [Referência na documentação da ANEEL](./regulatory-record.pt-BR.md)
+[**Ler a contribuição integral em PDF**](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf) · [Pesquisa tarifária](./README.pt-BR.md) · [English](./consultation-cp46-2025.md) · [Referência na documentação da ANEEL](./regulatory-record.pt-BR.md)
 
 ## Proposta apresentada
 

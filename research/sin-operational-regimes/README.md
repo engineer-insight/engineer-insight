@@ -4,6 +4,8 @@
 
 [Português](./README.pt-BR.md) · [Research index](../README.md) · [Professional profile](../../README.md)
 
+![Public scope of ongoing power-system research](./overview-en.svg)
+
 ## Scope
 
 I examine changes in Brazil's electricity system as renewable generation grows and the timing of electricity use evolves. The research connects power-system operation, flexibility and economic implications, drawing on publicly available ONS and CCEE information.

@@ -1,12 +1,12 @@
 ![Felipe Figueiró | Engenheiro eletricista | Mercado de energia e estratégia](./perfil-pt.svg)
 
-[English](./README.md) · [Pesquisas](./research/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre)
+**Português** · [English](./README.md) · [Pesquisas](./research/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre)
 
 Sou engenheiro eletricista e atuo na conexão entre **gestão de energia, mercados, regulação e operação do sistema elétrico**. Minha trajetória inclui quase onze anos na GV Energy/ENGIE Soluções e, desde 2025, consultoria e pesquisa aplicada na AXIONN. Utilizo dados e modelos para investigar problemas técnicos e econômicos e apoiar decisões no setor.
 
-## Pesquisa aplicada
+## Pesquisa aplicada | Linhas de investigação
 
-### [Tarifas horárias, flexibilidade do consumo e redes de distribuição](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md)
+### 01 | [Tarifas horárias, flexibilidade e redes de distribuição](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md)
 
 Linha de estudos iniciada em **2018**, com [TCC de Engenharia Elétrica publicado pela PUCRS em 2020](https://hdl.handle.net/10923/27902), [contribuição à CP 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.pt-BR.md) e duas notas técnicas independentes em 2026. A ANEEL registrou a contribuição nos itens **127, 146 e 203** da NT Conjunta nº 14/2026.
 
@@ -14,11 +14,13 @@ Na Nota Técnica II, comparei **499 perfis de consumidores em 12 concessões** e
 
 ![Resultados da Nota Técnica II: perfis representativos com custo anual de TE e TUSD igual ou inferior à modalidade convencional sob diferentes cenários de deslocamento da ponta.](./tarifa-pt.svg)
 
-[**Abrir pesquisa e resultados**](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [Ler os PDFs](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Metodologia](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md)
+**58,3% → 77,6%** dos 499 perfis com custo igual ou inferior à Convencional, sem mudança de horário e com deslocamento simulado de 15% da energia de ponta, respectivamente. Simulações independentes anteriores à decisão de 11/12/2026; não representam adesão real.
+
+[**Abrir pesquisa e resultados**](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [Ler os PDFs](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Metodologia](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md) · [Registro regulatório](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md)
 
 A continuidade dessa linha inclui uma *policy note* em revisão, que consolida as duas notas e o contexto técnico-regulatório.
 
-### [Operação e flexibilidade do Sistema Interligado Nacional](./research/sin-operational-regimes/README.pt-BR.md)
+### 02 | [Operação e flexibilidade do Sistema Interligado Nacional](./research/sin-operational-regimes/README.pt-BR.md)
 
 Pesquisa em andamento sobre mudanças nos padrões de carga, integração de renováveis e implicações operacionais e econômicas no SIN, com informações públicas do ONS e da CCEE. Uma conexão já publicada com essa linha aparece na [Nota Técnica I sobre tarifas, páginas 11 e 14](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf).
 
@@ -26,7 +28,7 @@ Em 2026/2, participo como aluno externo de uma disciplina de pesquisa do PPGEPS/
 
 [**Consultar a pesquisa em andamento**](./research/sin-operational-regimes/README.pt-BR.md)
 
-### Mercados de energia e inteligência comercial
+### 03 | Mercados de energia e inteligência comercial
 
 Desenvolvo estudos sobre a abertura do mercado livre, competição varejista, análise econômico-comercial e indicadores como o **IPC-Varejista**, conectando dados de mercado à avaliação de alternativas para empresas e consumidores.
 
