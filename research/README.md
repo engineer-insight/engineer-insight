@@ -4,6 +4,8 @@
 
 This index brings together my research on electrical engineering, energy economics and electricity-market intelligence. Published studies link to their full documents and sources; ongoing work is described according to its publication status.
 
+The research areas build on my energy consulting and management experience since 2014, including more than a decade at GV Energy / ENGIE Soluções and independent consulting through AXIONN since 2025. They investigate technical and economic questions relevant to contracts, costs, risks, products and business opportunities in the electricity sector. [Professional experience](../README.md#professional-experience-and-delivery).
+
 ![Applied energy research areas](./overview-en.svg)
 
 ## 01 | Time-of-use tariffs and demand flexibility
