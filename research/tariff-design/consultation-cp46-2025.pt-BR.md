@@ -1,6 +1,6 @@
 # Contribuição técnica à CP 46/2025
 
-**Versão principal:** [repositório de pesquisa atualizado](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.pt-BR.md). Esta página é mantida para compatibilidade com links anteriores.
+**Versão principal:** [repositório de pesquisa atualizado](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.pt-BR.md).
 
 **Felipe Figueiró** · 8 de março de 2026 · 20 páginas  
 **Consulta Pública ANEEL nº 46/2025** · Processo 48500.034060/2025-88
@@ -36,7 +36,7 @@ Na [Nota Técnica Conjunta nº 14/2026-STR-STD/ANEEL](https://canalsolar.com.br/
 | [**146**, página 28](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=28) | Seu nome consta entre os participantes que defenderam a comunicação sob a denominação Tarifa Hora Certa, adotada posteriormente. |
 | [**203**, página 39](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=39) | A agência destaca nominalmente sua contribuição e reproduz trecho sobre diagnóstico individual e classificação de perfis após o faturamento informativo. |
 
-A aprovação de **11 de dezembro de 2026** estabeleceu notificação individual e pelo menos três ciclos de comparação informativa antes da cobrança. Esses mecanismos estão alinhados a propostas presentes na contribuição. A classificação formal em perfis aderente, neutro ou não aderente, sugerida no documento, **não deve ser apresentada como obrigação aprovada sem confirmação no texto normativo**.
+A aprovação de **11 de dezembro de 2026** estabeleceu notificação individual e pelo menos três ciclos de comparação informativa antes da cobrança. Esses mecanismos estão alinhados a propostas presentes na contribuição. A decisão prevê comunicação individualizada conforme o impacto da tarifa; a classificação formal sugerida na contribuição constitui uma proposta distinta.
 
 [ANEEL — explicação das regras aprovadas em 11/12/2026](https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/entenda-o-que-muda-na-sua-conta-de-energia-com-a-aprovacao-da-tarifa-hora-certa)
 

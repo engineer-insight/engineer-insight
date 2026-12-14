@@ -1,6 +1,6 @@
 # Metodologia
 
-**Versão principal:** [repositório de pesquisa atualizado](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md). Esta página é mantida para compatibilidade com links anteriores.
+**Versão principal:** [repositório de pesquisa atualizado](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md).
 
 [Pesquisa](./README.pt-BR.md) · [English](./methodology.md) · [Fontes](./sources.md)
 
@@ -32,4 +32,4 @@ Há outros recortes na Nota II, incluindo registros comerciais da BDGD (posiçã
 
 ## Limites da análise
 
-As curvas-tipo representam formas de consumo ou de rede, não uma amostra probabilística de unidades consumidoras e alimentadores. As mudanças de horário são simuladas; o comportamento real, as restrições dos equipamentos e os efeitos em circuitos específicos exigem medições e estudos locais. O código e as matrizes intermediárias permanecem fora deste repositório; as fontes e hipóteses estão documentadas para consulta e análise independente.
+As curvas-tipo representam formas de consumo ou de rede, não uma amostra probabilística de unidades consumidoras e alimentadores. As mudanças de horário são simuladas; o comportamento real, as restrições dos equipamentos e os efeitos em circuitos específicos exigem medições e estudos locais. As fontes e hipóteses estão documentadas nas notas técnicas.
