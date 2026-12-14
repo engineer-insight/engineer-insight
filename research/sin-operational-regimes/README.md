@@ -6,6 +6,8 @@
 
 ![Public scope of ongoing power-system research](./overview-en.svg)
 
+[Explore the dedicated power-system research repository](https://github.com/engineer-insight/brazil-power-system-flexibility) for the broader research agenda and public references.
+
 ## Scope
 
 I examine changes in Brazil's electricity system as renewable generation grows and the timing of electricity use evolves. The research connects power-system operation, flexibility and economic implications, drawing on publicly available ONS and CCEE information.

@@ -16,14 +16,20 @@ Pesquisa desenvolvida desde 2018, reunindo o TCC da PUCRS (2020), a contribuiç�
 
 ## 02 | Operação e flexibilidade do SIN
 
-**[Pesquisa sobre o Sistema Interligado Nacional](./sin-operational-regimes/README.pt-BR.md)**
+**[Operação e flexibilidade do sistema elétrico](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md)**
 
 Estudos em andamento sobre a evolução da carga, integração das fontes renováveis e condições operacionais e econômicas do SIN, com informações públicas do ONS e da CCEE. A Nota Técnica I da linha tarifária já contém um gráfico relacionado a essa pesquisa. Os manuscritos acadêmicos ainda não estão disponíveis para divulgação.
 
-[Consultar o escopo](./sin-operational-regimes/README.pt-BR.md) · [Referência na Nota Técnica I](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)
+[Repositório e referências públicas](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md) · [Escopo da pesquisa acadêmica](./sin-operational-regimes/README.pt-BR.md) · [Referência na Nota Técnica I](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)
 
 ## 03 | Mercados e inteligência comercial
+
+**[Mercado livre e comercialização varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md)**
 
 Abertura do mercado livre, competição varejista e indicadores aplicados à análise de mercado, incluindo o IPC-Varejista.
 
 [Estudos na AXIONN](https://axionnenergia.com/intelligence) · [Artigo sobre abertura de mercado](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html)
+
+## Perspectiva integrada
+
+Os três repositórios investigam questões técnicas e econômicas conectadas nas escalas do consumidor, da rede, do sistema e do mercado. As publicações devem ser citadas a partir do repositório de sua linha principal; referências cruzadas conectam os trabalhos sem duplicar documentos. Manuscritos inéditos e implementações proprietárias permanecem reservados.
