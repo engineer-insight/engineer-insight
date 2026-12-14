@@ -4,6 +4,8 @@
 
 Este índice reúne minhas linhas de pesquisa em engenharia elétrica, economia da energia e inteligência de mercado. Os estudos publicados têm seus documentos, resultados e fontes disponíveis; os trabalhos em desenvolvimento são apresentados conforme o estágio de divulgação.
 
+As linhas de pesquisa estão vinculadas à minha trajetória de consultoria e gestão de energia desde 2014, incluindo mais de uma década na GV Energy / ENGIE Soluções e atuação independente pela AXIONN desde 2025. O objetivo é investigar questões que também surgem na avaliação de contratos, custos, riscos, produtos e oportunidades de negócio no setor elétrico. [Trajetória profissional](../README.pt-BR.md#trajetória-profissional-e-entregas).
+
 ![Linhas de pesquisa aplicada em energia](./overview-pt.svg)
 
 ## 01 | Tarifas horárias e flexibilidade do consumo

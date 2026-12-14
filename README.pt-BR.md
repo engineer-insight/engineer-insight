@@ -1,8 +1,25 @@
-![Felipe Figueiró | Engenheiro eletricista | Mercado de energia e estratégia](./perfil-pt.svg)
+![Felipe Figueiró | Engenheiro eletricista e consultor em energia | Setor elétrico desde 2014](./perfil-pt.svg)
 
 **Português** · [English](./README.md) · [Pesquisas](./research/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
-Sou engenheiro eletricista e atuo na conexão entre **gestão de energia, mercados, regulação e operação do sistema elétrico**. Minha trajetória inclui quase onze anos na GV Energy/ENGIE Soluções e, desde 2025, consultoria e pesquisa aplicada na AXIONN. Utilizo dados e modelos para investigar problemas técnicos e econômicos e apoiar decisões no setor.
+Sou engenheiro eletricista e consultor em energia, com **cerca de 13 anos de atuação no setor elétrico brasileiro**, desde junho de 2014. Minha trajetória inclui mais de uma década na GV Energy / ENGIE Soluções (2014–2025) e, desde fevereiro de 2025, consultoria independente pela [AXIONN](https://axionnenergia.com/sobre).
+
+Atuo na interface entre gestão de energia, mercados, estratégia comercial, regulação e análise técnico-econômica. A agenda de pesquisa apresentada aqui deriva de questões práticas da consultoria, da gestão corporativa de energia e do desenvolvimento de soluções para o setor elétrico.
+
+## Trajetória profissional e entregas
+
+| Período | Atuação profissional |
+| :--- | :--- |
+| **2014–2025** | **GV Energy / ENGIE Soluções** — trajetória em gestão de energia, desenvolvimento de produtos, consultoria e inteligência de mercado; atuação como Especialista Sênior em Energia, em estratégia comercial e desenvolvimento de negócios. |
+| **Desde 2025** | **AXIONN — consultoria independente em energia** — inteligência de mercado, estudos técnico-econômicos, análise regulatória, avaliação de oportunidades comerciais e pesquisa aplicada. |
+
+Áreas de atuação e entregas selecionadas:
+
+- **Gestão de energia para grandes consumidores e carteiras multiunidades.** Diagnósticos de consumo e tarifas, otimização contratual, viabilidade de migração ao ACL, medição, telemetria e faturamento, em segmentos como varejo, indústria, telecomunicações, saneamento e infraestrutura.
+- **Desenvolvimento e implantação de soluções corporativas.** Participação na concepção e implantação do SMART/SIGEnergy na GV Energy / ENGIE Soluções, coordenação técnica de projetos e estruturação de processos de gestão de dados. Coautoria de programa de computador registrado no INPI sob o nº **BR 51 2017 000285-1**.
+- **Inteligência comercial e estratégia.** Análise de carteiras e concorrência, segmentação de mercado, desenvolvimento de produtos e apoio à tomada de decisão; estudos independentes de geração distribuída, armazenamento, flexibilidade e abertura de mercado pela AXIONN, incluindo a iniciativa IPC-Varejista.
+
+Os repositórios documentam a agenda de pesquisa independente e pública associada a essa experiência profissional. Informações confidenciais de clientes, trabalhos internos de antigos empregadores e implementações comerciais proprietárias permanecem reservados.
 
 ## Pesquisa aplicada | Linhas de investigação
 
@@ -44,9 +61,9 @@ As três linhas se complementam: os sinais tarifários influenciam o consumo, as
 - [Quando a flexibilidade do consumidor também beneficia o sistema](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/) · *Canal Solar*, 2026.
 - [Abertura do mercado livre: escala e perfis](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html) · *Jornal do Comércio*, 2026.
 
-## Experiência e formação
+## Formação e atividade acadêmica
 
-Engenheiro eletricista pela **PUCRS**, com MBAs em liderança, inovação e inteligência competitiva. Participei do desenvolvimento do **SMART** na GV Energy/ENGIE Soluções e sou coautor do **SIG ENERGY/SMART DATA**, registrado no INPI sob o nº **BR 51 2017 000285-1**. Minha atuação acadêmica inclui coorientação de TCC na UTFPR e palestras convidadas.
+Engenheiro eletricista pela **PUCRS**, com dois MBAs em liderança, inovação, gestão e inteligência competitiva. Minha atuação acadêmica inclui coorientação de TCC na UTFPR e palestras convidadas. A formação complementa uma trajetória de consultoria e atuação empresarial no setor elétrico.
 
 [Índice de pesquisas](./research/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [Publicações na AXIONN](https://axionnenergia.com/intelligence)
 
