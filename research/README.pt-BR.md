@@ -34,4 +34,4 @@ Abertura do mercado livre, competição varejista e indicadores aplicados à an�
 
 ## Perspectiva integrada
 
-Os três repositórios investigam questões técnicas e econômicas conectadas nas escalas do consumidor, da rede, do sistema e do mercado. Os repositórios remetem às publicações originais e às respectivas referências bibliográficas.
+Os sinais tarifários influenciam o consumo, as condições da rede e do sistema determinam o valor da flexibilidade e o desenho de mercado influencia como esse valor pode ser incorporado a produtos e contratos. As três linhas orientam a avaliação de custos, riscos e oportunidades de negócio. Cada repositório remete às publicações originais e às respectivas referências bibliográficas.

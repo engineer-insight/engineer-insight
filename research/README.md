@@ -34,4 +34,4 @@ Electricity-market liberalization, retail competition and indicators applied to 
 
 ## Integrated perspective
 
-The three repositories examine connected technical and economic questions at the consumer, network, system and market levels. The repositories link to the original publications and their bibliographic references.
+Tariff signals shape consumption, network and system conditions determine the value of flexibility, and market design influences how that value can be reflected in products and contracts. Together, the three lines inform decisions on costs, risks and business opportunities. Each repository links to the original publications and their bibliographic references.
