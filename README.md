@@ -6,13 +6,15 @@ I am an electrical engineer working across **energy management, electricity mark
 
 ## Applied research | Research areas
 
-### 01 | [Time-of-use tariffs, demand flexibility and distribution networks](https://github.com/engineer-insight/brazil-time-of-use-tariffs)
+![Integrated applied research: tariffs and low voltage, power systems and flexibility, electricity and retail markets, connected through applied research and regulation.](./research/overview-en.svg)
+
+[Tariffs and low voltage](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · [Power systems and flexibility](https://github.com/engineer-insight/brazil-power-system-flexibility) · [Electricity and retail markets](https://github.com/engineer-insight/brazil-electricity-market)
+
+### 01 | [Tariffs and low-voltage consumers](https://github.com/engineer-insight/brazil-time-of-use-tariffs)
 
 This research began in **2018**, leading to a [2020 Electrical Engineering final project published by PUCRS](https://hdl.handle.net/10923/27902), a [submission to ANEEL Public Consultation 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.md) and two independent technical notes in 2026. ANEEL cited the contribution in **items 127, 146 and 203** of Joint Technical Note 14/2026.
 
 Technical Note II examines **499 representative consumer profiles in 12 concessions** and **99 representative distribution-network curves**. It assesses tariff outcomes for consumers alongside changes in network peaks when demand is moved between hours.
-
-![Technical Note II: representative profiles with annual TE and TUSD costs at or below the Conventional tariff under simulated shifts of peak-period consumption.](./tarifa-en.svg)
 
 **58.3% → 77.6%** of the 499 profiles had charges at or below the Conventional tariff, with no timing change and with a simulated shift of 15% of peak-period energy, respectively. These independent simulations predate the 11 December 2026 decision; they do not measure actual adoption.
 
@@ -20,19 +22,21 @@ Technical Note II examines **499 representative consumer profiles in 12 concessi
 
 A policy note integrating the two technical notes and their regulatory context is currently under revision.
 
-### 02 | [Brazilian power-system operation and flexibility](./research/sin-operational-regimes/README.md)
+### 02 | [Power-system operation and flexibility](https://github.com/engineer-insight/brazil-power-system-flexibility)
 
-Ongoing research on demand patterns, renewable integration and operational-economic conditions in Brazil's interconnected electricity system, using public ONS and CCEE information. A connection to this research is already documented in [Technical Note I, pages 11 and 14](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf).
+Ongoing research on residual load, ramps, renewable integration, curtailment, storage, demand response and operational-economic conditions in Brazil's interconnected electricity system, using public ONS and CCEE information. A connection to this research is already documented in [Technical Note I, pages 11 and 14](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf).
 
 In 2026/2, I attend a research course at UTFPR's PPGEPS as an external student. Manuscripts still under development are not shared publicly here.
 
-[**Explore ongoing research**](./research/sin-operational-regimes/README.md)
+[**Research and public references**](https://github.com/engineer-insight/brazil-power-system-flexibility) · [Academic research scope](./research/sin-operational-regimes/README.md)
 
-### 03 | Electricity markets and commercial intelligence
+### 03 | [Electricity markets and retail competition](https://github.com/engineer-insight/brazil-electricity-market)
 
 My work also covers electricity-market liberalization, retail competition, commercial analysis and market indicators such as **IPC-Varejista**, connecting market evidence with business and consumer decisions.
 
-[AXIONN research](https://axionnenergia.com/intelligence) · [Brazilian retail market](https://axionnenergia.com/modelos/mercado-livre-bt)
+[**Research and public references**](https://github.com/engineer-insight/brazil-electricity-market) · [AXIONN research](https://axionnenergia.com/intelligence) · [Brazilian retail market](https://axionnenergia.com/modelos/mercado-livre-bt)
+
+The three areas are complementary: customer-level tariff signals shape consumption, system conditions determine the need for flexibility, and market arrangements influence how its value is recognized. Regulation and engineering connect these perspectives.
 
 ## Selected publications
 

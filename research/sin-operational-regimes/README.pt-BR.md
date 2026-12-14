@@ -6,6 +6,8 @@
 
 ![Escopo público da pesquisa sobre operação e flexibilidade do SIN](./overview-pt.svg)
 
+[Consultar o repositório dedicado a sistemas elétricos e flexibilidade](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md) para a agenda mais ampla e as referências públicas.
+
 ## Escopo
 
 Investigo a evolução do sistema elétrico brasileiro em um contexto de maior participação de fontes renováveis e de mudanças na distribuição temporal do consumo. O trabalho relaciona operação, flexibilidade e efeitos econômicos, utilizando informações públicas do ONS e da CCEE.
