@@ -22,7 +22,7 @@ Os sinais tarifários influenciam o consumo, as condições da rede e do sistema
 
 ### 01 | [Tarifas e baixa tensão](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md)
 
-Linha de estudos iniciada em **2018**, com [TCC de Engenharia Elétrica publicado pela PUCRS em 2020](https://hdl.handle.net/10923/27902), [contribuição à CP 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.pt-BR.md) e duas notas técnicas independentes em 2026. A ANEEL citou a contribuição nos itens **127, 146 e 203** da NT Conjunta nº 14/2026. Cinco registros foram aceitos e cinco parcialmente aceitos; a comunicação individualizada consta do voto que embasou a aprovação da **Tarifa Hora Certa** em 11/12/2026.
+Linha de estudos iniciada em **2018**, com [TCC de Engenharia Elétrica publicado pela PUCRS em 2020](https://hdl.handle.net/10923/27902), [contribuição à CP 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.pt-BR.md) e duas notas técnicas independentes em 2026. A ANEEL citou a contribuição nos itens **127, 146 e 203** da NT Conjunta nº 14/2026. O RAC (IDs 546–555) classifica cinco registros como aceitos e cinco como parcialmente aceitos; a comunicação individualizada consta do voto que embasou a aprovação da **Tarifa Hora Certa** em 11/12/2026.
 
 Na Nota Técnica II, avaliei contas e máximas da rede com **499 perfis de consumidores em 12 concessões** e **99 redes-tipo**.
 
