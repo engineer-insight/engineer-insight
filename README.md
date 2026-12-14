@@ -1,7 +1,7 @@
 ![Felipe Figueiró | Electrical engineer and energy consultant | Electricity sector since 2014](./perfil-en.svg)
 **Felipe Figueiró.** Public research archive of applied studies, techno-economic analyses and regulatory contributions to Brazil's electricity sector.
 
-[Português](./README.pt-BR.md) · **English** · [Research](./research/README.md) · [Methods and solutions](https://github.com/engineer-insight/energy-decision-support) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre) · [ORCID](https://orcid.org/0009-0004-5838-2555)
+[Português](./README.pt-BR.md) · **English** · [Research](./research/README.md) · [Regulatory participation](./regulatory/README.md) · [Methods and solutions](https://github.com/engineer-insight/energy-decision-support) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 Electrical engineer and energy consultant since June 2014, integrating energy management, markets, commercial strategy, regulation and techno-economic analysis.
 
