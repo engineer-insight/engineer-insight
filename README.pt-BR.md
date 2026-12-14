@@ -1,6 +1,6 @@
 ![Felipe Figueiró | Engenheiro eletricista | Mercado de energia e estratégia](./perfil-pt.svg)
 
-**Português** · [English](./README.md) · [Pesquisas](./research/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre)
+**Português** · [English](./README.md) · [Pesquisas](./research/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 Sou engenheiro eletricista e atuo na conexão entre **gestão de energia, mercados, regulação e operação do sistema elétrico**. Minha trajetória inclui quase onze anos na GV Energy/ENGIE Soluções e, desde 2025, consultoria e pesquisa aplicada na AXIONN. Utilizo dados e modelos para investigar problemas técnicos e econômicos e apoiar decisões no setor.
 
