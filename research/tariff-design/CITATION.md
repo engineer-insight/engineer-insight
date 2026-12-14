@@ -1,6 +1,6 @@
 # Como citar | Citation
 
-**Acervo principal / Main collection:** [Português](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [English](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.md). Esta página mantém compatibilidade com links anteriores. / This page preserves previous links.
+**Acervo principal / Main collection:** [Português](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [English](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.md).
 
 [Pesquisa](./README.pt-BR.md) · [Fontes](./sources.md)
 
@@ -14,7 +14,7 @@ Figueiró, F. (2026, 8 de março). *Contribuição à Consulta Pública nº 46/2
 
 **[Nota Técnica I · versão disponível, 2026](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)**
 
-Figueiró, F. (2026, 22 de novembro). *Tarifa Hora Certa e flexibilidade na baixa tensão*. Pesquisa independente, 14 p. Edição de 22/11/2026. Há versão posterior de 25/11/2026, não anexada aqui.
+Figueiró, F. (2026, 22 de novembro). *Tarifa Hora Certa e flexibilidade na baixa tensão*. Pesquisa independente, 14 p.
 
 **[Nota Técnica II · 2026](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)**
 

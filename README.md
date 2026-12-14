@@ -33,15 +33,13 @@ Technical Note II examines **499 representative consumer profiles in 12 concessi
 
 [**Research and findings**](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · [Full-text publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) · [Regulatory record](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md)
 
-A policy note integrating the two technical notes and their regulatory context is currently under revision.
-
 ### 02 | [Power-system operation and flexibility](https://github.com/engineer-insight/brazil-power-system-flexibility)
 
-Ongoing research on residual load, ramps, renewable integration, curtailment, storage, demand response and operational-economic conditions in Brazil's interconnected electricity system, using public ONS and CCEE information. A connection to this research is already documented in [Technical Note I, pages 11 and 14](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf).
+Research on residual load, ramps, renewable integration, curtailment, storage, demand response and operational-economic conditions in Brazil's interconnected electricity system, using public ONS and CCEE information. A connection to this research is already documented in [Technical Note I, pages 11 and 14](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf).
 
 Research on curtailment, Type III plants and networks also contributed to industry debate in 2026, with [documented press coverage and technical references](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/curtailment-and-distribution.md).
 
-In 2026/2, I attend a research course at UTFPR's PPGEPS as an external student. Manuscripts still under development are not shared publicly here.
+In the second semester of 2026, I participated as an external student in the PPGEPS at UTFPR.
 
 [**Research and public references**](https://github.com/engineer-insight/brazil-power-system-flexibility) · [Academic research scope](./research/sin-operational-regimes/README.md)
 
@@ -70,7 +68,7 @@ Since 2014, experience in consulting, operations research and mathematical model
 
 [**Explore the nine cases, evidence and applications**](https://github.com/engineer-insight/energy-decision-support) · [Scientific foundations and methodological development](https://github.com/engineer-insight/energy-decision-support/blob/main/academic-foundations.md) · [Sources and evidence criteria](https://github.com/engineer-insight/energy-decision-support/blob/main/sources.md)
 
-The records distinguish corporate implementation, contracted consulting, research and independent development. Code, proprietary algorithms, confidential client information and former employers' assets are not distributed.
+The portfolio distinguishes corporate implementation, contracted consulting, academic research and independent development. [Copyright and permitted use](./COPYRIGHT.md).
 
 ## Selected publications
 

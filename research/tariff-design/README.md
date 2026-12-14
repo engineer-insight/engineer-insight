@@ -1,6 +1,6 @@
 # Time-of-use tariffs, demand flexibility and distribution networks in Brazil
 
-**Main version:** [current research repository](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.md). This page preserves previous links.
+**Main version:** [current research repository](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.md).
 
 **Felipe Figueiró · Applied research in electrical engineering and energy markets · Since 2018**
 
@@ -70,9 +70,8 @@ These are sensitivity results for representative curves, not evidence of actual 
 | **8 Mar 2026** | [Submission to ANEEL Public Consultation 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf) | Tariff suitability, consumer information, transition and response monitoring. |
 | **22 Nov 2026** | [Technical Note I](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) | 12 B3 commercial profiles, load shifting, distributed generation and storage. |
 | **9 Dec 2026** | [Technical Note II · revision 3](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | 499 profiles, 12 concessions and 99 representative network curves. |
-| **Under revision** | Policy note | Integrates Technical Notes I and II and their technical-regulatory context. |
 
-The full-text documents are in Portuguese. Technical Note I is available here in its **22 November 2026** edition; a later revision dated **25 November 2026** is not included.
+The full-text documents are in Portuguese. Technical Note I is dated **22 November 2026**.
 
 [**Browse the full-text publications**](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md)
 
@@ -86,13 +85,11 @@ The acceptance count refers to entries, not individual recommendations. The deci
 
 [**Read the documentary record and references**](./regulatory-record.md) · [Original submission (PDF, Portuguese)](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf)
 
-## Ongoing research
+## Related research
 
 The research agenda includes actual demand response, time-band calibration, distributed energy resource integration and flexibility opportunities as the low-voltage retail market opens.
 
-Technical Notes I and II are being integrated into a **policy note under revision**, with participation by **Prof. Dr. Géremi Gilson Dranka**. It has not been submitted or published; the formal author list will be recorded in the final version.
-
-The tariff research also connects to [ongoing work on Brazilian power-system operation and flexibility](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.md). Technical Note I, pp. 11 and 14, includes an ONS-based residual-load chart and references the work in progress. The related manuscript remains private.
+The tariff studies connect to [research on Brazilian power-system operation and flexibility](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.md). Technical Note I includes an analysis of residual load using ONS data.
 
 [Methodology](./methodology.md) · [Source data and reference dates](./sources.md) · [Citation guide](./CITATION.md) · [Felipe Figueiró's profile](https://github.com/engineer-insight)
 

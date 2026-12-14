@@ -1,6 +1,6 @@
 # Regulatory participation | Tarifa Hora Certa
 
-**Main version:** [current research repository](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md). This page preserves previous links.
+**Main version:** [current research repository](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md).
 
 **Felipe Figueiró · ANEEL Public Consultation 46/2025 · Case 48500.034060/2025-88**
 

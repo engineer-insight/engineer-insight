@@ -33,15 +33,13 @@ Na Nota Técnica II, comparei **499 perfis de consumidores em 12 concessões** e
 
 [**Abrir pesquisa e resultados**](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [Ler os PDFs](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Metodologia](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md) · [Registro regulatório](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md)
 
-A continuidade dessa linha inclui uma *policy note* em revisão, que consolida as duas notas e o contexto técnico-regulatório.
-
 ### 02 | [Operação e flexibilidade do sistema elétrico](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md)
 
-Pesquisa em andamento sobre carga residual, rampas, integração de renováveis, curtailment, armazenamento, resposta da demanda e implicações operacionais e econômicas no SIN, com informações públicas do ONS e da CCEE. Uma conexão já publicada com essa linha aparece na [Nota Técnica I sobre tarifas, páginas 11 e 14](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf).
+Pesquisa sobre carga residual, rampas, integração de renováveis, curtailment, armazenamento, resposta da demanda e implicações operacionais e econômicas no SIN, com informações públicas do ONS e da CCEE. Uma conexão já publicada com essa linha aparece na [Nota Técnica I sobre tarifas, páginas 11 e 14](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf).
 
 Os estudos de curtailment, usinas Tipo III e redes também contribuíram para o debate setorial em 2026, com [registro de análises repercutidas na imprensa e referências técnicas](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/curtailment-and-distribution.pt-BR.md).
 
-Em 2026/2, participo como aluno externo de uma disciplina de pesquisa do PPGEPS/UTFPR. Os manuscritos em desenvolvimento não estão disponibilizados no GitHub.
+No segundo semestre de 2026, participei como aluno externo de disciplina do PPGEPS/UTFPR.
 
 [**Abrir pesquisas e referências públicas**](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md) · [Escopo da pesquisa acadêmica](./research/sin-operational-regimes/README.pt-BR.md)
 
@@ -70,7 +68,7 @@ Desde 2014, a experiência em consultoria, pesquisa operacional e modelagem mate
 
 [**Consultar os nove casos, evidências e aplicações**](https://github.com/engineer-insight/energy-decision-support/blob/main/README.pt-BR.md) · [Fundamentos científicos e evolução metodológica](https://github.com/engineer-insight/energy-decision-support/blob/main/academic-foundations.pt-BR.md) · [Fontes e critérios de evidência](https://github.com/engineer-insight/energy-decision-support/blob/main/sources.md)
 
-Os registros distinguem implantação corporativa, consultoria contratada, pesquisa e desenvolvimento independente. Não são distribuídos códigos, algoritmos proprietários, informações confidenciais de clientes ou ativos de antigos empregadores.
+O portfólio distingue implantação corporativa, consultoria contratada, pesquisa acadêmica e desenvolvimento independente. [Direitos autorais e condições de uso](./COPYRIGHT.md).
 
 ## Publicações selecionadas
 

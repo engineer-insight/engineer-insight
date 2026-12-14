@@ -1,6 +1,6 @@
 # Fontes e publicações | Sources and publications
 
-**Acervo principal / Main collection:** [Português](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [English](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.md). Esta página mantém compatibilidade com links anteriores. / This page preserves previous links.
+**Acervo principal / Main collection:** [Português](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [English](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.md).
 
 [Pesquisa](./README.pt-BR.md) · [Research](./README.md)
 
@@ -18,7 +18,7 @@ Figueiró, Felipe. *Contribuição à Consulta Pública nº 46/2025: Modernizaç
 
 **2026 · [Nota Técnica I, versão disponibilizada de 22/11](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)**
 
-Figueiró, Felipe. *Tarifa Hora Certa e flexibilidade na baixa tensão*. Pesquisa independente, **22 de novembro de 2026**, 14 páginas. Curvas comerciais B3 da Energisa Minas Rio, comparação tarifária, deslocamento de consumo e armazenamento. Há uma versão posterior datada de **25/11/2026**, citada no histórico da pesquisa; o PDF aqui disponibilizado é a edição de **22/11/2026**.
+Figueiró, Felipe. *Tarifa Hora Certa e flexibilidade na baixa tensão*. Pesquisa independente, **22 de novembro de 2026**, 14 páginas. Curvas comerciais B3 da Energisa Minas Rio, comparação tarifária, deslocamento de consumo e armazenamento.
 
 **2026 · [Nota Técnica II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf)**
 
