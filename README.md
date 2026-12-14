@@ -22,23 +22,23 @@ Tariff signals shape consumption, system and network conditions determine flexib
 
 ### 01 | [Tariffs and low-voltage consumers](https://github.com/engineer-insight/brazil-time-of-use-tariffs)
 
-This research began in **2018**, leading to a [2020 Electrical Engineering final project published by PUCRS](https://hdl.handle.net/10923/27902), a [submission to ANEEL Public Consultation 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.md) and two independent technical notes in 2026. ANEEL cited the contribution in **items 127, 146 and 203** of Joint Technical Note 14/2026. Five entries were accepted and five partially accepted; individualized communication appears in the vote supporting ANEEL's approval of **Tarifa Hora Certa** on 11 December 2026.
+This research began in **2018**, leading to a [2020 Electrical Engineering final project published by PUCRS](https://hdl.handle.net/10923/27902), a [submission to ANEEL Public Consultation 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.md) and two independent technical notes in 2026. ANEEL cited the contribution in **items 127, 146 and 203** of Joint Technical Note 14/2026. The contribution assessment report (RAC, IDs 546–555) classifies five records as accepted and five as partially accepted; individualized communication appears in the vote supporting ANEEL's approval of **Tarifa Hora Certa** on 11 December 2026.
 
 Technical Note II examines bills and network peaks using **499 representative consumer profiles in 12 concessions** and **99 representative distribution-network curves**.
 
-**58.3% → 77.6%** of the 499 profiles had TE + TUSD charges at or below the Conventional tariff, with no timing change and with a simulated shift of 15% of weekday peak-period energy, respectively (no distributed generation; before taxes, tariff flags and public-lighting charges). These pre-decision White Tariff simulations show why load profiles matter for tariff suitability, and timing and concentration for network benefits.
+**58.3% → 77.6%** of the 499 profiles had energy and distribution tariff charges (TE + TUSD) at or below the Conventional tariff, with no timing change and with a simulated shift of 15% of weekday peak-period energy, respectively (no distributed generation; before taxes, tariff flags and public-lighting charges). These pre-decision time-of-use (White Tariff) simulations show why load profiles matter for tariff suitability, and timing and concentration for network benefits.
 
 [**Research and findings**](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · [Full-text publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) · [Regulatory record](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md)
 
 ### 02 | [Power-system operation and flexibility](https://github.com/engineer-insight/brazil-power-system-flexibility)
 
-ONS-based analysis reported by Valor Econômico in May 2026: **8.17 TWh** of restricted generation in January–April, with indicative PLD-based valuation of **BRL 1.34 billion**, not realized losses. Research on residual load, ramps, Type III plants and networks informs generation-risk and flexibility assessments, including storage.
+Analysis using Brazil's national system operator (ONS) data reported by Valor Econômico in May 2026: **8.17 TWh** of restricted generation in January–April 2026, with indicative valuation of **BRL 1.34 billion** using the short-term settlement price (PLD), distinct from realized losses. Research on residual load, ramps, Type III plants (not centrally dispatched) and networks informs generation-risk and flexibility assessments, including storage.
 
 [**Research, findings and public references**](https://github.com/engineer-insight/brazil-power-system-flexibility) · [Academic research scope](./research/sin-operational-regimes/README.md)
 
 ### 03 | [Electricity markets and retail competition](https://github.com/engineer-insight/brazil-electricity-market)
 
-A 2026 RGE and CEEE study examined over **4.6 million consumer units** (about 400,000 in B3), not counts of eligible or migrated customers. It connects market scale and demand profiles to offer design. **IPC-Varejista** compares retail suppliers' performance and positioning using CCEE information.
+A 2026 study of two Rio Grande do Sul utility concession areas (RGE and CEEE) examined over **4.6 million consumer units** (about 400,000 in the B3 tariff subgroup), a study population distinct from eligible or migrated accounts. It connects market scale and demand profiles to offer design. **IPC-Varejista** compares retail suppliers' performance and positioning using data from Brazil's electricity trading chamber (CCEE).
 
 [**Research and public references**](https://github.com/engineer-insight/brazil-electricity-market) · [AXIONN research](https://axionnenergia.com/intelligence) · [Brazilian retail market](https://axionnenergia.com/modelos/mercado-livre-bt)
 
