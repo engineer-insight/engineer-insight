@@ -1,6 +1,6 @@
 # Applied research
 
-[Português](./README.pt-BR.md) · [Professional profile](../README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563)
+[Português](./README.pt-BR.md) · [Professional profile](../README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 This index brings together my research on electrical engineering, energy economics and electricity-market intelligence. Published studies link to their full documents and sources; ongoing work is described according to its publication status.
 

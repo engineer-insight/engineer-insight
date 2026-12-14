@@ -1,6 +1,6 @@
 # Pesquisa aplicada
 
-[English](./README.md) · [Perfil profissional](../README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563)
+[English](./README.md) · [Perfil profissional](../README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 Este índice reúne minhas linhas de pesquisa em engenharia elétrica, economia da energia e inteligência de mercado. Os estudos publicados têm seus documentos, resultados e fontes disponíveis; os trabalhos em desenvolvimento são apresentados conforme o estágio de divulgação.
 

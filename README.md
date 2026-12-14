@@ -1,6 +1,6 @@
 ![Felipe Figueiró | Electrical engineer | Electricity markets and strategy](./perfil-en.svg)
 
-[Português](./README.pt-BR.md) · **English** · [Research](./research/README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre)
+[Português](./README.pt-BR.md) · **English** · [Research](./research/README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 I am an electrical engineer working across **energy management, electricity markets, regulation and power-system operation**. My background includes nearly eleven years at GV Energy/ENGIE Soluções and independent consulting and applied research at AXIONN since 2025. I use data and models to investigate technical and economic questions and support decisions in the electricity sector.
 
