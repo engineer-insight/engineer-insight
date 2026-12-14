@@ -1,7 +1,7 @@
 ![Felipe Figueiró | Engenheiro eletricista e consultor em energia | Setor elétrico desde 2014](./perfil-pt.svg)
 **Felipe Figueiró.** Acervo público de pesquisa aplicada, estudos técnico-econômicos e contribuições regulatórias ao setor elétrico brasileiro.
 
-**Português** · [English](./README.md) · [Pesquisas](./research/README.pt-BR.md) · [Métodos e soluções](https://github.com/engineer-insight/energy-decision-support/blob/main/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre) · [ORCID](https://orcid.org/0009-0004-5838-2555)
+**Português** · [English](./README.md) · [Pesquisas](./research/README.pt-BR.md) · [Participação regulatória](./regulatory/README.pt-BR.md) · [Métodos e soluções](https://github.com/engineer-insight/energy-decision-support/blob/main/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 Engenheiro eletricista e consultor em energia desde junho de 2014, com atuação em gestão de energia, mercados, estratégia comercial, regulação e análise técnico-econômica.
 
