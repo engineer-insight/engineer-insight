@@ -43,3 +43,13 @@ My work also covers electricity-market liberalization, retail competition, comme
 I hold an Electrical Engineering degree from **PUCRS** and two MBAs covering leadership, innovation and competitive intelligence. I contributed to **SMART** at GV Energy/ENGIE Soluções and am a co-creator of **SIG ENERGY/SMART DATA**, registered with Brazil's INPI under **BR 51 2017 000285-1**. My academic activities include undergraduate project co-supervision at UTFPR and invited lectures.
 
 [Research index](./research/README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN publications](https://axionnenergia.com/intelligence)
+
+---
+
+## Copyright and permitted use
+
+**Copyright © 2026 Felipe Figueiró. All rights reserved.**
+
+Public access to this repository does not grant permission to reproduce, redistribute, adapt or commercially exploit original materials for which Felipe Figueiró holds the rights without prior written authorization, except as permitted by applicable law, GitHub's Terms of Service or an express license applicable to a specific work. Academic citation with proper attribution is welcome. Third-party materials, public data and co-authored works remain subject to their respective rights and terms.
+
+[Full copyright notice (English and Portuguese)](./COPYRIGHT.md)
