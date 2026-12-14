@@ -1,5 +1,5 @@
 ![Felipe Figueiró | Engenheiro eletricista e consultor em energia | Setor elétrico desde 2014](./perfil-pt.svg)
-**Felipe Figueiró.** Este GitHub é um arquivo público de pesquisa aplicada, estudos técnico-econômicos e documentação regulatória do setor elétrico, não um portfólio de software.
+**Felipe Figueiró.** Acervo público de pesquisa aplicada, estudos técnico-econômicos e contribuições regulatórias ao setor elétrico brasileiro.
 
 **Português** · [English](./README.md) · [Pesquisas](./research/README.pt-BR.md) · [Métodos e soluções](https://github.com/engineer-insight/energy-decision-support/blob/main/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
@@ -10,33 +10,35 @@ Sou engenheiro eletricista e consultor em energia desde junho de 2014. Minha atu
 | Período | Atuação profissional |
 | :--- | :--- |
 | **2014–2025** | **GV Energy / ENGIE Soluções**: trajetória em gestão de energia, desenvolvimento de produtos, consultoria e inteligência de mercado; atuação como Especialista Sênior em Energia, em estratégia comercial e desenvolvimento de negócios. |
-| **Desde 2025** | **AXIONN: consultoria independente em energia**: inteligência de mercado, estudos técnico-econômicos, análise regulatória, avaliação de oportunidades comerciais e pesquisa aplicada. |
+| **Desde 2025** | **AXIONN (consultoria independente em energia)**: inteligência de mercado, estudos técnico-econômicos, análise regulatória, avaliação de oportunidades comerciais e pesquisa aplicada. |
 
-Minha experiência inclui consultoria a grandes consumidores e carteiras multiunidades no varejo, indústria, telecomunicações, saneamento e infraestrutura. Na GV Energy / ENGIE Soluções, participei da evolução dos modelos em planilhas para processos corporativos integrados ao SMART/SIGEnergy. Sou coautor do programa de computador registrado no INPI sob o nº **BR 51 2017 000285-1**. Na AXIONN, desenvolvo estudos técnico-econômicos, consultoria contratada e métodos de inteligência setorial.
+Minha experiência inclui consultoria a grandes consumidores e carteiras multiunidades no varejo, indústria, telecomunicações, saneamento e infraestrutura. Na GV Energy / ENGIE Soluções, participei da evolução dos modelos em planilhas para processos corporativos integrados ao SMART/SIGEnergy. Sou coautor do programa de computador registrado no INPI sob o nº **BR 51 2017 000285-1**. Na AXIONN, entreguei um [estudo contratado de entrada no mercado brasileiro de BESS](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.pt-BR.md) para uma consultoria que assessorava um fornecedor internacional.
 
 ## Pesquisa aplicada | Linhas de investigação
 
 ![Pesquisa aplicada integrada: tarifas e baixa tensão, sistemas elétricos e flexibilidade, mercado livre e varejista, conectados pela pesquisa aplicada e regulação.](./research/overview-pt.svg)
 
+Os sinais tarifários influenciam o consumo; as condições da rede e do sistema determinam o valor da flexibilidade; o desenho de mercado influencia como esse valor pode ser incorporado a produtos e contratos. As três linhas orientam a avaliação de custos, riscos e oportunidades de negócio.
+
 ### 01 | [Tarifas e baixa tensão](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md)
 
-Linha de estudos iniciada em **2018**, com [TCC de Engenharia Elétrica publicado pela PUCRS em 2020](https://hdl.handle.net/10923/27902), [contribuição à CP 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.pt-BR.md) e duas notas técnicas independentes em 2026. A ANEEL registrou a contribuição nos itens **127, 146 e 203** da NT Conjunta nº 14/2026.
+Linha de estudos iniciada em **2018**, com [TCC de Engenharia Elétrica publicado pela PUCRS em 2020](https://hdl.handle.net/10923/27902), [contribuição à CP 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.pt-BR.md) e duas notas técnicas independentes em 2026. A ANEEL citou a contribuição nos itens **127, 146 e 203** da NT Conjunta nº 14/2026. Cinco registros foram aceitos e cinco parcialmente aceitos. A comunicação individualizada está documentada no voto da relatora que embasou a aprovação da **Tarifa Hora Certa** pela Diretoria em 11/12/2026.
 
 Na Nota Técnica II, comparei **499 perfis de consumidores em 12 concessões** e **99 redes-tipo**. A análise examina tanto o efeito da tarifa sobre a conta quanto a mudança das máximas da rede quando o consumo é deslocado entre horários.
 
-**58,3% → 77,6%** dos 499 perfis com custo igual ou inferior à Convencional, sem mudança de horário e com deslocamento simulado de 15% da energia de ponta, respectivamente. Simulações independentes anteriores à decisão de 11/12/2026; não representam adesão real.
+**58,3% → 77,6%** dos 499 perfis apresentaram custo de TE + TUSD igual ou inferior à Convencional, sem mudança de horário e com deslocamento simulado de 15% da energia de ponta dos dias úteis, respectivamente (sem MMGD, antes de tributos, bandeiras e iluminação pública). São simulações independentes da Tarifa Branca, anteriores à decisão. A aderência depende da curva de carga; o benefício para a rede depende também do horário e da concentração da demanda deslocada.
 
 [**Abrir pesquisa e resultados**](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [Ler os PDFs](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Metodologia](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md) · [Registro regulatório](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md)
 
 ### 02 | [Operação e flexibilidade do sistema elétrico](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md)
 
-Investigo carga residual, rampas, integração de renováveis, curtailment, usinas Tipo III, redes, armazenamento e resposta da demanda, com dados do ONS e da CCEE. Minhas análises contribuíram para o debate setorial em 2026, incluindo matérias do Valor Econômico.
+Em análise de curtailment com dados do ONS, repercutida pelo Valor Econômico em maio de 2026, identifiquei **8,17 TWh** de geração restringida entre janeiro e abril, com valoração indicativa pelo PLD de **R$ 1,34 bilhão**, distinta de perda financeira realizada. Os estudos de carga residual, rampas, usinas Tipo III e coordenação das redes subsidiam a avaliação de riscos da geração e das condições em que armazenamento e flexibilidade podem gerar valor.
 
 [**Pesquisa, resultados e referências públicas**](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md) · [Escopo da pesquisa acadêmica](./research/sin-operational-regimes/README.pt-BR.md)
 
 ### 03 | [Mercado livre e comercialização varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md)
 
-Desenvolvo estudos sobre a abertura do mercado livre, competição varejista, análise econômico-comercial e indicadores como o **IPC-Varejista**, conectando dados de mercado à avaliação de alternativas para empresas e consumidores.
+Em estudo de 2026 nas concessões da RGE e da CEEE, analisei mais de **4,6 milhões de unidades consumidoras**, das quais cerca de 400 mil no B3; não são contagens de consumidores elegíveis ou migrados. A pesquisa relaciona escala e heterogeneidade do consumo à adequação das ofertas. O **IPC-Varejista** utiliza informações da CCEE para comparar desempenho e posicionamento competitivo das comercializadoras varejistas.
 
 [**Abrir pesquisas e referências públicas**](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md) · [Estudos na AXIONN](https://axionnenergia.com/intelligence) · [Mercado livre na baixa tensão](https://axionnenergia.com/modelos/mercado-livre-bt)
 
@@ -51,7 +53,7 @@ Os métodos e soluções apoiam transversalmente as três pesquisas e suas aplic
 | **Inteligência comercial e novos negócios** | [Inteligência comercial](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/commercial-intelligence.pt-BR.md) · [IPC-Varejista](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/retail-intelligence.pt-BR.md) · [Modelagem técnico-econômica](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.pt-BR.md) | Estratégia, análise de concorrência, dimensionamento de mercado, avaliação de oportunidades e consultoria em armazenamento. |
 | **Infraestrutura analítica** | [Vetor e inteligência setorial](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/sector-intelligence.pt-BR.md) | Integração e organização de bases setoriais para ampliar a capacidade de investigação, modelagem e avaliação de cenários nas diferentes áreas. |
 
-O portfólio distingue implantação corporativa, consultoria contratada (incluindo um estudo de entrada no mercado brasileiro de BESS), desenvolvimento independente e pesquisa acadêmica.
+O portfólio distingue implantação corporativa, consultoria contratada, desenvolvimento independente e pesquisa acadêmica.
 
 [**Consultar os nove casos**](https://github.com/engineer-insight/energy-decision-support/blob/main/README.pt-BR.md) · [Fundamentos científicos](https://github.com/engineer-insight/energy-decision-support/blob/main/academic-foundations.pt-BR.md) · [Fontes](https://github.com/engineer-insight/energy-decision-support/blob/main/sources.md)
 
