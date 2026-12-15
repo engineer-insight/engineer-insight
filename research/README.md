@@ -22,6 +22,8 @@ Research conducted since 2018, including my 2020 PUCRS final project, a submissi
 
 Studies of demand patterns, renewable integration and operational and economic conditions in the Brazilian interconnected system, using public ONS and CCEE information. Technical Note I includes an analysis of residual load.
 
+**[Curtailment by source and portfolio exposure](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/README.md)** · In September 2026, combined monthly wind and solar curtailment fell 9.0% while solar curtailment rose from 1.60 to 1.65 TWh. The study examines what this divergence means for delivery forecasts. [Original brief](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/2026-09_Curtailment_Felipe_Figueiro.pdf) · [Plant and portfolio assessment](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/curtailment-and-distribution.md).
+
 [Repository and public references](https://github.com/engineer-insight/brazil-power-system-flexibility) · [Academic research scope](./sin-operational-regimes/README.md) · [Reference in Technical Note I](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)
 
 ## 03 | Markets and commercial intelligence

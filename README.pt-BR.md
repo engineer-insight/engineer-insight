@@ -34,6 +34,8 @@ Na Nota Técnica II, avaliei contas e máximas da rede com **499 perfis de consu
 
 Análise de curtailment com dados do ONS repercutida pelo Valor Econômico em maio de 2026: **8,17 TWh** de geração restringida entre janeiro e abril, com valoração indicativa pelo PLD de **R$ 1,34 bilhão**, não perda financeira realizada. Estudos de carga residual, rampas, usinas Tipo III e redes subsidiam a avaliação de riscos da geração e oportunidades de flexibilidade e armazenamento.
 
+[**Curtailment e exposição de receita**](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/curtailment-and-distribution.pt-BR.md) · Na AXIONN, investigo quanto da receita em risco pode ser preservado por uma intervenção na usina ou por uma mudança contratual. [Estudo de setembro de 2026](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/README.pt-BR.md).
+
 [**Pesquisa, resultados e referências públicas**](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md) · [Escopo da pesquisa acadêmica](./research/sin-operational-regimes/README.pt-BR.md)
 
 ### 03 | [Mercado livre e comercialização varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md)
