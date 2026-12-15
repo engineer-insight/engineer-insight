@@ -1,44 +1,58 @@
-![Felipe Figueiró · Electrical engineer](./perfil-en.svg)
+![Felipe Figueiró | Electrical engineer and energy consultant | Electricity sector since 2014](./perfil-en.svg)
 
-[**Português (Brasil)**](./README.pt-BR.md) · English · [Projects](https://github.com/engineer-insight/energy-decision-support/blob/main/README.md) · [Research](./research/README.md) · [Regulation](./regulatory/README.md) · [Lattes](https://lattes.cnpq.br/5377588541788563) · [ORCID](https://orcid.org/0009-0004-5838-2555)
+**Felipe Figueiró.** Public research archive of applied studies, techno-economic analyses and regulatory contributions to Brazil's electricity sector.
 
-I have worked in Brazil’s electricity sector since 2014. I help energy users and suppliers evaluate contracts, design services and decide when to invest in technology. My research connects electricity demand with power-system operations and market rules.
-
-## Selected projects
-
-**[SMART / SIGEnergy](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.md)** · Energy management at GV Energy and ENGIE  
-I built the Excel prototype and worked with technology and operations teams to integrate energy balances, metering and contracts into a corporate system. I am a co-author of the software registered with Brazil’s INPI under BR 51 2017 000285-1.
-
-**[IPC-Varejista](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/retail-intelligence.md)** · Market intelligence  
-I created the index to compare electricity retailers as their portfolios evolve. My [June 2026 study](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-06-api.md) covered 47,847 load units and examined how consumption per unit affects servicing costs per MWh.
-
-**[Battery storage and financial feasibility](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.md)** · Consulting and research  
-I conducted a commissioned market-entry study for a consultancy advising an international battery supplier on entering the Brazilian market. In separate research, I tested how upfront investment affected tariff arbitrage returns across 12 commercial load profiles.
-
-**[A Jornada do Mercado Livre de Energia](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/electricity-market-learning.md)** · Consumer education  
-I turned questions about bills, offers and service into [12 interactive scenarios in Portuguese](https://axionnenergia.com/leituras/mercado-livre/jornada) for households and small businesses.
-
-[**Explore all ten engineering, product and business cases**](https://github.com/engineer-insight/energy-decision-support/blob/main/README.md)
+[**Português (Brasil)**](./README.pt-BR.md) · **English** · [Research](./research/README.md) · [Regulatory participation](./regulatory/README.md) · [Methods and solutions](https://github.com/engineer-insight/energy-decision-support) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 ## Applied research | Research areas
 
-| Topic | Finding or application |
-| :--- | :--- |
-| [Tariffs and low-voltage consumers](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.md) | I compared 499 load profiles in 12 distribution areas and 99 representative networks. The simulations show why the timing of demand recovery matters to the grid. [Technical notes](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) |
-| [Power-system operation and flexibility](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.md) | My analysis of 8.17 TWh of renewable curtailment from January to April 2026 was covered by *Valor Econômico*. [Implications for delivery forecasts](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/README.md) |
-| [Electricity markets and retail competition](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.md) | In [Inteligência do Setor Elétrico](https://github.com/engineer-insight/brazil-electricity-market/blob/main/newsletter/README.md), I examine hourly price exposure. I began tracking settlement prices in 2021 and launched the newsletter in 2025. |
+![Integrated applied research: tariffs and low voltage, power systems and flexibility, electricity and retail markets, connected through applied research and regulation.](./research/overview-en.svg)
+
+I study how the timing of electricity use affects bills, when flexibility benefits the grid and how those differences shape contracts and retail offers.
+
+### 01 | [Tariffs and low-voltage consumers](https://github.com/engineer-insight/brazil-time-of-use-tariffs)
+
+I began studying how load profiles affect tariff choice in **2018**. This work includes my [2020 electrical engineering thesis at PUCRS](https://hdl.handle.net/10923/27902), a [submission to ANEEL Consultation 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.md) and two independent technical notes published in 2026.
+
+In [Technical Note II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf), I examined **499 load profiles across 12 distribution areas and 99 representative networks**. With unchanged consumption patterns, annual energy and network charges under Brazil’s White Tariff were at or below those under the conventional tariff for **291 profiles (58.3%)**. Shifting 15% of weekday peak energy to off-peak hours in the simulation raised the count to **387 (77.6%)**.
+
+The comparison excludes distributed microgeneration and minigeneration, taxes, tariff surcharges and public lighting charges. The percentages refer to the share of profiles meeting the cost criterion. The network study also examines the timing and duration of demand recovery.
+
+[**Research and findings**](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · [Full-text publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) · [Regulatory record](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md)
+
+### 02 | [Power-system operation and flexibility](https://github.com/engineer-insight/brazil-power-system-flexibility)
+
+Using data from Brazil’s power system operator (ONS), I estimated **8.17 TWh** of wind and solar curtailment between January and April 2026. The study was covered by *Valor Econômico*. Assessing a plant’s financial exposure requires the timing of the cuts, its pricing region and contract terms.
+
+The [September 2026 brief](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/2026-09_Curtailment_Felipe_Figueiro.pdf) illustrates why the generation mix matters. Combined wind and solar curtailment fell **9.0%** from August, while solar curtailment rose from **1.60 to 1.65 TWh**.
+
+[**Research, findings and public references**](https://github.com/engineer-insight/brazil-power-system-flexibility) · [Academic research scope](./research/sin-operational-regimes/README.md) · [Breakdown by source](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/README.md)
+
+### 03 | [Electricity markets and retail competition](https://github.com/engineer-insight/brazil-electricity-market)
+
+The [**IPC-Varejista**](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/README.md) tracks retail portfolios using CCEE data. The [March 2026 dashboard](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-03_IPC_Varejista_Felipe_Figueiro.pdf) covers **120 retailers and 38,963 load units**. The number of units grew by 0.04% from February, while average demand rose by 12.28%.
+
+In the [June study](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-06-api.md), I compared API registrations with conventional registrations. The 9,008 units registered via API accounted for 18.83% of the **47,847 load units** in the combined dataset and 13.83% of its energy. Consumption per unit helps estimate how many accounts a retailer must serve for a given volume of energy.
+
+[**Inteligência do Setor Elétrico**](https://github.com/engineer-insight/brazil-electricity-market/blob/main/newsletter/README.md) · I started tracking Brazil’s electricity settlement price weekly in 2021 and launched the newsletter in 2025. [Issue on retail exposure at 8 p.m. (in Portuguese)](https://www.linkedin.com/pulse/outubro-fecha-com-pld-menor-novembro-tem-alta-das-17h-felipe-figueir%C3%B3-qpfjf).
 
 ## Regulatory participation
 
-I submitted individual contributions to Brazil’s electricity regulator ANEEL and the Ministry of Mines and Energy on tariff design, smart metering, distributed resources, capacity charges and expansion planning. In Consultation 46/2025, ANEEL cited my submission in paragraphs 127, 146 and 203 of Joint Technical Note 14/2026. The assessment report lists five of my items as accepted and five as partially accepted.
+In Consultation 46/2025, ANEEL cited my submission in paragraphs 127, 146 and 203 of Joint Technical Note 14/2026. Its [assessment report](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md) lists five entries as accepted and five as partially accepted. The [regulatory archive](./regulatory/README.md) links to submissions, available assessments and other contributions to ANEEL and the Ministry of Mines and Energy.
 
-[Proposals and documented assessments](./regulatory/README.md)
+## Methods, tools and applications
 
-## Professional experience and delivery
+| Work | Record or application |
+| :--- | :--- |
+| [SMART / SIGEnergy](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.md) | I contributed to the team developing the system. My [Lattes CV](https://lattes.cnpq.br/5377588541788563) records my co-authorship of SIG ENERGY / SMART DATA, INPI BR 51 2017 000285-1. |
+| [Battery storage](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.md) | Feasibility simulations for 12 commercial profiles. Page 12 of Technical Note II shows how net present value responds to changes in battery cost. |
+| [A Jornada do Mercado Livre de Energia](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/electricity-market-learning.md) | [12 interactive scenarios](https://axionnenergia.com/leituras/mercado-livre/jornada) on bills, offer comparison and customer service (in Portuguese). |
 
-At **GV Energy and ENGIE Soluções** from 2014 to 2025, I managed energy for large customers, set up a data management team and developed products and commercial proposals. I worked with multisite portfolios across retail, industry, telecommunications, water utilities and infrastructure.
+[**Explore all ten cases**](https://github.com/engineer-insight/energy-decision-support/blob/main/README.md) · [Academic foundations](https://github.com/engineer-insight/energy-decision-support/blob/main/academic-foundations.md) · [Sources](https://github.com/engineer-insight/energy-decision-support/blob/main/sources.md)
 
-Since 2025, I have worked independently through AXIONN on market studies, investment feasibility and the implications of regulatory changes for energy businesses and their customers.
+## Professional experience
+
+I have worked as an electrical engineer and energy consultant since 2014. At GV Energy and ENGIE Soluções, I worked on energy management for large consumers, market intelligence and service development. Since 2025, I have worked independently through AXIONN.
 
 ## Selected publications
 
