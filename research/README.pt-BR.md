@@ -2,9 +2,7 @@
 
 [English](./README.md) · [Perfil profissional](../README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
-Este índice reúne minhas linhas de pesquisa em engenharia elétrica, economia da energia e inteligência de mercado. O acervo reúne estudos publicados, documentação técnica e referências às fontes utilizadas.
-
-As linhas de pesquisa estão vinculadas à minha trajetória de consultoria e gestão de energia desde 2014, incluindo mais de uma década na GV Energy / ENGIE Soluções e atuação independente pela AXIONN desde 2025. O objetivo é investigar questões que também surgem na avaliação de contratos, custos, riscos, produtos e oportunidades de negócio no setor elétrico. [Trajetória profissional](../README.pt-BR.md#trajetória-profissional-e-entregas).
+**Felipe Figueiró** · Investigo como a escolha da tarifa, o horário de consumo e as condições de operação do sistema afetam a conta do consumidor e o valor da flexibilidade. [Projetos e aplicações](https://github.com/engineer-insight/energy-decision-support/blob/main/README.pt-BR.md) · [Consultas públicas](../regulatory/README.pt-BR.md)
 
 ![Linhas de pesquisa aplicada em energia](./overview-pt.svg)
 
@@ -15,6 +13,8 @@ As linhas de pesquisa estão vinculadas à minha trajetória de consultoria e ge
 Pesquisa desenvolvida desde 2018, reunindo o TCC da PUCRS (2020), a contribuição à CP 46/2025 da ANEEL e duas notas técnicas independentes de 2026. Os estudos comparam o efeito de tarifas e alterações no horário do consumo sobre a conta e as máximas da rede.
 
 [Textos completos](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Metodologia](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md) · [Registro regulatório](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md)
+
+[Armazenamento e sensibilidade do VPL ao investimento inicial](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.pt-BR.md)
 
 ## 02 | Operação e flexibilidade do SIN
 
@@ -34,11 +34,11 @@ Abertura do mercado livre, competição varejista e indicadores aplicados à an�
 
 | Pergunta de pesquisa | Aplicação pública |
 | :--- | :--- |
-| Como evolui a competição quando cargas e volume de energia crescem em ritmos diferentes? | [IPC-Varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/README.pt-BR.md) · [Painel de março de 2026](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-03_IPC_Varejista_Felipe_Figueiro.pdf) e [aplicações em negócios e regulação](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/retail-intelligence.pt-BR.md). · [Migração via API e viabilidade](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-06-api.pt-BR.md) · [MegaWhat, 2025](https://megawhat.uol.com.br/mercado-livre/varejo-de-energia-no-mercado-livre-desacelera-mas-segue-em-crescimento/) |
+| O que muda quando as cargas crescem mais que a energia? | [IPC-Varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/README.pt-BR.md) · [Migração via API e custo de atendimento](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-06-api.pt-BR.md) |
 | Como o horário da exposição altera o custo de uma carteira varejista? | [Inteligência do Setor Elétrico](https://github.com/engineer-insight/brazil-electricity-market/blob/main/newsletter/README.pt-BR.md) · Análise de preços horários e cenários de contratação. |
 | Que informações permitem ao consumidor comparar propostas? | [A Jornada do Mercado Livre de Energia](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/electricity-market-learning.pt-BR.md) · Regulação, economia do varejo e decisões de consumo em um [percurso interativo](https://axionnenergia.com/leituras/mercado-livre/jornada). |
 
-[Estudos na AXIONN](https://axionnenergia.com/intelligence) · [Artigo sobre abertura de mercado](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html)
+[Artigo sobre abertura de mercado](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html)
 
 ## Perspectiva integrada
 
