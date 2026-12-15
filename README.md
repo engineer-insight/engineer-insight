@@ -34,6 +34,8 @@ Technical Note II examines bills and network peaks using **499 representative co
 
 Analysis using Brazil's national system operator (ONS) data reported by Valor Econômico in May 2026: **8.17 TWh** of restricted generation in January–April 2026, with indicative valuation of **BRL 1.34 billion** using the short-term settlement price (PLD), distinct from realized losses. Research on residual load, ramps, Type III plants (not centrally dispatched) and networks informs generation-risk and flexibility assessments, including storage.
 
+[**Curtailment and revenue exposure**](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/curtailment-and-distribution.md) · At AXIONN, I assess how much revenue a plant operator could protect through changes to operations or contract terms. [September 2026 study](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/README.md).
+
 [**Research, findings and public references**](https://github.com/engineer-insight/brazil-power-system-flexibility) · [Academic research scope](./research/sin-operational-regimes/README.md)
 
 ### 03 | [Electricity markets and retail competition](https://github.com/engineer-insight/brazil-electricity-market)
