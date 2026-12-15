@@ -1,44 +1,58 @@
-![Felipe Figueiró · Engenheiro eletricista](./perfil-pt.svg)
+![Felipe Figueiró | Engenheiro eletricista e consultor em energia | Setor elétrico desde 2014](./perfil-pt.svg)
 
-**Português** · [English](./README.md) · [Projetos](https://github.com/engineer-insight/energy-decision-support/blob/main/README.pt-BR.md) · [Pesquisa](./research/README.pt-BR.md) · [Regulação](./regulatory/README.pt-BR.md) · [Lattes](https://lattes.cnpq.br/5377588541788563) · [ORCID](https://orcid.org/0009-0004-5838-2555)
+**Felipe Figueiró.** Acervo público de pesquisa aplicada, estudos técnico-econômicos e contribuições regulatórias ao setor elétrico brasileiro.
 
-Atuo no setor elétrico desde 2014. Trabalho com consumidores e empresas de energia para avaliar contratos, desenvolver serviços e decidir quando vale investir em tecnologia. Minhas pesquisas ligam o comportamento das cargas à operação do sistema e às regras do mercado.
-
-## Projetos selecionados
-
-**[SMART / SIGEnergy](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.pt-BR.md)** · Gestão de energia na GV Energy e na ENGIE  
-Desenvolvi o protótipo em Excel e trabalhei com as equipes de tecnologia e operação para incorporar balanços de energia, medição e contratos ao sistema corporativo. Sou coautor do programa registrado no INPI sob o nº BR 51 2017 000285-1.
-
-**[IPC-Varejista](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/retail-intelligence.pt-BR.md)** · Inteligência de mercado  
-Criei o índice para comparar comercializadoras pela evolução das carteiras. No [estudo de junho de 2026](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-06-api.pt-BR.md), consolidei 47.847 cargas e investiguei como o consumo por carga afeta o custo de atendimento por MWh.
-
-**[Armazenamento e viabilidade econômica](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.pt-BR.md)** · Consultoria e pesquisa  
-Conduzi um estudo contratado sobre a entrada de um fornecedor internacional no mercado brasileiro de baterias. Em pesquisa independente, testei como o investimento inicial altera o retorno da arbitragem tarifária em 12 perfis comerciais.
-
-**[A Jornada do Mercado Livre de Energia](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/electricity-market-learning.pt-BR.md)** · Educação do consumidor  
-Transformei dúvidas sobre faturas, ofertas e atendimento em [12 situações interativas](https://axionnenergia.com/leituras/mercado-livre/jornada) para famílias e pequenos negócios.
-
-[**Ver os dez casos de engenharia, produtos e negócios**](https://github.com/engineer-insight/energy-decision-support/blob/main/README.pt-BR.md)
+**Português** · [English](./README.md) · [Pesquisas](./research/README.pt-BR.md) · [Participação regulatória](./regulatory/README.pt-BR.md) · [Métodos e soluções](https://github.com/engineer-insight/energy-decision-support/blob/main/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 ## Pesquisa aplicada | Linhas de investigação
 
-| Tema | Resultado ou aplicação |
-| :--- | :--- |
-| [Tarifas e baixa tensão](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) | Comparei 499 perfis de consumo em 12 concessões e 99 redes-tipo. A simulação mostra por que o horário de reposição da carga importa para a rede. [Notas técnicas](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) |
-| [Operação e flexibilidade](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md) | Analisei 8,17 TWh de cortes de geração de janeiro a abril de 2026, em levantamento repercutido pelo *Valor Econômico*. [Como rever uma projeção de entrega](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/README.pt-BR.md) |
-| [Mercado livre e varejo](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md) | Na [newsletter Inteligência do Setor Elétrico](https://github.com/engineer-insight/brazil-electricity-market/blob/main/newsletter/README.pt-BR.md), acompanho o risco de preço por horário. A análise do PLD começou em 2021 e se tornou newsletter em 2025. |
+![Pesquisa aplicada integrada: tarifas e baixa tensão, sistemas elétricos e flexibilidade, mercado livre e varejista, conectados pela pesquisa aplicada e regulação.](./research/overview-pt.svg)
+
+Investigo como o horário do consumo afeta a conta de energia, em que condições a flexibilidade beneficia a rede e como essas diferenças aparecem nos contratos e nas ofertas ao consumidor.
+
+### 01 | [Tarifas e baixa tensão](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md)
+
+Desde **2018**, estudo como a curva de carga influencia a escolha tarifária. Essa linha reúne o [TCC de Engenharia Elétrica da PUCRS](https://hdl.handle.net/10923/27902), de 2020, a [contribuição à CP 46/2025 da ANEEL](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.pt-BR.md) e duas notas técnicas independentes de 2026.
+
+Na [Nota Técnica II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf), analisei **499 perfis de consumo em 12 concessões e 99 redes-tipo**. Sem mudança de horário, a Tarifa Branca apresentou custo anual de TE + TUSD igual ou inferior ao da Convencional em **291 perfis (58,3%)**. Ao simular o deslocamento de 15% da energia da ponta dos dias úteis para fora da ponta, esse total passou a **387 (77,6%)**.
+
+A comparação exclui micro e minigeração distribuída, tributos, bandeiras e iluminação pública. Os percentuais indicam a parcela dos perfis estudados que atende ao critério de custo. A análise de rede examina também em que horário e por quanto tempo a carga retorna.
+
+[**Abrir pesquisa e resultados**](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) · [Ler os PDFs](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Metodologia](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md) · [Registro regulatório](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md)
+
+### 02 | [Operação e flexibilidade do sistema elétrico](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md)
+
+Com dados do ONS, estimei **8,17 TWh** de geração eólica e solar restringida entre janeiro e abril de 2026. O levantamento teve repercussão no *Valor Econômico*. Para avaliar a exposição financeira de uma usina, é preciso conhecer os horários dos cortes, o submercado e as condições de contratação.
+
+O [boletim de setembro de 2026](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/2026-09_Curtailment_Felipe_Figueiro.pdf) mostra por que a abertura por fonte importa. Os cortes caíram **9,0%** no conjunto eólico e solar em relação a agosto. Na solar, subiram de **1,60 para 1,65 TWh**.
+
+[**Pesquisa, resultados e referências públicas**](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md) · [Escopo da pesquisa acadêmica](./research/sin-operational-regimes/README.pt-BR.md) · [Análise por fonte](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/README.pt-BR.md)
+
+### 03 | [Mercado livre e comercialização varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md)
+
+O [**IPC-Varejista**](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/README.pt-BR.md) acompanha a evolução das carteiras com dados da CCEE. O [painel de março de 2026](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-03_IPC_Varejista_Felipe_Figueiro.pdf) reúne **120 comercializadoras e 38.963 cargas**. Em relação a fevereiro, o número de cargas cresceu 0,04% e o consumo médio agregado, 12,28%.
+
+Na [análise de junho](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-06-api.pt-BR.md), comparei as cargas registradas via API com as da base convencional. Das **47.847 cargas** do recorte consolidado, 9.008 foram identificadas via API. Esse grupo respondeu por 18,83% das cargas e 13,83% da energia. O consumo por carga ajuda a dimensionar o esforço de atendimento para um mesmo volume de energia.
+
+[**Inteligência do Setor Elétrico**](https://github.com/engineer-insight/brazil-electricity-market/blob/main/newsletter/README.pt-BR.md) · Iniciei a análise semanal do PLD em 2021 e passei a publicá-la como newsletter em 2025. [Edição sobre a exposição do varejo às 20h](https://www.linkedin.com/pulse/outubro-fecha-com-pld-menor-novembro-tem-alta-das-17h-felipe-figueir%C3%B3-qpfjf).
 
 ## Participação regulatória
 
-Apresentei contribuições individuais à ANEEL e ao Ministério de Minas e Energia sobre tarifas, medição inteligente, recursos distribuídos, encargos e planejamento da expansão. Na CP 46/2025, a área técnica da ANEEL citou minha contribuição nos itens 127, 146 e 203 da Nota Técnica Conjunta nº 14/2026. O relatório de análise da consulta registra cinco itens aceitos e cinco parcialmente aceitos em meu nome.
+Na CP 46/2025, a ANEEL citou minha contribuição nos itens 127, 146 e 203 da Nota Técnica Conjunta nº 14/2026. O [relatório de análise](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md) classifica cinco registros como aceitos e cinco como parcialmente aceitos. O [acervo regulatório](./regulatory/README.pt-BR.md) reúne as propostas, os documentos de avaliação disponíveis e as demais contribuições à ANEEL e ao Ministério de Minas e Energia.
 
-[Ver propostas e avaliações documentadas](./regulatory/README.pt-BR.md)
+## Métodos, soluções e inovação aplicada
 
-## Trajetória profissional e entregas
+| Trabalho | Registro ou aplicação |
+| :--- | :--- |
+| [SMART / SIGEnergy](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.pt-BR.md) | Participei do desenvolvimento em equipe. O [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) registra minha coautoria do software SIG ENERGY / SMART DATA, INPI BR 51 2017 000285-1. |
+| [Armazenamento de energia](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.pt-BR.md) | Simulação de viabilidade em 12 perfis comerciais. A página 12 da Nota Técnica II apresenta a sensibilidade do valor presente líquido ao custo da bateria. |
+| [A Jornada do Mercado Livre de Energia](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/electricity-market-learning.pt-BR.md) | [12 situações interativas](https://axionnenergia.com/leituras/mercado-livre/jornada) sobre faturas, comparação de ofertas e atendimento ao consumidor. |
 
-Na **GV Energy e na ENGIE Soluções**, entre 2014 e 2025, atuei na gestão de energia de grandes consumidores, na estruturação da área de gestão de dados e no desenvolvimento de produtos e propostas comerciais. Atendi carteiras com múltiplas unidades no varejo, indústria, telecomunicações, saneamento e infraestrutura.
+[**Consultar os dez casos**](https://github.com/engineer-insight/energy-decision-support/blob/main/README.pt-BR.md) · [Fundamentos acadêmicos](https://github.com/engineer-insight/energy-decision-support/blob/main/academic-foundations.pt-BR.md) · [Fontes](https://github.com/engineer-insight/energy-decision-support/blob/main/sources.md)
 
-Desde 2025, atuo como consultor independente pela AXIONN. Desenvolvo estudos de mercado, avalio a viabilidade de investimentos e investigo como mudanças regulatórias afetam empresas e consumidores.
+## Trajetória profissional
+
+Engenheiro eletricista e consultor em energia desde 2014. Na GV Energy e na ENGIE Soluções, trabalhei com gestão de energia de grandes consumidores, inteligência de mercado e desenvolvimento de serviços. Desde 2025, atuo como consultor independente pela AXIONN.
 
 ## Publicações selecionadas
 
@@ -50,7 +64,7 @@ Desde 2025, atuo como consultor independente pela AXIONN. Desenvolvo estudos de 
 
 Engenharia Elétrica pela **PUCRS**, dois MBAs em liderança, inovação, gestão e inteligência competitiva. Minha atividade acadêmica inclui otimização tarifária (2020), gamificação e resposta da demanda (2022), algoritmos genéticos e IA generativa na inteligência comercial (2025), coorientação de TCC na UTFPR, palestras convidadas e participação como aluno externo do PPGEPS no segundo semestre de 2026.
 
-[Índice de pesquisas](./research/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [Publicações na AXIONN](https://axionnenergia.com/intelligence)
+[Índice de pesquisas](./research/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563)
 
 ---
 
