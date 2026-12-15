@@ -40,6 +40,9 @@ Análise de curtailment com dados do ONS repercutida pelo Valor Econômico em ma
 
 Estudo de 2026 nas concessões da RGE e CEEE: mais de **4,6 milhões de unidades consumidoras** (cerca de 400 mil no B3), não contagens de elegíveis ou migrados. A análise relaciona escala e perfis de consumo à adequação das ofertas. O **IPC-Varejista** compara desempenho e posicionamento dos varejistas com informações da CCEE.
 
+- [**A Jornada do Mercado Livre de Energia**](https://axionnenergia.com/leituras/mercado-livre) · Da abertura do mercado à escolha do fornecedor, com [12 situações interativas](https://axionnenergia.com/leituras/mercado-livre/jornada) para famílias e pequenos negócios.
+- [**Inteligência do Setor Elétrico**](https://github.com/engineer-insight/brazil-electricity-market/blob/main/newsletter/README.pt-BR.md) · Iniciei a análise semanal do PLD em 2021 e passei a publicá-la como newsletter em 2025. [Edição sobre a exposição do varejo às 20h](https://www.linkedin.com/pulse/outubro-fecha-com-pld-menor-novembro-tem-alta-das-17h-felipe-figueir%C3%B3-qpfjf).
+
 [**Abrir pesquisas e referências públicas**](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md) · [Estudos na AXIONN](https://axionnenergia.com/intelligence) · [Mercado livre na baixa tensão](https://axionnenergia.com/modelos/mercado-livre-bt)
 
 ## Métodos, soluções e inovação aplicada
@@ -55,7 +58,7 @@ Os métodos e soluções apoiam as três linhas de pesquisa e suas aplicações 
 
 O portfólio distingue implantação corporativa, consultoria contratada, desenvolvimento independente e pesquisa acadêmica.
 
-[**Consultar os nove casos**](https://github.com/engineer-insight/energy-decision-support/blob/main/README.pt-BR.md) · [Fundamentos científicos](https://github.com/engineer-insight/energy-decision-support/blob/main/academic-foundations.pt-BR.md) · [Fontes](https://github.com/engineer-insight/energy-decision-support/blob/main/sources.md)
+[**Consultar os dez casos**](https://github.com/engineer-insight/energy-decision-support/blob/main/README.pt-BR.md) · [Fundamentos científicos](https://github.com/engineer-insight/energy-decision-support/blob/main/academic-foundations.pt-BR.md) · [Fontes](https://github.com/engineer-insight/energy-decision-support/blob/main/sources.md)
 
 ## Publicações selecionadas
 
