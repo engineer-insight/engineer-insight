@@ -1,66 +1,44 @@
-![Felipe Figueiró | Electrical engineer and energy consultant | Electricity sector since 2014](./perfil-en.svg)
-**Felipe Figueiró.** Public research archive of applied studies, techno-economic analyses and regulatory contributions to Brazil's electricity sector.
+![Felipe Figueiró · Electrical engineer](./perfil-en.svg)
 
-[Português](./README.pt-BR.md) · **English** · [Research](./research/README.md) · [Regulatory participation](./regulatory/README.md) · [Methods and solutions](https://github.com/engineer-insight/energy-decision-support) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre) · [ORCID](https://orcid.org/0009-0004-5838-2555)
+[**Português (Brasil)**](./README.pt-BR.md) · English · [Projects](https://github.com/engineer-insight/energy-decision-support/blob/main/README.md) · [Research](./research/README.md) · [Regulation](./regulatory/README.md) · [Lattes](https://lattes.cnpq.br/5377588541788563) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
-Electrical engineer and energy consultant since June 2014, integrating energy management, markets, commercial strategy, regulation and techno-economic analysis.
+I have worked in Brazil’s electricity sector since 2014. I help energy users and suppliers evaluate contracts, design services and decide when to invest in technology. My research connects electricity demand with power-system operations and market rules.
 
-## Professional experience and delivery
+## Selected projects
 
-| Period | Professional practice |
-| :--- | :--- |
-| **2014–2025** | **GV Energy / ENGIE Soluções**: Energy management, product development, consulting and market intelligence; senior energy specialist in commercial strategy and business development. |
-| **Since 2025** | **AXIONN (independent energy consulting)**: Market intelligence, techno-economic studies, regulation and business opportunities. |
+**[SMART / SIGEnergy](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.md)** · Energy management at GV Energy and ENGIE  
+I built the Excel prototype and worked with technology and operations teams to integrate energy balances, metering and contracts into a corporate system. I am a co-author of the software registered with Brazil’s INPI under BR 51 2017 000285-1.
 
-I advised large consumers and multisite portfolios in retail, industry, telecommunications, sanitation and infrastructure. At GV Energy / ENGIE Soluções, I helped integrate spreadsheet models into SMART/SIGEnergy corporate processes and co-authored the software registered with INPI under **BR 51 2017 000285-1**. At AXIONN, I delivered a [contracted BESS market-entry study](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.md) to a consultancy advising an international supplier.
+**[IPC-Varejista](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/retail-intelligence.md)** · Market intelligence  
+I created the index to compare electricity retailers as their portfolios evolve. My [June 2026 study](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-06-api.md) covered 47,847 load units and examined how consumption per unit affects servicing costs per MWh.
+
+**[Battery storage and financial feasibility](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.md)** · Consulting and research  
+I conducted a commissioned market-entry study for a consultancy advising an international battery supplier on entering the Brazilian market. In separate research, I tested how upfront investment affected tariff arbitrage returns across 12 commercial load profiles.
+
+**[A Jornada do Mercado Livre de Energia](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/electricity-market-learning.md)** · Consumer education  
+I turned questions about bills, offers and service into [12 interactive scenarios in Portuguese](https://axionnenergia.com/leituras/mercado-livre/jornada) for households and small businesses.
+
+[**Explore all ten engineering, product and business cases**](https://github.com/engineer-insight/energy-decision-support/blob/main/README.md)
 
 ## Applied research | Research areas
 
-![Integrated applied research: tariffs and low voltage, power systems and flexibility, electricity and retail markets, connected through applied research and regulation.](./research/overview-en.svg)
+| Topic | Finding or application |
+| :--- | :--- |
+| [Tariffs and low-voltage consumers](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.md) | I compared 499 load profiles in 12 distribution areas and 99 representative networks. The simulations show why the timing of demand recovery matters to the grid. [Technical notes](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) |
+| [Power-system operation and flexibility](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.md) | My analysis of 8.17 TWh of renewable curtailment from January to April 2026 was covered by *Valor Econômico*. [Implications for delivery forecasts](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/README.md) |
+| [Electricity markets and retail competition](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.md) | In [Inteligência do Setor Elétrico](https://github.com/engineer-insight/brazil-electricity-market/blob/main/newsletter/README.md), I examine hourly price exposure. I began tracking settlement prices in 2021 and launched the newsletter in 2025. |
 
-Tariff signals shape consumption, system and network conditions determine flexibility value, and market design influences its commercial application. The three areas connect costs, risks and business opportunities.
+## Regulatory participation
 
-### 01 | [Tariffs and low-voltage consumers](https://github.com/engineer-insight/brazil-time-of-use-tariffs)
+I submitted individual contributions to Brazil’s electricity regulator ANEEL and the Ministry of Mines and Energy on tariff design, smart metering, distributed resources, capacity charges and expansion planning. In Consultation 46/2025, ANEEL cited my submission in paragraphs 127, 146 and 203 of Joint Technical Note 14/2026. The assessment report lists five of my items as accepted and five as partially accepted.
 
-This research began in **2018**, leading to a [2020 Electrical Engineering final project published by PUCRS](https://hdl.handle.net/10923/27902), a [submission to ANEEL Public Consultation 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/consultation-cp46-2025.md) and two independent technical notes in 2026. ANEEL cited the contribution in **items 127, 146 and 203** of Joint Technical Note 14/2026. The contribution assessment report (RAC, IDs 546–555) classifies five records as accepted and five as partially accepted; individualized communication appears in the vote supporting ANEEL's approval of **Tarifa Hora Certa** on 11 December 2026.
+[Proposals and documented assessments](./regulatory/README.md)
 
-Technical Note II examines bills and network peaks using **499 representative consumer profiles in 12 concessions** and **99 representative distribution-network curves**.
+## Professional experience and delivery
 
-**58.3% → 77.6%** of the 499 profiles had energy and distribution tariff charges (TE + TUSD) at or below the Conventional tariff, with no timing change and with a simulated shift of 15% of weekday peak-period energy, respectively (no distributed generation; before taxes, tariff flags and public-lighting charges). These pre-decision time-of-use (White Tariff) simulations show why load profiles matter for tariff suitability, and timing and concentration for network benefits.
+At **GV Energy and ENGIE Soluções** from 2014 to 2025, I managed energy for large customers, set up a data management team and developed products and commercial proposals. I worked with multisite portfolios across retail, industry, telecommunications, water utilities and infrastructure.
 
-[**Research and findings**](https://github.com/engineer-insight/brazil-time-of-use-tariffs) · [Full-text publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) · [Regulatory record](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md)
-
-### 02 | [Power-system operation and flexibility](https://github.com/engineer-insight/brazil-power-system-flexibility)
-
-Analysis using Brazil's national system operator (ONS) data reported by Valor Econômico in May 2026: **8.17 TWh** of restricted generation in January–April 2026, with indicative valuation of **BRL 1.34 billion** using the short-term settlement price (PLD), distinct from realized losses. Research on residual load, ramps, Type III plants (not centrally dispatched) and networks informs generation-risk and flexibility assessments, including storage.
-
-[**Curtailment and revenue exposure**](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/curtailment-and-distribution.md) · At AXIONN, I assess how much revenue a plant operator could protect through changes to operations or contract terms. [September 2026 study](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/README.md).
-
-[**Research, findings and public references**](https://github.com/engineer-insight/brazil-power-system-flexibility) · [Academic research scope](./research/sin-operational-regimes/README.md)
-
-### 03 | [Electricity markets and retail competition](https://github.com/engineer-insight/brazil-electricity-market)
-
-A 2026 study of two Rio Grande do Sul utility concession areas (RGE and CEEE) examined over **4.6 million consumer units** (about 400,000 in the B3 tariff subgroup), a study population distinct from eligible or migrated accounts. It connects market scale and demand profiles to offer design. [**IPC-Varejista**](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/README.md) combines commercial and energy scale, growth, portfolio density and competitive positioning using CCEE data. The [March 2026 dashboard](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-03_IPC_Varejista_Felipe_Figueiro.pdf) covers 120 suppliers and 38,963 load units. The [June 2026 analysis](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/2026-06-api.md) incorporates API-based migration, covering 47,847 load units and examining the operational implications of portfolio energy density.
-
-- [**A Jornada do Mercado Livre de Energia**](https://axionnenergia.com/leituras/mercado-livre) · A guide to market opening and supplier choice, with [12 interactive scenarios](https://axionnenergia.com/leituras/mercado-livre/jornada) for households and small businesses (in Portuguese).
-- [**Inteligência do Setor Elétrico**](https://github.com/engineer-insight/brazil-electricity-market/blob/main/newsletter/README.md) · I started tracking Brazil’s electricity settlement price weekly in 2021 and launched the newsletter in 2025. [Issue on retail exposure at 8 p.m. (in Portuguese)](https://www.linkedin.com/pulse/outubro-fecha-com-pld-menor-novembro-tem-alta-das-17h-felipe-figueir%C3%B3-qpfjf).
-
-[**Research and public references**](https://github.com/engineer-insight/brazil-electricity-market) · [AXIONN research](https://axionnenergia.com/intelligence) · [Brazilian retail market](https://axionnenergia.com/modelos/mercado-livre-bt)
-
-## Methods, solutions and applied innovation
-
-Methods and solutions support all three research areas and their business applications.
-
-| Application area | Documented cases | Practical contribution |
-| :--- | :--- | :--- |
-| **Energy engineering and management** | [Energy modeling and optimization](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/energy-optimization.md) · [SMART/SIGEnergy](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.md) | Multi-contract balances, seasonalization, hourly profiling, demand and tariff optimization; evolution from spreadsheet models to corporate energy management and client services. |
-| **Forecasting and operational intelligence** | [Demand forecasting](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/forecasting.md) · [PLD and tariff flags](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/pld-and-tariff-flags.md) · [Curtailment, Type III and networks](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/curtailment-and-distribution.md) | Energy planning, price and cost risks, assessment of generation restrictions and distribution coordination. |
-| **Commercial intelligence and new business** | [Commercial intelligence](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/commercial-intelligence.md) · [IPC-Varejista](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/retail-intelligence.md) · [Techno-economic modeling](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.md) | Strategy, competitive analysis, market sizing, opportunity assessment and storage consulting. |
-| **Analytical infrastructure** | [Vetor and sector intelligence](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/sector-intelligence.md) | Integration and organization of sector data to expand research, modeling and scenario assessment across the different areas. |
-
-The portfolio distinguishes corporate implementation, contracted consulting, independent development and academic research.
-
-[**Explore all ten cases**](https://github.com/engineer-insight/energy-decision-support) · [Scientific foundations](https://github.com/engineer-insight/energy-decision-support/blob/main/academic-foundations.md) · [Sources](https://github.com/engineer-insight/energy-decision-support/blob/main/sources.md)
+Since 2025, I have worked independently through AXIONN on market studies, investment feasibility and the implications of regulatory changes for energy businesses and their customers.
 
 ## Selected publications
 
@@ -72,7 +50,7 @@ The portfolio distinguishes corporate implementation, contracted consulting, ind
 
 Electrical Engineering at **PUCRS**, two MBAs in leadership, innovation, management and competitive intelligence. My academic work includes tariff optimization (2020), gamification and demand response (2022), genetic algorithms and generative AI in commercial intelligence (2025), undergraduate project co-supervision at UTFPR, invited lectures and participation as an external PPGEPS student in the second semester of 2026.
 
-[Research index](./research/README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN publications](https://axionnenergia.com/intelligence)
+[Research index](./research/README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563)
 
 ---
 
