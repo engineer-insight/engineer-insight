@@ -30,6 +30,11 @@ Studies of demand patterns, renewable integration and operational and economic c
 
 Electricity-market liberalization, retail competition and indicators applied to market analysis, including IPC-Varejista.
 
+| Research question | Public application |
+| :--- | :--- |
+| How does the timing of an uncovered position affect a retailer’s costs? | [Inteligência do Setor Elétrico](https://github.com/engineer-insight/brazil-electricity-market/blob/main/newsletter/README.md) · Hourly price analysis and procurement scenarios. |
+| What information helps customers compare offers? | [A Jornada do Mercado Livre de Energia](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/electricity-market-learning.md) · Regulation, retail economics and consumer decisions in an [interactive guide in Portuguese](https://axionnenergia.com/leituras/mercado-livre/jornada). |
+
 [AXIONN studies](https://axionnenergia.com/intelligence) · [Article on market liberalization](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html)
 
 ## Integrated perspective

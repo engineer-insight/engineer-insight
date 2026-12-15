@@ -40,6 +40,9 @@ Analysis using Brazil's national system operator (ONS) data reported by Valor Ec
 
 A 2026 study of two Rio Grande do Sul utility concession areas (RGE and CEEE) examined over **4.6 million consumer units** (about 400,000 in the B3 tariff subgroup), a study population distinct from eligible or migrated accounts. It connects market scale and demand profiles to offer design. **IPC-Varejista** compares retail suppliers' performance and positioning using data from Brazil's electricity trading chamber (CCEE).
 
+- [**A Jornada do Mercado Livre de Energia**](https://axionnenergia.com/leituras/mercado-livre) · A guide to market opening and supplier choice, with [12 interactive scenarios](https://axionnenergia.com/leituras/mercado-livre/jornada) for households and small businesses (in Portuguese).
+- [**Inteligência do Setor Elétrico**](https://github.com/engineer-insight/brazil-electricity-market/blob/main/newsletter/README.md) · I started tracking Brazil’s electricity settlement price weekly in 2021 and launched the newsletter in 2025. [Issue on retail exposure at 8 p.m. (in Portuguese)](https://www.linkedin.com/pulse/outubro-fecha-com-pld-menor-novembro-tem-alta-das-17h-felipe-figueir%C3%B3-qpfjf).
+
 [**Research and public references**](https://github.com/engineer-insight/brazil-electricity-market) · [AXIONN research](https://axionnenergia.com/intelligence) · [Brazilian retail market](https://axionnenergia.com/modelos/mercado-livre-bt)
 
 ## Methods, solutions and applied innovation
@@ -55,7 +58,7 @@ Methods and solutions support all three research areas and their business applic
 
 The portfolio distinguishes corporate implementation, contracted consulting, independent development and academic research.
 
-[**Explore the nine cases**](https://github.com/engineer-insight/energy-decision-support) · [Scientific foundations](https://github.com/engineer-insight/energy-decision-support/blob/main/academic-foundations.md) · [Sources](https://github.com/engineer-insight/energy-decision-support/blob/main/sources.md)
+[**Explore all ten cases**](https://github.com/engineer-insight/energy-decision-support) · [Scientific foundations](https://github.com/engineer-insight/energy-decision-support/blob/main/academic-foundations.md) · [Sources](https://github.com/engineer-insight/energy-decision-support/blob/main/sources.md)
 
 ## Selected publications
 

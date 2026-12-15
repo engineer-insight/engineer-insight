@@ -30,6 +30,11 @@ Estudos sobre a evolução da carga, integração das fontes renováveis e condi
 
 Abertura do mercado livre, competição varejista e indicadores aplicados à análise de mercado, incluindo o IPC-Varejista.
 
+| Pergunta de pesquisa | Aplicação pública |
+| :--- | :--- |
+| Como o horário da exposição altera o custo de uma carteira varejista? | [Inteligência do Setor Elétrico](https://github.com/engineer-insight/brazil-electricity-market/blob/main/newsletter/README.pt-BR.md) · Análise de preços horários e cenários de contratação. |
+| Que informações permitem ao consumidor comparar propostas? | [A Jornada do Mercado Livre de Energia](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/electricity-market-learning.pt-BR.md) · Regulação, economia do varejo e decisões de consumo em um [percurso interativo](https://axionnenergia.com/leituras/mercado-livre/jornada). |
+
 [Estudos na AXIONN](https://axionnenergia.com/intelligence) · [Artigo sobre abertura de mercado](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html)
 
 ## Perspectiva integrada
