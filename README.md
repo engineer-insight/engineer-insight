@@ -1,6 +1,6 @@
 ![Felipe Figueiró | Electrical engineer and energy consultant | Electricity sector since 2014](./perfil-en.svg)
 
-**Felipe Figueiró.** Public research archive of applied studies, techno-economic analyses and regulatory contributions to Brazil's electricity sector.
+**Felipe Figueiró** · Applied research, energy markets and electricity regulation in Brazil.
 
 [**Português (Brasil)**](./README.pt-BR.md) · **English** · [Research](./research/README.md) · [Regulatory participation](./regulatory/README.md) · [Methods and solutions](https://github.com/engineer-insight/energy-decision-support) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
@@ -26,7 +26,7 @@ Using data from Brazil’s power system operator (ONS), I estimated **8.17 TWh**
 
 The [September 2026 brief](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/2026-09_Curtailment_Felipe_Figueiro.pdf) illustrates why the generation mix matters. Combined wind and solar curtailment fell **9.0%** from August, while solar curtailment rose from **1.60 to 1.65 TWh**.
 
-[**Research, findings and public references**](https://github.com/engineer-insight/brazil-power-system-flexibility) · [Academic research scope](./research/sin-operational-regimes/README.md) · [Breakdown by source](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/README.md)
+[**Research, findings and public references**](https://github.com/engineer-insight/brazil-power-system-flexibility) · [Residual load and flexibility](./research/sin-operational-regimes/README.md) · [Breakdown by source](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/README.md)
 
 ### 03 | [Electricity markets and retail competition](https://github.com/engineer-insight/brazil-electricity-market)
 
@@ -44,7 +44,7 @@ In Consultation 46/2025, ANEEL cited my submission in paragraphs 127, 146 and 20
 
 | Work | Record or application |
 | :--- | :--- |
-| [SMART / SIGEnergy](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.md) | I contributed to the team developing the system. My [Lattes CV](https://lattes.cnpq.br/5377588541788563) records my co-authorship of SIG ENERGY / SMART DATA, INPI BR 51 2017 000285-1. |
+| [SMART / SIGEnergy](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.md) | I worked with the team that integrated energy balances into contract and consumption management. Co-author of SIG ENERGY / SMART DATA, INPI registration BR 51 2017 000285-1. |
 | [Battery storage](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.md) | Feasibility simulations for 12 commercial profiles. Page 12 of Technical Note II shows how net present value responds to changes in battery cost. |
 | [A Jornada do Mercado Livre de Energia](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/electricity-market-learning.md) | [12 interactive scenarios](https://axionnenergia.com/leituras/mercado-livre/jornada) on bills, offer comparison and customer service (in Portuguese). |
 
@@ -62,7 +62,7 @@ I have worked as an electrical engineer and energy consultant since 2014. At GV 
 
 ## Education and academic activity
 
-Electrical Engineering at **PUCRS**, two MBAs in leadership, innovation, management and competitive intelligence. My academic work includes tariff optimization (2020), gamification and demand response (2022), genetic algorithms and generative AI in commercial intelligence (2025), undergraduate project co-supervision at UTFPR, invited lectures and participation as an external PPGEPS student in the second semester of 2026.
+I hold an electrical engineering degree from **PUCRS** and MBAs in leadership and innovation and in competitive intelligence and marketing. My academic projects cover tariff optimization (2020), [industrial energy management and gamification](https://github.com/engineer-insight/energy-decision-support/blob/main/research/2022-gamificacao-gestao-energia/Felipe_Figueiro_Gamificacao_e_Gestao_de_Energia_Sintese.pdf) (2022) and market intelligence in the electricity sector (2025). I also co-supervised an undergraduate project at UTFPR and gave guest lectures.
 
 [Research index](./research/README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563)
 

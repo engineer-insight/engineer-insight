@@ -22,9 +22,11 @@ Research conducted since 2018, including my 2020 PUCRS final project, a submissi
 
 Studies of demand patterns, renewable integration and operational and economic conditions in the Brazilian interconnected system, using public ONS and CCEE information. Technical Note I includes an analysis of residual load.
 
+At the customer level, my [2022 MBA project at PUCRS](https://github.com/engineer-insight/energy-decision-support/blob/main/research/2022-gamificacao-gestao-energia/Felipe_Figueiro_Gamificacao_e_Gestao_de_Energia_Sintese.pdf) explored gamification in energy management and simulated reductions in peak consumption at ten industrial sites.
+
 **[Curtailment by source and portfolio exposure](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/README.md)** · In September 2026, combined monthly wind and solar curtailment fell 9.0% while solar curtailment rose from 1.60 to 1.65 TWh. The study examines what this divergence means for delivery forecasts. [Original brief](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/2026-09_Curtailment_Felipe_Figueiro.pdf) · [Plant and portfolio assessment](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/curtailment-and-distribution.md).
 
-[Repository and public references](https://github.com/engineer-insight/brazil-power-system-flexibility) · [Academic research scope](./sin-operational-regimes/README.md) · [Reference in Technical Note I](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)
+[Repository and public references](https://github.com/engineer-insight/brazil-power-system-flexibility) · [Residual load and flexibility](./sin-operational-regimes/README.md) · [Reference in Technical Note I](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)
 
 ## 03 | Markets and commercial intelligence
 
@@ -42,4 +44,4 @@ Electricity-market liberalization, retail competition and indicators applied to 
 
 ## Integrated perspective
 
-Tariff signals shape consumption, network and system conditions determine the value of flexibility, and market design influences how that value can be reflected in products and contracts. Together, the three lines inform decisions on costs, risks and business opportunities. Each repository links to the original publications and their bibliographic references.
+A tariff can shift consumption away from peak hours. The effect on the network depends on when demand returns and how many customers respond to the same signal. For a retailer, the timing of demand also changes the portfolio’s exposure to short-term prices.

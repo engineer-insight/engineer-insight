@@ -1,6 +1,6 @@
 ![Felipe Figueiró | Engenheiro eletricista e consultor em energia | Setor elétrico desde 2014](./perfil-pt.svg)
 
-**Felipe Figueiró.** Acervo público de pesquisa aplicada, estudos técnico-econômicos e contribuições regulatórias ao setor elétrico brasileiro.
+**Felipe Figueiró** · Pesquisa aplicada, mercados de energia e regulação do setor elétrico brasileiro.
 
 **Português** · [English](./README.md) · [Pesquisas](./research/README.pt-BR.md) · [Participação regulatória](./regulatory/README.pt-BR.md) · [Métodos e soluções](https://github.com/engineer-insight/energy-decision-support/blob/main/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
@@ -26,7 +26,7 @@ Com dados do ONS, estimei **8,17 TWh** de geração eólica e solar restringida 
 
 O [boletim de setembro de 2026](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/2026-09_Curtailment_Felipe_Figueiro.pdf) mostra por que a abertura por fonte importa. Os cortes caíram **9,0%** no conjunto eólico e solar em relação a agosto. Na solar, subiram de **1,60 para 1,65 TWh**.
 
-[**Pesquisa, resultados e referências públicas**](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md) · [Escopo da pesquisa acadêmica](./research/sin-operational-regimes/README.pt-BR.md) · [Análise por fonte](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/README.pt-BR.md)
+[**Pesquisa, resultados e referências públicas**](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md) · [Carga residual e flexibilidade](./research/sin-operational-regimes/README.pt-BR.md) · [Análise por fonte](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/README.pt-BR.md)
 
 ### 03 | [Mercado livre e comercialização varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md)
 
@@ -44,7 +44,7 @@ Na CP 46/2025, a ANEEL citou minha contribuição nos itens 127, 146 e 203 da No
 
 | Trabalho | Registro ou aplicação |
 | :--- | :--- |
-| [SMART / SIGEnergy](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.pt-BR.md) | Participei do desenvolvimento em equipe. O [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) registra minha coautoria do software SIG ENERGY / SMART DATA, INPI BR 51 2017 000285-1. |
+| [SMART / SIGEnergy](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.pt-BR.md) | Integrei a equipe que incorporou os balanços de energia à gestão de contratos e consumo. Coautor do software SIG ENERGY / SMART DATA, registro INPI BR 51 2017 000285-1. |
 | [Armazenamento de energia](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.pt-BR.md) | Simulação de viabilidade em 12 perfis comerciais. A página 12 da Nota Técnica II apresenta a sensibilidade do valor presente líquido ao custo da bateria. |
 | [A Jornada do Mercado Livre de Energia](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/electricity-market-learning.pt-BR.md) | [12 situações interativas](https://axionnenergia.com/leituras/mercado-livre/jornada) sobre faturas, comparação de ofertas e atendimento ao consumidor. |
 
@@ -62,7 +62,7 @@ Engenheiro eletricista e consultor em energia desde 2014. Na GV Energy e na ENGI
 
 ## Formação e atividade acadêmica
 
-Engenharia Elétrica pela **PUCRS**, dois MBAs em liderança, inovação, gestão e inteligência competitiva. Minha atividade acadêmica inclui otimização tarifária (2020), gamificação e resposta da demanda (2022), algoritmos genéticos e IA generativa na inteligência comercial (2025), coorientação de TCC na UTFPR, palestras convidadas e participação como aluno externo do PPGEPS no segundo semestre de 2026.
+Engenheiro eletricista pela **PUCRS**, com MBAs em liderança e inovação e em inteligência competitiva e marketing. Meus trabalhos acadêmicos abordam otimização tarifária (2020), [gestão do consumo industrial e gamificação](https://github.com/engineer-insight/energy-decision-support/blob/main/research/2022-gamificacao-gestao-energia/Felipe_Figueiro_Gamificacao_e_Gestao_de_Energia_Sintese.pdf) (2022) e inteligência comercial no setor de energia (2025). Também participei da coorientação de um TCC na UTFPR e ministrei palestras como convidado.
 
 [Índice de pesquisas](./research/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563)
 

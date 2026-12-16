@@ -6,20 +6,14 @@
 
 ![Power-system research](./overview-en.svg)
 
-[Explore the dedicated power-system research repository](https://github.com/engineer-insight/brazil-power-system-flexibility) for the broader research agenda and public references.
+[Power-system studies and references](https://github.com/engineer-insight/brazil-power-system-flexibility)
 
-## Scope
+## Residual load and flexibility
 
-I examine changes in Brazil's electricity system as renewable generation grows and the timing of electricity use evolves. The research connects power-system operation, flexibility and economic implications, drawing on publicly available ONS and CCEE information.
+Solar generation changes the share of demand that other sources must meet throughout the day. To assess the contribution of flexible demand, I compare its hourly profile with the residual load of Brazil’s interconnected power system.
 
-## Connection to a published technical note
+## Studies on the timing of demand
 
 The [Technical Note I on time-of-use tariffs (22 November 2026)](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) includes, on **page 11**, an analysis of Brazil's residual load between 15:00 and 19:00, based on ONS data.
 
-This analysis connects system operation to the assessment of demand flexibility.
-
-## Academic activity
-
-During **the second semester of 2026**, I attend PP236EP at UTFPR's Production Engineering and Systems Graduate Program (PPGEPS-Multicampi) as an **external student**.
-
-[PPGEPS-Multicampi — UTFPR](https://www.utfpr.edu.br/cursos/programas-de-pos-graduacao/ppgeps-multicampi)
+In the [2022 PUCRS study](https://github.com/engineer-insight/energy-decision-support/blob/main/research/2022-gamificacao-gestao-energia/Felipe_Figueiro_Gamificacao_e_Gestao_de_Energia_Sintese.pdf), I simulated reductions during the peak hours of ten industrial sites. A site’s own peak can occur at a different time from the hours when reducing demand would be most valuable to the system.

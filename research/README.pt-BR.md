@@ -22,9 +22,11 @@ Pesquisa desenvolvida desde 2018, reunindo o TCC da PUCRS (2020), a contribuiç�
 
 Estudos sobre a evolução da carga, integração das fontes renováveis e condições operacionais e econômicas do SIN, com informações públicas do ONS e da CCEE. A Nota Técnica I apresenta uma análise da carga residual.
 
+Na escala do consumidor, meu [TCC do MBA da PUCRS de 2022](https://github.com/engineer-insight/energy-decision-support/blob/main/research/2022-gamificacao-gestao-energia/Felipe_Figueiro_Gamificacao_e_Gestao_de_Energia_Sintese.pdf) explorou o uso de gamificação na gestão de energia e simulou reduções de consumo nos horários de maior demanda de dez unidades industriais.
+
 **[Curtailment por fonte e exposição da carteira](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/README.pt-BR.md)** · Em setembro de 2026, o volume mensal de cortes recuou 9,0% no conjunto eólico e solar, mas subiu de 1,60 para 1,65 TWh na solar. O estudo discute o que essa diferença permite concluir sobre a projeção de entrega. [Boletim original](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/curtailment/2026-09_Curtailment_Felipe_Figueiro.pdf) · [Aplicação por usina e carteira](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/curtailment-and-distribution.pt-BR.md).
 
-[Repositório e referências públicas](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md) · [Escopo da pesquisa acadêmica](./sin-operational-regimes/README.pt-BR.md) · [Referência na Nota Técnica I](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)
+[Repositório e referências públicas](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md) · [Carga residual e flexibilidade](./sin-operational-regimes/README.pt-BR.md) · [Referência na Nota Técnica I](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf)
 
 ## 03 | Mercados e inteligência comercial
 
@@ -42,4 +44,4 @@ Abertura do mercado livre, competição varejista e indicadores aplicados à an�
 
 ## Perspectiva integrada
 
-Os sinais tarifários influenciam o consumo, as condições da rede e do sistema determinam o valor da flexibilidade e o desenho de mercado influencia como esse valor pode ser incorporado a produtos e contratos. As três linhas orientam a avaliação de custos, riscos e oportunidades de negócio. Cada repositório remete às publicações originais e às respectivas referências bibliográficas.
+Uma tarifa pode incentivar o deslocamento do consumo. O efeito sobre a rede depende de quando a carga retorna e de quantos consumidores respondem ao mesmo sinal. Para o varejista, a mudança de horário também altera a exposição da carteira aos preços de curto prazo.
