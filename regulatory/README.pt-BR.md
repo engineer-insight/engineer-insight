@@ -1,6 +1,6 @@
 # Contribuições à regulação e ao planejamento energético
 
-**Felipe Figueiró** · [English](./README.md) · [Perfil](../README.pt-BR.md) · [Pesquisas](../research/README.pt-BR.md)
+**Felipe Figueiró** | [English](./README.md) | [Perfil](../README.pt-BR.md) | [Pesquisas](../research/README.pt-BR.md)
 
 Apresentei contribuições individuais em cinco consultas públicas. A tabela resume as propostas e identifica os processos. Abaixo, detalho os resultados que pude conferir nos relatórios de análise das contribuições (RAC).
 
@@ -16,7 +16,7 @@ Apresentei contribuições individuais em cinco consultas públicas. A tabela re
 
 ## Avaliações documentadas
 
-**Tarifas horárias.** Na CP 46/2025, o RAC registra cinco itens aceitos e cinco parcialmente aceitos em meu nome (IDs 546 a 555). O item 203 da Nota Técnica Conjunta nº 14/2026 destaca minha contribuição para a comunicação com o consumidor. [Contribuição, parecer técnico e voto](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md)
+**Tarifas horárias.** Na [p. 14 da contribuição à CP 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf), propus que o consumidor pudesse verificar se a nova tarifa traria economia, custo semelhante ou acréscimo na conta. A [Nota Técnica Conjunta nº 14/2026, p. 39](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=39) cita minha proposta no parágrafo 203 e retoma o perfil de consumo no 204, ao tratar da mensagem na fatura impressa. Dos dez registros em meu nome, a equipe técnica aceitou cinco integralmente e cinco em parte. [Avaliação dos registros 546 a 555 e decisão da ANEEL](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md)
 
 **Medição inteligente.** Na fase 2 da CP 01/2026, a avaliação acolheu, entre outros pontos, o tratamento específico do pré-pagamento. A ressalva sobre limitações técnicas das unidades para corte e religamento remotos teve acolhimento parcial. A proposta de exigir justificativa expressa da distribuidora ficou de fora.
 
