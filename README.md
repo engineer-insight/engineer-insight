@@ -1,6 +1,6 @@
-![Felipe Figueiró | Electrical engineer and energy consultant | Electricity sector since 2014](./perfil-en.svg)
+![Felipe Figueiró | Electrical engineering and applied research in electricity markets](./perfil-en.svg)
 
-**Felipe Figueiró** · Applied research, energy markets and electricity regulation in Brazil.
+Electrical engineer and energy consultant. I have worked in Brazil’s electricity sector since 2014, with a focus on energy markets and regulation.
 
 [**Português (Brasil)**](./README.pt-BR.md) · **English** · [Research](./research/README.md) · [Regulatory participation](./regulatory/README.md) · [Methods and solutions](https://github.com/engineer-insight/energy-decision-support) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
