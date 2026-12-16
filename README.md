@@ -9,15 +9,15 @@ Two sites can use the same amount of electricity in a month and still need diffe
 ## Selected contributions and industry impact
 
 - **Regulation.** [ANEEL](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=39), Brazil’s electricity regulator, cited my proposal to show each customer what they would pay under a time-of-use tariff using their own meter readings.
-- **Energy management.** I led the technical work on [SMART](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.md) and set up the Data Management team. Brazil’s [software registry](https://revistas.inpi.gov.br/pdf/Programa_de_computador2421.pdf#page=308) lists me as a co-creator of SIG ENERGY/SMART DATA.
-- **Tariff research.** In [Technical Note II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf), I compared 499 load profiles across 12 distribution areas. I also tested the effects of demand recovery on 99 representative networks in a separate simulation.
-- **Markets.** [MegaWhat](https://megawhat.uol.com.br/mercado-livre/varejo-de-energia-no-mercado-livre-desacelera-mas-segue-em-crescimento/) covered my analysis of retail competition. *Valor Econômico* reported my [estimate of 8.17 TWh of wind and solar curtailment](https://gesel.ie.ufrj.br/ife/ife-diario-6406/) in the first four months of 2026.
+- **Energy management.** I led the technical work on [SMART](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.md). Brazil’s [software registry](https://revistas.inpi.gov.br/pdf/Programa_de_computador2421.pdf#page=308) lists me as one of the six creators of SIG ENERGY / SMART DATA.
+- **Competitive intelligence.** Electricity retailers used my [IPC-Varejista](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/retail-intelligence.md) analysis to assess local competition and screen potential acquisitions.
+- **Press coverage.** [MegaWhat](https://megawhat.uol.com.br/mercado-livre/varejo-de-energia-no-mercado-livre-desacelera-mas-segue-em-crescimento/) covered my analysis of retail competition. *Valor Econômico* reported my [estimate of 8.17 TWh of wind and solar curtailment](https://gesel.ie.ufrj.br/ife/ife-diario-6406/) in the first four months of 2026.
 
 ## Applied research
 
 ### 01 | [Tariffs and low-voltage customers](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.md)
 
-In a simulation excluding distributed generation, annual energy and network charges under Brazil’s time-of-use White Tariff matched or fell below conventional charges for **291 of 499 profiles**. Moving 15% of weekday peak consumption to off-peak hours raised that count to **387**. [Method and assumptions](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md)
+In [Technical Note II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf), I compared tariffs across 12 distribution areas. Without distributed generation, annual energy and network charges under Brazil’s time-of-use White Tariff matched or fell below conventional charges for **291 of 499 load profiles**. Shifting 15% of weekday peak consumption to off-peak hours raised that count to **387**. [Method and separate simulation of 99 representative networks](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md)
 
 ### 02 | [Power system operation and flexibility](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.md)
 
@@ -31,10 +31,10 @@ Based on average consumption in June 2026, a retailer would have to serve about 
 
 | Project | My role |
 | :--- | :--- |
-| [SMART](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.md) | As product owner and project manager, I led the team that automated bill processing and energy reconciliation. |
-| [IPC-Varejista](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/retail-intelligence.md) | I mapped competitors in each distribution area. Retailers used the analysis to assess local markets and screen potential acquisitions. |
-| [Vetor](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/sector-intelligence.md) | I organized the data for Power BI dashboards and later adapted the connectors to support research on power system operations. |
-| [Battery storage](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.md) | I conducted a market study on storage in Brazil. In a separate study, I simulated the additional savings from a battery after shifting demand in 12 commercial load profiles. |
+| [SMART](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.md) | As product owner and project manager, I worked with users to decide what to automate, from reading bills to reconciling each site’s consumption with its contracts. |
+| [IPC-Varejista](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/retail-intelligence.md) | I compared each retailer’s local and national market shares by number of sites and electricity volume. |
+| [Vetor](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/sector-intelligence.md) | I brought together data from ONS, CCEE, ANEEL and EPE in a single database for Brazil’s electricity sector. I use Vetor to study grid operations. |
+| [Battery storage](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.md) | I estimated the size of Brazil’s commercial and industrial battery market and identified priority areas for customer acquisition. In a separate research project, I simulated investment returns for 12 commercial load profiles. |
 | [Retail electricity guide](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/electricity-market-learning.md) | I designed 12 interactive scenarios to help customers read their bills and compare electricity offers. |
 
 [Explore all ten projects](https://github.com/engineer-insight/energy-decision-support/blob/main/README.md) | [Sources and methods](https://github.com/engineer-insight/energy-decision-support/blob/main/sources.md)
@@ -55,12 +55,14 @@ I’ve tracked Brazil’s electricity settlement price (PLD) weekly since 2021. 
 
 ## Professional and academic background
 
+I spent over a decade at GV Energy and ENGIE Soluções, from June 2014 to February 2025. Several of my research questions came directly from my work with customers.
+
 | Period | Work |
 | :--- | :--- |
-| 2014 to 2017 | I joined GV Energy and helped build SMART. Brazil’s INPI granted [software registration BR 51 2017 000285-1](https://revistas.inpi.gov.br/pdf/Programa_de_computador2421.pdf#page=308) in 2017. |
-| 2018 to 2020 | I began studying how load profiles affect tariff choice. My [electrical engineering thesis at PUCRS](https://hdl.handle.net/10923/27902) covered 12 commercial sites. |
-| 2020 to 2022 | I began assembling the data for Vetor. For my [MBA project at PUCRS](https://github.com/engineer-insight/energy-decision-support/blob/main/research/2022-gamificacao-gestao-energia/Felipe_Figueiro_Gamificacao_e_Gestao_de_Energia_Sintese.pdf), I simulated reductions in peak consumption at ten industrial sites. |
-| 2023 to 2025 | At ENGIE Soluções, I worked on market intelligence, portfolio analysis and prioritizing commercial opportunities. |
+| 2014 to 2017 | At GV Energy, I moved from energy management into product development. I helped design SMART and set up the Data Management team. Brazil’s INPI granted [software registration BR 51 2017 000285-1](https://revistas.inpi.gov.br/pdf/Programa_de_computador2421.pdf#page=308) in 2017. |
+| 2018 to 2020 | In market intelligence, I continued to lead work on SMART with the IT team. I also held roles in data management and energy management. My [PUCRS thesis](https://hdl.handle.net/10923/27902) examined tariff choice at 12 commercial sites. |
+| 2020 to 2023 | As an energy specialist at ENGIE Soluções, I integrated industry data and developed load forecasts. I began assembling the data for Vetor in 2020. For my [2022 MBA project at PUCRS](https://github.com/engineer-insight/energy-decision-support/blob/main/research/2022-gamificacao-gestao-energia/Felipe_Figueiro_Gamificacao_e_Gestao_de_Energia_Sintese.pdf), I simulated peak demand reductions at ten industrial sites. |
+| 2023 to 2025 | In commercial intelligence at ENGIE Soluções, I analyzed customer portfolios and worked with marketing and sales to identify priority markets. |
 | Since 2025 | I’ve worked as an independent consultant through AXIONN. I developed [IPC-Varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/ipc-varejista/README.md) and expanded my research on retail competition. |
 
 I hold a degree in electrical engineering from PUCRS and MBAs in leadership and innovation management and in competitive intelligence and marketing. At UTFPR, I helped supervise an undergraduate project on risks facing electricity retailers.
