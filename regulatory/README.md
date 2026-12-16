@@ -1,6 +1,6 @@
 # Contributions to electricity regulation and planning
 
-**Felipe Figueiró** · [Português](./README.pt-BR.md) · [Profile](../README.md) · [Research](../research/README.md)
+**Felipe Figueiró** | [Português](./README.pt-BR.md) | [Profile](../README.md) | [Research](../research/README.md)
 
 I made individual submissions to five public consultations. The table identifies each proceeding and my proposals. The following section reports findings verified in the regulator’s assessment records (RAC).
 
@@ -16,7 +16,7 @@ I made individual submissions to five public consultations. The table identifies
 
 ## Documented assessments
 
-**Time-of-use pricing.** In Consultation 46/2025, the assessment report lists five accepted and five partially accepted records in my name (IDs 546 to 555). Paragraph 203 of Joint Technical Note 14/2026 discusses my proposal on consumer communication. [Submission, assessment and decision](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md)
+**Time-of-use pricing.** On [page 14 of my submission to Consultation 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf), I proposed showing customers whether switching tariffs would lower their bill, leave it roughly unchanged or raise it. [Joint Technical Note 14/2026, p. 39](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=39) quotes the proposal in paragraph 203. Paragraph 204 refers back to the customer profile when discussing messages on printed bills. ANEEL’s technical staff accepted five entries in full and five in part. [Assessment of entries 546 to 555 and ANEEL’s decision](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md)
 
 **Smart metering.** In phase 2 of Consultation 01/2026, the technical assessment supported treating prepayment requirements separately. It partially accepted my proposal regarding technical constraints on remote disconnection and reconnection. The proposed requirement for an explicit justification from the distributor was omitted.
 
