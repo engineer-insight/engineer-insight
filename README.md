@@ -44,7 +44,7 @@ In Consultation 46/2025, ANEEL cited my submission in paragraphs 127, 146 and 20
 
 | Work | Record or application |
 | :--- | :--- |
-| [SMART / SIGEnergy](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.md) | I worked with the team that integrated energy balances into contract and consumption management. Co-author of SIG ENERGY / SMART DATA, INPI registration BR 51 2017 000285-1. |
+| [SMART / SIGEnergy](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.md) | As technical lead and Product Owner, I worked with the team to automate bill processing and energy balances. I co-authored SIG ENERGY / SMART DATA, INPI registration BR 51 2017 000285-1. |
 | [Battery storage](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.md) | Feasibility simulations for 12 commercial profiles. Page 12 of Technical Note II shows how net present value responds to changes in battery cost. |
 | [A Jornada do Mercado Livre de Energia](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/electricity-market-learning.md) | [12 interactive scenarios](https://axionnenergia.com/leituras/mercado-livre/jornada) on bills, offer comparison and customer service (in Portuguese). |
 
