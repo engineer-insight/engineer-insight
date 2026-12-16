@@ -44,7 +44,7 @@ Na CP 46/2025, a ANEEL citou minha contribuição nos itens 127, 146 e 203 da No
 
 | Trabalho | Registro ou aplicação |
 | :--- | :--- |
-| [SMART / SIGEnergy](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.pt-BR.md) | Integrei a equipe que incorporou os balanços de energia à gestão de contratos e consumo. Coautor do software SIG ENERGY / SMART DATA, registro INPI BR 51 2017 000285-1. |
+| [SMART / SIGEnergy](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.pt-BR.md) | Liderei a frente técnica e atuei como Product Owner na automação da leitura de faturas e dos balanços de energia. Sou coautor do SIG ENERGY / SMART DATA, registro INPI BR 51 2017 000285-1. |
 | [Armazenamento de energia](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.pt-BR.md) | Simulação de viabilidade em 12 perfis comerciais. A página 12 da Nota Técnica II apresenta a sensibilidade do valor presente líquido ao custo da bateria. |
 | [A Jornada do Mercado Livre de Energia](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/electricity-market-learning.pt-BR.md) | [12 situações interativas](https://axionnenergia.com/leituras/mercado-livre/jornada) sobre faturas, comparação de ofertas e atendimento ao consumidor. |
 
