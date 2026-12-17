@@ -12,6 +12,8 @@
 
 Pesquisa desenvolvida desde 2018, reunindo o TCC da PUCRS (2020), a contribuição à CP 46/2025 da ANEEL e duas notas técnicas independentes de 2026. Os estudos comparam o efeito de tarifas e alterações no horário do consumo sobre a conta e as máximas da rede.
 
+[Medição inteligente e escolha tarifária](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/smart-metering/README.pt-BR.md) · A CP 01/2026 trata da qualidade dos registros que sustentam a comparação de contas proposta na CP 46/2025.
+
 [Textos completos](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Metodologia](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.pt-BR.md) · [Registro regulatório](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.pt-BR.md)
 
 [Armazenamento e sensibilidade do VPL ao investimento inicial](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.pt-BR.md)

@@ -12,6 +12,8 @@
 
 Research conducted since 2018, including my 2020 PUCRS final project, a submission to ANEEL Public Consultation 46/2025 and two independent technical notes from 2026. The studies examine how tariff structures and shifts in consumption affect both customer bills and network peaks.
 
+[Smart metering and tariff choice](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/smart-metering/README.md) · Consultation 01/2026 addresses the readings needed to compare bills under Consultation 46/2025.
+
 [Full-text publications](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/README.md) · [Methodology](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md) · [Regulatory record](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md)
 
 [Battery storage and the sensitivity of net present value to capital cost](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.md)
