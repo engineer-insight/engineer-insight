@@ -8,16 +8,18 @@ Two sites can use the same amount of electricity in a month and still need diffe
 
 ## Selected contributions and industry impact
 
-- **Regulation.** [ANEEL](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=39), Brazil’s electricity regulator, cited my proposal to show each customer what they would pay under a time-of-use tariff using their own meter readings.
+- **Regulation.** [ANEEL](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=39), Brazil’s electricity regulator, cited my proposal to show customers what they would pay under [time-of-use pricing](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md). In the [smart metering consultation](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/smart-metering/README.md), I proposed letting customers download their interval readings to compare offers.
 - **Energy management.** I led the technical work on [SMART](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/corporate-energy-management.md). Brazil’s [software registry](https://revistas.inpi.gov.br/pdf/Programa_de_computador2421.pdf#page=308) lists me as one of the six creators of SIG ENERGY / SMART DATA.
 - **Competitive intelligence.** Electricity retailers used my [IPC-Varejista](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/retail-intelligence.md) analysis to assess local competition and screen potential acquisitions.
 - **Press coverage.** [MegaWhat](https://megawhat.uol.com.br/mercado-livre/varejo-de-energia-no-mercado-livre-desacelera-mas-segue-em-crescimento/) covered my analysis of retail competition. *Valor Econômico* reported my [estimate of 8.17 TWh of wind and solar curtailment](https://gesel.ie.ufrj.br/ife/ife-diario-6406/) in the first four months of 2026.
 
 ## Applied research
 
-### 01 | [Tariffs and low-voltage customers](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.md)
+### 01 | [Tariffs and smart metering for low-voltage customers](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.md)
 
 In [Technical Note II](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf), I compared tariffs across 12 distribution areas. Without distributed generation, annual energy and network charges under Brazil’s time-of-use White Tariff matched or fell below conventional charges for **291 of 499 load profiles**. Shifting 15% of weekday peak consumption to off-peak hours raised that count to **387**. [Method and separate simulation of 99 representative networks](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/methodology.md)
+
+How much does meter data quality matter for [tariff choice](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md)? In my [smart metering study](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/smart-metering/README.md), I modelled monthly use of 300 kWh at illustrative prices. With timestamps missing for **5 kWh**, the same offer could save the customer BRL 1.80 or cost them BRL 2.70 more.
 
 ### 02 | [Power system operation and flexibility](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.md)
 
@@ -41,9 +43,15 @@ Based on average consumption in June 2026, a retailer would have to serve about 
 
 ## Regulatory work
 
-In [Public Consultation 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf), ANEEL’s technical staff accepted five entries from my submission in full and five in part. [Paragraphs 203 and 204 of Joint Technical Note 14/2026](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=39) discuss how to explain the effect of switching tariffs on each customer’s bill.
+**[Tarifa Hora Certa · Public Consultation 46/2025](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md)**
 
-[Assessment by entry and ANEEL’s decision](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/regulatory-record.md) | [Submissions to ANEEL and the Ministry of Mines and Energy](./regulatory/README.md)
+In [my submission](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-03-08_CP46-2025_Contribuicao_Tecnica.pdf), I proposed showing each customer whether switching tariffs would have lowered their bill and whether the result held across three billing cycles. [Joint Technical Note 14/2026](https://canalsolar.com.br/wp-content/uploads/2026/11/nota-aneel-tarifa-hora-certa.pdf#page=39) cites this proposal in paragraph 203. Paragraph 204 recommends tailoring the message on the bill to the customer’s usage profile. ANEEL’s technical staff accepted five of the ten entries from my submission in full and five in part.
+
+**[Smart metering · Public Consultation 01/2026](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/smart-metering/README.md)**
+
+In the [first two phases](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/smart-metering/evidence.md), I submitted proposals on metering architecture, interoperability and data access. In its [second-phase assessment](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/smart-metering/rac.md), ANEEL agreed that additional prepayment requirements should apply only to customers who opt in. It partially accepted my proposal on technical constraints affecting remote disconnection and reconnection.
+
+[Submissions to ANEEL and the Ministry of Mines and Energy](./regulatory/README.md)
 
 ## Selected publications
 
